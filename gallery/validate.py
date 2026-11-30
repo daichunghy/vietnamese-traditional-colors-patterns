@@ -49,6 +49,13 @@ def main():
     for motif in ("lotus-tile.svg", "waves-tile.svg", "clouds-tile.svg", "dongson-sun.svg", "sawtooth-border.svg", "lac-bird.svg"):
         if not (ROOT / "patterns" / motif).exists():
             errors.append(f"missing pattern asset: {motif}")
+    swatches = ROOT / "assets/swatches.svg"
+    if swatches.exists():
+        swatch_text = swatches.read_text(encoding="utf-8")
+        if "Vàng nghệ" in swatch_text or "Turmeric Yellow" in swatch_text:
+            errors.append("assets/swatches.svg still contains the superseded Dong Ho turmeric attribution")
+    if not (ROOT / "assets/palettes/dong-ho.svg").exists():
+        errors.append("missing corrected Dong Ho vector palette card")
     if errors:
         print("GALLERY CHECK FAILED")
         for error in errors:

@@ -32,7 +32,7 @@ Explore the palettes and motifs in a searchable research archive: **[Browse the 
 
 | Dong Ho | Son Mai | Ceramics |
 |---|---|---|
-| ![Dong Ho palette](assets/palettes/dong-ho.png) | ![Son Mai palette](assets/palettes/son-mai.png) | ![Ceramics palette](assets/palettes/gom.png) |
+| ![Dong Ho palette](assets/palettes/dong-ho.svg) | ![Son Mai palette](assets/palettes/son-mai.png) | ![Ceramics palette](assets/palettes/gom.png) |
 
 | Silk and Ao Dai | Traditional Motifs |
 |---|---|
