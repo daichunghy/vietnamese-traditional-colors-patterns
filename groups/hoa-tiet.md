@@ -8,6 +8,8 @@ Vietnamese traditional decorative language draws from multiple historical period
 
 ![Motifs palette](../assets/palettes/hoa-tiet.png)
 
+> **Research status:** Palette hexes and pigment or material-origin descriptions in this guide are working references. The matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+
 ## 2. Dong Son bronze drum patterns (Hoa văn trống đồng Đông Sơn)
 
 The original visual reference is bronze, not a painted palette. Its appearance changes with oxidation, burial conditions, conservation and lighting. The Ngọc Lũ drum is the key reference: a 14-rayed central sun surrounded by 16 decorative bands of geometric patterns, birds and scenes of daily life. Other drums have different ray and band counts.

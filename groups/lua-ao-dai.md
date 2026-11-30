@@ -6,6 +6,8 @@
 
 Vietnamese silk weaving has a long history. Important weaving centres include Vạn Phúc (Hà Nội), Nha Xá (Hà Nam), Cổ Chất (Nam Định), Bảo Lộc (Lâm Đồng) and Tân Châu (An Giang). The áo dài evolved from earlier garments, particularly the áo ngũ thân, into its modern silhouette during the 1930s to 1960s. Silk traditions differ in weave, weight, sheen, dyeing and decorative techniques.
 
+> **Research status:** Palette hexes and pigment or material-origin descriptions in this guide are working references. The matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+
 ## 2. Core color palette
 
 All hex values are digital approximations for design use: visual interpretations of historical textile colors, not laboratory measurements. Natural dyes vary with water chemistry, mordants, concentration, fibre preparation and light. Relevant dye materials include indigo, sappanwood, turmeric, annatto, mackloeur and củ nâu.

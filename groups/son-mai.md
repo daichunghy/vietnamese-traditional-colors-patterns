@@ -6,6 +6,8 @@
 
 Vietnamese lacquer (sơn mài) uses the sap of the lacquer tree (cây sơn, Rhus succedanea). It developed as both a functional craft and a fine art, particularly in the 20th century, when artists combined traditional lacquer techniques with modern painting.
 
+> **Research status:** Palette hexes and pigment or material-origin descriptions in this guide are working references. The matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+
 ## 2. Core color palette
 
 Lacquer colors are especially hard to approximate in hex. The depth comes from multiple translucent layers, polishing, and the way light interacts with the surface. Gold and silver are metallic and change with light; eggshell white is a material, not a flat color.

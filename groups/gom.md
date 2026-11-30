@@ -6,6 +6,8 @@
 
 Vietnamese ceramics have a long history, with Bát Tràng (Hanoi) as the most famous centre. Other important traditions include Chu Đậu (Hải Dương), and the distinctive glaze families: men lam (blue-and-white), men rạn (crackle glaze), and men ngọc (celadon / jade glaze).
 
+> **Research status:** Palette hexes and pigment or material-origin descriptions in this guide are working references. The matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+
 ## 2. Core color palette
 
 Ceramic colors are approximations of fired glazes, not paint colors. The same glaze varies with clay, kiln temperature, atmosphere, and thickness. Men ngọc (celadon) is particularly variable: its green-blue tone shifts with light and glaze depth.
