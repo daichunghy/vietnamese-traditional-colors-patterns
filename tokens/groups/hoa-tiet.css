@@ -1,0 +1,35 @@
+/* hoa-tiet palette, generated layer for vietnamese-traditional-colors-patterns.
+   Values identical to tokens/tokens.css; names and origins live in
+   tokens/groups/hoa-tiet.json and groups/hoa-tiet.md. */
+:root {
+  --hoa-tiet-dong-do: #996443; /* Đồng đỏ / Reddish Bronze */
+  --hoa-tiet-dong-vang: #B28A4A; /* Đồng vàng / Golden Bronze */
+  --hoa-tiet-dong-co: #76563A; /* Đồng cổ / Antique Bronze */
+  --hoa-tiet-xanh-dong-co: #687C68; /* Xanh đồng cổ / Verdigris Green */
+  --hoa-tiet-xam-dong: #77776D; /* Xám đồng / Bronze Grey */
+  --hoa-tiet-nau-patina: #594637; /* Nâu patina / Brown Patina */
+  --hoa-tiet-den-dong: #302C28; /* Đen đồng / Dark Bronze */
+  --hoa-tiet-hong-sen: #D88C9A; /* Hồng sen / Lotus Pink */
+  --hoa-tiet-hong-phan: #E8B9C2; /* Hồng phấn / Soft Petal Pink */
+  --hoa-tiet-trang-sen: #F0E9DD; /* Trắng sen / Lotus White */
+  --hoa-tiet-vang-nhuy: #D5AE4D; /* Vàng nhụy / Golden Yellow */
+  --hoa-tiet-xanh-la-sen: #607E55; /* Xanh lá sen / Lotus Leaf Green */
+  --hoa-tiet-xanh-reu-sen: #53684B; /* Xanh rêu / Moss Green */
+  --hoa-tiet-nau-hat-sen: #795A43; /* Nâu hạt sen / Lotus Seed Brown */
+  --hoa-tiet-nau-dong-lac: #72513A; /* Nâu đồng / Bronze Brown */
+  --hoa-tiet-den-nau-lac: #352D27; /* Đen nâu / Dark Brown */
+  --hoa-tiet-xanh-nuoc-bien: #477C99; /* Xanh nước biển / Sea Blue */
+  --hoa-tiet-xanh-lam-nhat: #A9C7D3; /* Xanh lam nhạt / Pale Water Blue */
+  --hoa-tiet-xanh-ngoc-song: #5B9A91; /* Xanh ngọc / Jade Blue-Green */
+  --hoa-tiet-xanh-reu-song: #657B60; /* Xanh rêu / Water Moss Green */
+  --hoa-tiet-trang-bot-song: #E8E5DC; /* Trắng bọt sóng / Foam White */
+  --hoa-tiet-xam-nuoc: #87969A; /* Xám nước / Water Grey */
+  --hoa-tiet-xanh-den: #263F4A; /* Xanh đen / Deep Water Navy */
+  --hoa-tiet-trang-may: #E8E2D6; /* Trắng mây / Cloud White */
+  --hoa-tiet-xam-may: #A7A39A; /* Xám mây / Cloud Grey */
+  --hoa-tiet-vang-kim: #B99A5A; /* Vàng kim / Antique Gold */
+  --hoa-tiet-do-son-may: #A83232; /* Đỏ son / Vermilion */
+  --hoa-tiet-xanh-ngoc-may: #60877A; /* Xanh ngọc / Jade Green */
+  --hoa-tiet-xanh-lam-co: #405D79; /* Xanh lam cổ / Traditional Blue */
+  --hoa-tiet-nau-go: #76533C; /* Nâu gỗ / Wood Brown */
+}

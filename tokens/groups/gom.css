@@ -1,0 +1,16 @@
+/* gom palette, generated layer for vietnamese-traditional-colors-patterns.
+   Values identical to tokens/tokens.css; names and origins live in
+   tokens/groups/gom.json and groups/gom.md. */
+:root {
+  --gom-trang-men: #EFE9DC; /* Trắng men / Glaze White */
+  --gom-xanh-lam: #2C4E7A; /* Xanh lam / Cobalt Blue */
+  --gom-xanh-cham: #2E4B68; /* Xanh chàm / Indigo Blue */
+  --gom-xanh-ngoc: #6F8F7B; /* Xanh ngọc / Celadon / Jade Green */
+  --gom-xanh-reu: #5E7A5A; /* Xanh rêu / Moss Green */
+  --gom-nau: #6B4A2F; /* Nâu / Brown */
+  --gom-nau-dat: #7A5A3A; /* Nâu đất / Earth Brown */
+  --gom-do-nau: #8A4B2F; /* Đỏ nâu / Reddish Brown */
+  --gom-den: #2B2320; /* Đen / Black */
+  --gom-vang-nhat: #D8C08A; /* Vàng nhạt / Pale Yellow */
+  --gom-xam-tro: #9A968C; /* Xám tro / Ash Grey */
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240">
+  <title>Water waves seamless tile, geometric scallop rows. Palette: gom cobalt on glaze white (groups/gom.md), wave structure per groups/hoa-tiet.md section 5. Rows offset by half a wave so the tile repeats seamlessly.</title>
+  <defs>
+    <pattern id="waves" width="120" height="60" patternUnits="userSpaceOnUse">
+      <rect width="120" height="60" fill="#EFE9DC"/>
+      <path d="M-30,32 a30,30 0 0 1 60,0 a30,30 0 0 1 60,0 a30,30 0 0 1 60,0 a30,30 0 0 1 60,0" fill="none" stroke="#2C4E7A" stroke-width="5"/>
+      <path d="M-15,32 a15,15 0 0 1 30,0 a15,15 0 0 1 30,0 a15,15 0 0 1 30,0 a15,15 0 0 1 30,0 a15,15 0 0 1 30,0" fill="none" stroke="#477C99" stroke-width="2.5"/>
+      <path d="M-60,62 a30,30 0 0 1 60,0 a30,30 0 0 1 60,0 a30,30 0 0 1 60,0 a30,30 0 0 1 60,0" fill="none" stroke="#2C4E7A" stroke-width="5"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="240" fill="url(#waves)"/>
+</svg>

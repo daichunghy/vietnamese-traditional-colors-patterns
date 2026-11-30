@@ -1,0 +1,109 @@
+{
+  "group": {
+    "$value": "Lacquerware (son mai)",
+    "$type": "other",
+    "$description": "Full prose guide: groups/son-mai.md"
+  },
+  "color": {
+    "den": {
+      "$value": "#1B1713",
+      "$type": "color",
+      "$description": "Đen / Black. Pigment or material origin: Natural black lacquer (sơn then). Digital approximation, as documented in groups/son-mai.md.",
+      "$extensions": {
+        "vn.name_vi": "Đen",
+        "vn.name_en": "Black",
+        "vn.origin": "Natural black lacquer (sơn then)"
+      }
+    },
+    "do-son": {
+      "$value": "#A62B24",
+      "$type": "color",
+      "$description": "Đỏ son / Vermilion Red. Pigment or material origin: Cinnabar (thần sa) and red lacquer pigments. Digital approximation, as documented in groups/son-mai.md.",
+      "$extensions": {
+        "vn.name_vi": "Đỏ son",
+        "vn.name_en": "Vermilion Red",
+        "vn.origin": "Cinnabar (thần sa) and red lacquer pigments"
+      }
+    },
+    "do-canh-gian": {
+      "$value": "#6E2A1E",
+      "$type": "color",
+      "$description": "Đỏ cánh gián / Cockroach-Wing Red / Deep Reddish Brown. Pigment or material origin: Dark red lacquer, the colour of cockroach wings. Digital approximation, as documented in groups/son-mai.md.",
+      "$extensions": {
+        "vn.name_vi": "Đỏ cánh gián",
+        "vn.name_en": "Cockroach-Wing Red / Deep Reddish Brown",
+        "vn.origin": "Dark red lacquer, the colour of cockroach wings"
+      }
+    },
+    "vang": {
+      "$value": "#C9A227",
+      "$type": "color",
+      "$description": "Vàng / Gold. Pigment or material origin: Gold leaf and gold powder. Digital approximation, as documented in groups/son-mai.md.",
+      "$extensions": {
+        "vn.name_vi": "Vàng",
+        "vn.name_en": "Gold",
+        "vn.origin": "Gold leaf and gold powder"
+      }
+    },
+    "vang-dong": {
+      "$value": "#A67C37",
+      "$type": "color",
+      "$description": "Vàng đồng / Bronze Gold. Pigment or material origin: Bronze and metallic pigments. Digital approximation, as documented in groups/son-mai.md.",
+      "$extensions": {
+        "vn.name_vi": "Vàng đồng",
+        "vn.name_en": "Bronze Gold",
+        "vn.origin": "Bronze and metallic pigments"
+      }
+    },
+    "bac": {
+      "$value": "#C0C0C0",
+      "$type": "color",
+      "$description": "Bạc / Silver. Pigment or material origin: Silver leaf and silver powder. Digital approximation, as documented in groups/son-mai.md.",
+      "$extensions": {
+        "vn.name_vi": "Bạc",
+        "vn.name_en": "Silver",
+        "vn.origin": "Silver leaf and silver powder"
+      }
+    },
+    "trang-vo-trung": {
+      "$value": "#EDE6D6",
+      "$type": "color",
+      "$description": "Trắng vỏ trứng / Eggshell White. Pigment or material origin: Crushed duck eggshell inlay. Digital approximation, as documented in groups/son-mai.md.",
+      "$extensions": {
+        "vn.name_vi": "Trắng vỏ trứng",
+        "vn.name_en": "Eggshell White",
+        "vn.origin": "Crushed duck eggshell inlay"
+      }
+    },
+    "xanh-la": {
+      "$value": "#2F5D3A",
+      "$type": "color",
+      "$description": "Xanh lá / Green. Pigment or material origin: Green lacquer pigments and mineral greens. Digital approximation, as documented in groups/son-mai.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh lá",
+        "vn.name_en": "Green",
+        "vn.origin": "Green lacquer pigments and mineral greens"
+      }
+    },
+    "xanh-duong": {
+      "$value": "#2E4A6B",
+      "$type": "color",
+      "$description": "Xanh dương / Blue. Pigment or material origin: Blue lacquer pigments. Digital approximation, as documented in groups/son-mai.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh dương",
+        "vn.name_en": "Blue",
+        "vn.origin": "Blue lacquer pigments"
+      }
+    },
+    "nau": {
+      "$value": "#5C3A28",
+      "$type": "color",
+      "$description": "Nâu / Brown. Pigment or material origin: Natural lacquer tones and wood. Digital approximation, as documented in groups/son-mai.md.",
+      "$extensions": {
+        "vn.name_vi": "Nâu",
+        "vn.name_en": "Brown",
+        "vn.origin": "Natural lacquer tones and wood"
+      }
+    }
+  }
+}

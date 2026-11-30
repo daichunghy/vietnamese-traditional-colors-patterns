@@ -1,0 +1,16 @@
+/* lua-ao-dai palette, generated layer for vietnamese-traditional-colors-patterns.
+   Values identical to tokens/tokens.css; names and origins live in
+   tokens/groups/lua-ao-dai.json and groups/lua-ao-dai.md. */
+:root {
+  --lua-ao-dai-trang-nga: #F2E8D5; /* Trắng ngà / Ivory White */
+  --lua-ao-dai-trang-to: #E8DFC9; /* Trắng tơ / Natural Silk White */
+  --lua-ao-dai-vang-to: #C9A44C; /* Vàng tơ / Silk Gold */
+  --lua-ao-dai-do-son: #A83232; /* Đỏ son / Vermilion Red */
+  --lua-ao-dai-do-canh-sen: #D98291; /* Đỏ cánh sen / Lotus Pink */
+  --lua-ao-dai-tim-hue: #66516F; /* Tím Huế / Hue Imperial Purple */
+  --lua-ao-dai-xanh-cham: #263E59; /* Xanh chàm / Indigo Blue */
+  --lua-ao-dai-xanh-luc-bao: #557A63; /* Xanh lục bảo / Jade Green */
+  --lua-ao-dai-nau-canh-gian: #70452F; /* Nâu cánh gián / Lacquer Brown */
+  --lua-ao-dai-nau-dat: #604638; /* Nâu đất / Earth Brown */
+  --lua-ao-dai-den-huyen: #242323; /* Đen huyền / Deep Black */
+}

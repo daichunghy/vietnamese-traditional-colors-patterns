@@ -1,0 +1,63 @@
+{
+  "version": "1.1.0",
+  "generated": "2026-11-30",
+  "note": "Consumption layer. All values identical to tokens/tokens.json; this layer adds names, origins, per-group files, pattern assets and exports.",
+  "groups": [
+    {
+      "slug": "dong-ho",
+      "name": "Dong Ho folk paintings",
+      "color_count": 7,
+      "files": {
+        "tokens_json": "tokens/groups/dong-ho.json",
+        "tokens_css": "tokens/groups/dong-ho.css",
+        "guide": "groups/dong-ho.md",
+        "palette_card": "assets/palettes/dong-ho.png"
+      }
+    },
+    {
+      "slug": "son-mai",
+      "name": "Lacquerware (son mai)",
+      "color_count": 10,
+      "files": {
+        "tokens_json": "tokens/groups/son-mai.json",
+        "tokens_css": "tokens/groups/son-mai.css",
+        "guide": "groups/son-mai.md",
+        "palette_card": "assets/palettes/son-mai.png"
+      }
+    },
+    {
+      "slug": "gom",
+      "name": "Ceramics: Bat Trang and other Vietnamese lines",
+      "color_count": 11,
+      "files": {
+        "tokens_json": "tokens/groups/gom.json",
+        "tokens_css": "tokens/groups/gom.css",
+        "guide": "groups/gom.md",
+        "palette_card": "assets/palettes/gom.png"
+      }
+    },
+    {
+      "slug": "lua-ao-dai",
+      "name": "Silk and ao dai",
+      "color_count": 11,
+      "files": {
+        "tokens_json": "tokens/groups/lua-ao-dai.json",
+        "tokens_css": "tokens/groups/lua-ao-dai.css",
+        "guide": "groups/lua-ao-dai.md",
+        "palette_card": "assets/palettes/lua-ao-dai.png"
+      }
+    },
+    {
+      "slug": "hoa-tiet",
+      "name": "Traditional motifs",
+      "color_count": 30,
+      "files": {
+        "tokens_json": "tokens/groups/hoa-tiet.json",
+        "tokens_css": "tokens/groups/hoa-tiet.css",
+        "guide": "groups/hoa-tiet.md",
+        "palette_card": "assets/palettes/hoa-tiet.png"
+      }
+    }
+  ],
+  "total_colors": 69
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+  <title>Lotus seamless tile, stylized. Palette: hoa-tiet lotus family (groups/hoa-tiet.md section 3). One full lotus at the centre of each 160px cell, quarter buds at the corners so the tile repeats seamlessly.</title>
+  <defs>
+    <pattern id="lotus" width="160" height="160" patternUnits="userSpaceOnUse">
+      <rect width="160" height="160" fill="#F0E9DD"/>
+      <circle cx="80" cy="126" r="27" fill="#607E55" opacity="0.85"/>
+      <circle cx="0" cy="0" r="17" fill="#53684B"/>
+      <circle cx="160" cy="0" r="17" fill="#53684B"/>
+      <circle cx="0" cy="160" r="17" fill="#53684B"/>
+      <circle cx="160" cy="160" r="17" fill="#53684B"/>
+      <path d="M76,58 C60,62 50,76 50,94 C66,92 76,80 76,58 Z" fill="#E8B9C2" stroke="#795A43" stroke-width="1.5"/>
+      <path d="M84,58 C100,62 110,76 110,94 C94,92 84,80 84,58 Z" fill="#E8B9C2" stroke="#795A43" stroke-width="1.5"/>
+      <path d="M80,42 C90,60 90,80 80,98 C70,80 70,60 80,42 Z" fill="#D88C9A" stroke="#795A43" stroke-width="1.5"/>
+      <circle cx="80" cy="88" r="4" fill="#D5AE4D"/>
+      <path d="M0,26 C5,16 5,8 0,-2 C-5,8 -5,16 0,26 Z" fill="#D88C9A" transform="translate(0,2)"/>
+      <path d="M160,26 C165,16 165,8 160,-2 C155,8 155,16 160,26 Z" fill="#D88C9A" transform="translate(0,2)"/>
+      <path d="M0,186 C5,176 5,168 0,158 C-5,168 -5,176 0,186 Z" fill="#D88C9A" transform="translate(0,-28)"/>
+      <path d="M160,186 C165,176 165,168 160,158 C155,168 155,176 160,186 Z" fill="#D88C9A" transform="translate(0,-28)"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="480" fill="url(#lotus)"/>
+</svg>

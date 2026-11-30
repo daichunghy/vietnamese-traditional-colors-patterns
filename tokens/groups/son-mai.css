@@ -1,0 +1,15 @@
+/* son-mai palette, generated layer for vietnamese-traditional-colors-patterns.
+   Values identical to tokens/tokens.css; names and origins live in
+   tokens/groups/son-mai.json and groups/son-mai.md. */
+:root {
+  --son-mai-den: #1B1713; /* Đen / Black */
+  --son-mai-do-son: #A62B24; /* Đỏ son / Vermilion Red */
+  --son-mai-do-canh-gian: #6E2A1E; /* Đỏ cánh gián / Cockroach-Wing Red / Deep Reddish Brown */
+  --son-mai-vang: #C9A227; /* Vàng / Gold */
+  --son-mai-vang-dong: #A67C37; /* Vàng đồng / Bronze Gold */
+  --son-mai-bac: #C0C0C0; /* Bạc / Silver */
+  --son-mai-trang-vo-trung: #EDE6D6; /* Trắng vỏ trứng / Eggshell White */
+  --son-mai-xanh-la: #2F5D3A; /* Xanh lá / Green */
+  --son-mai-xanh-duong: #2E4A6B; /* Xanh dương / Blue */
+  --son-mai-nau: #5C3A28; /* Nâu / Brown */
+}

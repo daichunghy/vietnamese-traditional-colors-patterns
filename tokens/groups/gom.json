@@ -1,0 +1,119 @@
+{
+  "group": {
+    "$value": "Ceramics: Bat Trang and other Vietnamese lines",
+    "$type": "other",
+    "$description": "Full prose guide: groups/gom.md"
+  },
+  "color": {
+    "trang-men": {
+      "$value": "#EFE9DC",
+      "$type": "color",
+      "$description": "Trắng men / Glaze White. Pigment or material origin: White kaolin clay and transparent glaze. Digital approximation, as documented in groups/gom.md.",
+      "$extensions": {
+        "vn.name_vi": "Trắng men",
+        "vn.name_en": "Glaze White",
+        "vn.origin": "White kaolin clay and transparent glaze"
+      }
+    },
+    "xanh-lam": {
+      "$value": "#2C4E7A",
+      "$type": "color",
+      "$description": "Xanh lam / Cobalt Blue. Pigment or material origin: Cobalt oxide under a transparent glaze (men lam). Digital approximation, as documented in groups/gom.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh lam",
+        "vn.name_en": "Cobalt Blue",
+        "vn.origin": "Cobalt oxide under a transparent glaze (men lam)"
+      }
+    },
+    "xanh-cham": {
+      "$value": "#2E4B68",
+      "$type": "color",
+      "$description": "Xanh chàm / Indigo Blue. Pigment or material origin: Cobalt and iron-based blue pigments. Digital approximation, as documented in groups/gom.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh chàm",
+        "vn.name_en": "Indigo Blue",
+        "vn.origin": "Cobalt and iron-based blue pigments"
+      }
+    },
+    "xanh-ngoc": {
+      "$value": "#6F8F7B",
+      "$type": "color",
+      "$description": "Xanh ngọc / Celadon / Jade Green. Pigment or material origin: Iron oxide in a reducing kiln atmosphere (men ngọc). Digital approximation, as documented in groups/gom.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh ngọc",
+        "vn.name_en": "Celadon / Jade Green",
+        "vn.origin": "Iron oxide in a reducing kiln atmosphere (men ngọc)"
+      }
+    },
+    "xanh-reu": {
+      "$value": "#5E7A5A",
+      "$type": "color",
+      "$description": "Xanh rêu / Moss Green. Pigment or material origin: Iron and copper-based green glazes. Digital approximation, as documented in groups/gom.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh rêu",
+        "vn.name_en": "Moss Green",
+        "vn.origin": "Iron and copper-based green glazes"
+      }
+    },
+    "nau": {
+      "$value": "#6B4A2F",
+      "$type": "color",
+      "$description": "Nâu / Brown. Pigment or material origin: Iron oxide glazes and unglazed clay. Digital approximation, as documented in groups/gom.md.",
+      "$extensions": {
+        "vn.name_vi": "Nâu",
+        "vn.name_en": "Brown",
+        "vn.origin": "Iron oxide glazes and unglazed clay"
+      }
+    },
+    "nau-dat": {
+      "$value": "#7A5A3A",
+      "$type": "color",
+      "$description": "Nâu đất / Earth Brown. Pigment or material origin: Natural clay and iron-rich glazes. Digital approximation, as documented in groups/gom.md.",
+      "$extensions": {
+        "vn.name_vi": "Nâu đất",
+        "vn.name_en": "Earth Brown",
+        "vn.origin": "Natural clay and iron-rich glazes"
+      }
+    },
+    "do-nau": {
+      "$value": "#8A4B2F",
+      "$type": "color",
+      "$description": "Đỏ nâu / Reddish Brown. Pigment or material origin: Iron oxide in an oxidizing atmosphere. Digital approximation, as documented in groups/gom.md.",
+      "$extensions": {
+        "vn.name_vi": "Đỏ nâu",
+        "vn.name_en": "Reddish Brown",
+        "vn.origin": "Iron oxide in an oxidizing atmosphere"
+      }
+    },
+    "den": {
+      "$value": "#2B2320",
+      "$type": "color",
+      "$description": "Đen / Black. Pigment or material origin: Iron and manganese-based dark glazes. Digital approximation, as documented in groups/gom.md.",
+      "$extensions": {
+        "vn.name_vi": "Đen",
+        "vn.name_en": "Black",
+        "vn.origin": "Iron and manganese-based dark glazes"
+      }
+    },
+    "vang-nhat": {
+      "$value": "#D8C08A",
+      "$type": "color",
+      "$description": "Vàng nhạt / Pale Yellow. Pigment or material origin: Iron oxide and wood ash in the glaze. Digital approximation, as documented in groups/gom.md.",
+      "$extensions": {
+        "vn.name_vi": "Vàng nhạt",
+        "vn.name_en": "Pale Yellow",
+        "vn.origin": "Iron oxide and wood ash in the glaze"
+      }
+    },
+    "xam-tro": {
+      "$value": "#9A968C",
+      "$type": "color",
+      "$description": "Xám tro / Ash Grey. Pigment or material origin: Wood ash and mineral deposits in the glaze. Digital approximation, as documented in groups/gom.md.",
+      "$extensions": {
+        "vn.name_vi": "Xám tro",
+        "vn.name_en": "Ash Grey",
+        "vn.origin": "Wood ash and mineral deposits in the glaze"
+      }
+    }
+  }
+}

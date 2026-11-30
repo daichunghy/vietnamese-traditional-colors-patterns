@@ -1,0 +1,339 @@
+{
+  "group": {
+    "$value": "Traditional motifs",
+    "$type": "other",
+    "$description": "Full prose guide: groups/hoa-tiet.md"
+  },
+  "color": {
+    "dong-do": {
+      "$value": "#996443",
+      "$type": "color",
+      "$description": "Đồng đỏ / Reddish Bronze. Pigment or material origin: Copper-rich bronze alloy. Motif family: Dong Son bronze drum. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Đồng đỏ",
+        "vn.name_en": "Reddish Bronze",
+        "vn.origin": "Copper-rich bronze alloy",
+        "vn.family": "Dong Son bronze drum"
+      }
+    },
+    "dong-vang": {
+      "$value": "#B28A4A",
+      "$type": "color",
+      "$description": "Đồng vàng / Golden Bronze. Pigment or material origin: Bronze alloy with a warmer metallic appearance. Motif family: Dong Son bronze drum. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Đồng vàng",
+        "vn.name_en": "Golden Bronze",
+        "vn.origin": "Bronze alloy with a warmer metallic appearance",
+        "vn.family": "Dong Son bronze drum"
+      }
+    },
+    "dong-co": {
+      "$value": "#76563A",
+      "$type": "color",
+      "$description": "Đồng cổ / Antique Bronze. Pigment or material origin: Aged bronze surface. Motif family: Dong Son bronze drum. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Đồng cổ",
+        "vn.name_en": "Antique Bronze",
+        "vn.origin": "Aged bronze surface",
+        "vn.family": "Dong Son bronze drum"
+      }
+    },
+    "xanh-dong-co": {
+      "$value": "#687C68",
+      "$type": "color",
+      "$description": "Xanh đồng cổ / Verdigris Green. Pigment or material origin: Green oxidation products on bronze. Motif family: Dong Son bronze drum. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh đồng cổ",
+        "vn.name_en": "Verdigris Green",
+        "vn.origin": "Green oxidation products on bronze",
+        "vn.family": "Dong Son bronze drum"
+      }
+    },
+    "xam-dong": {
+      "$value": "#77776D",
+      "$type": "color",
+      "$description": "Xám đồng / Bronze Grey. Pigment or material origin: Aged or weathered bronze surface. Motif family: Dong Son bronze drum. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xám đồng",
+        "vn.name_en": "Bronze Grey",
+        "vn.origin": "Aged or weathered bronze surface",
+        "vn.family": "Dong Son bronze drum"
+      }
+    },
+    "nau-patina": {
+      "$value": "#594637",
+      "$type": "color",
+      "$description": "Nâu patina / Brown Patina. Pigment or material origin: Oxidized bronze and surface deposits. Motif family: Dong Son bronze drum. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Nâu patina",
+        "vn.name_en": "Brown Patina",
+        "vn.origin": "Oxidized bronze and surface deposits",
+        "vn.family": "Dong Son bronze drum"
+      }
+    },
+    "den-dong": {
+      "$value": "#302C28",
+      "$type": "color",
+      "$description": "Đen đồng / Dark Bronze. Pigment or material origin: Darkened bronze surface and shadow. Motif family: Dong Son bronze drum. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Đen đồng",
+        "vn.name_en": "Dark Bronze",
+        "vn.origin": "Darkened bronze surface and shadow",
+        "vn.family": "Dong Son bronze drum"
+      }
+    },
+    "hong-sen": {
+      "$value": "#D88C9A",
+      "$type": "color",
+      "$description": "Hồng sen / Lotus Pink. Pigment or material origin: Pink lotus petals. Motif family: Lotus. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Hồng sen",
+        "vn.name_en": "Lotus Pink",
+        "vn.origin": "Pink lotus petals",
+        "vn.family": "Lotus"
+      }
+    },
+    "hong-phan": {
+      "$value": "#E8B9C2",
+      "$type": "color",
+      "$description": "Hồng phấn / Soft Petal Pink. Pigment or material origin: Pale pink lotus petals. Motif family: Lotus. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Hồng phấn",
+        "vn.name_en": "Soft Petal Pink",
+        "vn.origin": "Pale pink lotus petals",
+        "vn.family": "Lotus"
+      }
+    },
+    "trang-sen": {
+      "$value": "#F0E9DD",
+      "$type": "color",
+      "$description": "Trắng sen / Lotus White. Pigment or material origin: White lotus petals. Motif family: Lotus. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Trắng sen",
+        "vn.name_en": "Lotus White",
+        "vn.origin": "White lotus petals",
+        "vn.family": "Lotus"
+      }
+    },
+    "vang-nhuy": {
+      "$value": "#D5AE4D",
+      "$type": "color",
+      "$description": "Vàng nhụy / Golden Yellow. Pigment or material origin: Lotus stamens and pollen. Motif family: Lotus. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Vàng nhụy",
+        "vn.name_en": "Golden Yellow",
+        "vn.origin": "Lotus stamens and pollen",
+        "vn.family": "Lotus"
+      }
+    },
+    "xanh-la-sen": {
+      "$value": "#607E55",
+      "$type": "color",
+      "$description": "Xanh lá sen / Lotus Leaf Green. Pigment or material origin: Fresh lotus leaves. Motif family: Lotus. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh lá sen",
+        "vn.name_en": "Lotus Leaf Green",
+        "vn.origin": "Fresh lotus leaves",
+        "vn.family": "Lotus"
+      }
+    },
+    "xanh-reu-sen": {
+      "$value": "#53684B",
+      "$type": "color",
+      "$description": "Xanh rêu / Moss Green. Pigment or material origin: Mature lotus foliage and aquatic vegetation. Motif family: Lotus. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh rêu",
+        "vn.name_en": "Moss Green",
+        "vn.origin": "Mature lotus foliage and aquatic vegetation",
+        "vn.family": "Lotus"
+      }
+    },
+    "nau-hat-sen": {
+      "$value": "#795A43",
+      "$type": "color",
+      "$description": "Nâu hạt sen / Lotus Seed Brown. Pigment or material origin: Dried lotus seeds and seed pods. Motif family: Lotus. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Nâu hạt sen",
+        "vn.name_en": "Lotus Seed Brown",
+        "vn.origin": "Dried lotus seeds and seed pods",
+        "vn.family": "Lotus"
+      }
+    },
+    "nau-dong-lac": {
+      "$value": "#72513A",
+      "$type": "color",
+      "$description": "Nâu đồng / Bronze Brown. Pigment or material origin: Aged bronze. Motif family: Lac bird. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Nâu đồng",
+        "vn.name_en": "Bronze Brown",
+        "vn.origin": "Aged bronze",
+        "vn.family": "Lac bird"
+      }
+    },
+    "den-nau-lac": {
+      "$value": "#352D27",
+      "$type": "color",
+      "$description": "Đen nâu / Dark Brown. Pigment or material origin: Darkened bronze and recessed surfaces. Motif family: Lac bird. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Đen nâu",
+        "vn.name_en": "Dark Brown",
+        "vn.origin": "Darkened bronze and recessed surfaces",
+        "vn.family": "Lac bird"
+      }
+    },
+    "xanh-nuoc-bien": {
+      "$value": "#477C99",
+      "$type": "color",
+      "$description": "Xanh nước biển / Sea Blue. Pigment or material origin: Deep and clear water. Motif family: Water waves. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh nước biển",
+        "vn.name_en": "Sea Blue",
+        "vn.origin": "Deep and clear water",
+        "vn.family": "Water waves"
+      }
+    },
+    "xanh-lam-nhat": {
+      "$value": "#A9C7D3",
+      "$type": "color",
+      "$description": "Xanh lam nhạt / Pale Water Blue. Pigment or material origin: Reflected light on water. Motif family: Water waves. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh lam nhạt",
+        "vn.name_en": "Pale Water Blue",
+        "vn.origin": "Reflected light on water",
+        "vn.family": "Water waves"
+      }
+    },
+    "xanh-ngoc-song": {
+      "$value": "#5B9A91",
+      "$type": "color",
+      "$description": "Xanh ngọc / Jade Blue-Green. Pigment or material origin: Shallow water and aquatic tones. Motif family: Water waves. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh ngọc",
+        "vn.name_en": "Jade Blue-Green",
+        "vn.origin": "Shallow water and aquatic tones",
+        "vn.family": "Water waves"
+      }
+    },
+    "xanh-reu-song": {
+      "$value": "#657B60",
+      "$type": "color",
+      "$description": "Xanh rêu / Water Moss Green. Pigment or material origin: Aquatic vegetation. Motif family: Water waves. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh rêu",
+        "vn.name_en": "Water Moss Green",
+        "vn.origin": "Aquatic vegetation",
+        "vn.family": "Water waves"
+      }
+    },
+    "trang-bot-song": {
+      "$value": "#E8E5DC",
+      "$type": "color",
+      "$description": "Trắng bọt sóng / Foam White. Pigment or material origin: White water foam. Motif family: Water waves. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Trắng bọt sóng",
+        "vn.name_en": "Foam White",
+        "vn.origin": "White water foam",
+        "vn.family": "Water waves"
+      }
+    },
+    "xam-nuoc": {
+      "$value": "#87969A",
+      "$type": "color",
+      "$description": "Xám nước / Water Grey. Pigment or material origin: Overcast reflections on water. Motif family: Water waves. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xám nước",
+        "vn.name_en": "Water Grey",
+        "vn.origin": "Overcast reflections on water",
+        "vn.family": "Water waves"
+      }
+    },
+    "xanh-den": {
+      "$value": "#263F4A",
+      "$type": "color",
+      "$description": "Xanh đen / Deep Water Navy. Pigment or material origin: Deep or shadowed water. Motif family: Water waves. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh đen",
+        "vn.name_en": "Deep Water Navy",
+        "vn.origin": "Deep or shadowed water",
+        "vn.family": "Water waves"
+      }
+    },
+    "trang-may": {
+      "$value": "#E8E2D6",
+      "$type": "color",
+      "$description": "Trắng mây / Cloud White. Pigment or material origin: White clouds. Motif family: Stylized clouds. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Trắng mây",
+        "vn.name_en": "Cloud White",
+        "vn.origin": "White clouds",
+        "vn.family": "Stylized clouds"
+      }
+    },
+    "xam-may": {
+      "$value": "#A7A39A",
+      "$type": "color",
+      "$description": "Xám mây / Cloud Grey. Pigment or material origin: Overcast clouds. Motif family: Stylized clouds. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xám mây",
+        "vn.name_en": "Cloud Grey",
+        "vn.origin": "Overcast clouds",
+        "vn.family": "Stylized clouds"
+      }
+    },
+    "vang-kim": {
+      "$value": "#B99A5A",
+      "$type": "color",
+      "$description": "Vàng kim / Antique Gold. Pigment or material origin: Gold leaf and metallic decorative finishes. Motif family: Stylized clouds. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Vàng kim",
+        "vn.name_en": "Antique Gold",
+        "vn.origin": "Gold leaf and metallic decorative finishes",
+        "vn.family": "Stylized clouds"
+      }
+    },
+    "do-son-may": {
+      "$value": "#A83232",
+      "$type": "color",
+      "$description": "Đỏ son / Vermilion. Pigment or material origin: Traditional red decorative lacquer and red pigments. Motif family: Stylized clouds. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Đỏ son",
+        "vn.name_en": "Vermilion",
+        "vn.origin": "Traditional red decorative lacquer and red pigments",
+        "vn.family": "Stylized clouds"
+      }
+    },
+    "xanh-ngoc-may": {
+      "$value": "#60877A",
+      "$type": "color",
+      "$description": "Xanh ngọc / Jade Green. Pigment or material origin: Jade and green decorative finishes. Motif family: Stylized clouds. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh ngọc",
+        "vn.name_en": "Jade Green",
+        "vn.origin": "Jade and green decorative finishes",
+        "vn.family": "Stylized clouds"
+      }
+    },
+    "xanh-lam-co": {
+      "$value": "#405D79",
+      "$type": "color",
+      "$description": "Xanh lam cổ / Traditional Blue. Pigment or material origin: Blue ceramic and textile decoration. Motif family: Stylized clouds. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh lam cổ",
+        "vn.name_en": "Traditional Blue",
+        "vn.origin": "Blue ceramic and textile decoration",
+        "vn.family": "Stylized clouds"
+      }
+    },
+    "nau-go": {
+      "$value": "#76533C",
+      "$type": "color",
+      "$description": "Nâu gỗ / Wood Brown. Pigment or material origin: Traditional carved wooden surfaces. Motif family: Stylized clouds. Digital approximation, as documented in groups/hoa-tiet.md.",
+      "$extensions": {
+        "vn.name_vi": "Nâu gỗ",
+        "vn.name_en": "Wood Brown",
+        "vn.origin": "Traditional carved wooden surfaces",
+        "vn.family": "Stylized clouds"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+  <title>Chim Lac (Lac bird), stylized silhouette. Elongated body, long beak, geometric feather strokes, after the bird registers on Dong Son drums described in groups/hoa-tiet.md section 4. A contemporary stylization, not an archaeological reproduction.</title>
+  <rect width="320" height="200" fill="#F0E9DD"/>
+  <polygon points="40,126 6,104 16,136 4,158 48,140" fill="#76563A"/>
+  <path d="M36,128 C90,92 168,80 226,92 C246,96 258,106 262,116 L236,118 C190,112 120,118 60,140 Z" fill="#B28A4A"/>
+  <circle cx="252" cy="103" r="13" fill="#B28A4A"/>
+  <polygon points="262,99 310,107 262,114" fill="#996443"/>
+  <circle cx="256" cy="101" r="3" fill="#302C28"/>
+  <path d="M108,97 C138,64 186,58 216,74 C188,76 156,87 136,106 Z" fill="#76563A"/>
+  <path d="M126,94 C150,74 180,66 202,72" fill="none" stroke="#594637" stroke-width="2.5"/>
+  <path d="M140,100 C162,84 186,78 204,82" fill="none" stroke="#594637" stroke-width="2.5"/>
+  <line x1="148" y1="136" x2="140" y2="168" stroke="#594637" stroke-width="4" stroke-linecap="round"/>
+  <line x1="176" y1="134" x2="172" y2="168" stroke="#594637" stroke-width="4" stroke-linecap="round"/>
+  <line x1="140" y1="168" x2="128" y2="174" stroke="#594637" stroke-width="3" stroke-linecap="round"/>
+  <line x1="172" y1="168" x2="160" y2="174" stroke="#594637" stroke-width="3" stroke-linecap="round"/>
+</svg>

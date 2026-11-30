@@ -1,0 +1,12 @@
+/* dong-ho palette, generated layer for vietnamese-traditional-colors-patterns.
+   Values identical to tokens/tokens.css; names and origins live in
+   tokens/groups/dong-ho.json and groups/dong-ho.md. */
+:root {
+  --dong-ho-do-son: #B1272D; /* Đỏ son / Vermilion Red */
+  --dong-ho-vang-nghe: #E3A72F; /* Vàng nghệ / Turmeric Yellow */
+  --dong-ho-vang-dat: #C7952B; /* Vàng đất / Earth Yellow / Ochre Yellow */
+  --dong-ho-xanh-la: #4F7A3A; /* Xanh lá cây / Leaf Green */
+  --dong-ho-xanh-cham: #2D4E6B; /* Xanh chàm / Indigo Blue */
+  --dong-ho-den: #1F1A17; /* Đen / Black */
+  --dong-ho-trang-diep: #F2EAD8; /* Trắng điệp / Iridescent White */
+}

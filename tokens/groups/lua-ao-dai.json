@@ -1,0 +1,119 @@
+{
+  "group": {
+    "$value": "Silk and ao dai",
+    "$type": "other",
+    "$description": "Full prose guide: groups/lua-ao-dai.md"
+  },
+  "color": {
+    "trang-nga": {
+      "$value": "#F2E8D5",
+      "$type": "color",
+      "$description": "Trắng ngà / Ivory White. Pigment or material origin: Natural undyed silk; the warm ivory tone of silk fibres. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$extensions": {
+        "vn.name_vi": "Trắng ngà",
+        "vn.name_en": "Ivory White",
+        "vn.origin": "Natural undyed silk; the warm ivory tone of silk fibres"
+      }
+    },
+    "trang-to": {
+      "$value": "#E8DFC9",
+      "$type": "color",
+      "$description": "Trắng tơ / Natural Silk White. Pigment or material origin: Undyed silk yarn and woven silk. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$extensions": {
+        "vn.name_vi": "Trắng tơ",
+        "vn.name_en": "Natural Silk White",
+        "vn.origin": "Undyed silk yarn and woven silk"
+      }
+    },
+    "vang-to": {
+      "$value": "#C9A44C",
+      "$type": "color",
+      "$description": "Vàng tơ / Silk Gold. Pigment or material origin: Natural silk yellow; yellow plant dyes, including pagoda tree flowers. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$extensions": {
+        "vn.name_vi": "Vàng tơ",
+        "vn.name_en": "Silk Gold",
+        "vn.origin": "Natural silk yellow; yellow plant dyes, including pagoda tree flowers"
+      }
+    },
+    "do-son": {
+      "$value": "#A83232",
+      "$type": "color",
+      "$description": "Đỏ son / Vermilion Red. Pigment or material origin: Sappanwood (gỗ vang) and other traditional red plant dyes. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$extensions": {
+        "vn.name_vi": "Đỏ son",
+        "vn.name_en": "Vermilion Red",
+        "vn.origin": "Sappanwood (gỗ vang) and other traditional red plant dyes"
+      }
+    },
+    "do-canh-sen": {
+      "$value": "#D98291",
+      "$type": "color",
+      "$description": "Đỏ cánh sen / Lotus Pink. Pigment or material origin: Sappanwood-based red dye, modified through dyeing conditions (aesthetic approximation). Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$extensions": {
+        "vn.name_vi": "Đỏ cánh sen",
+        "vn.name_en": "Lotus Pink",
+        "vn.origin": "Sappanwood-based red dye, modified through dyeing conditions (aesthetic approximation)"
+      }
+    },
+    "tim-hue": {
+      "$value": "#66516F",
+      "$type": "color",
+      "$description": "Tím Huế / Hue Imperial Purple. Pigment or material origin: Historically associated with purple textile dyeing; exact sources varied. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$extensions": {
+        "vn.name_vi": "Tím Huế",
+        "vn.name_en": "Hue Imperial Purple",
+        "vn.origin": "Historically associated with purple textile dyeing; exact sources varied"
+      }
+    },
+    "xanh-cham": {
+      "$value": "#263E59",
+      "$type": "color",
+      "$description": "Xanh chàm / Indigo Blue. Pigment or material origin: Indigo plants (cây chàm, Indigofera species). Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh chàm",
+        "vn.name_en": "Indigo Blue",
+        "vn.origin": "Indigo plants (cây chàm, Indigofera species)"
+      }
+    },
+    "xanh-luc-bao": {
+      "$value": "#557A63",
+      "$type": "color",
+      "$description": "Xanh lục bảo / Jade Green. Pigment or material origin: Plant-based yellow and indigo dye combinations. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh lục bảo",
+        "vn.name_en": "Jade Green",
+        "vn.origin": "Plant-based yellow and indigo dye combinations"
+      }
+    },
+    "nau-canh-gian": {
+      "$value": "#70452F",
+      "$type": "color",
+      "$description": "Nâu cánh gián / Lacquer Brown. Pigment or material origin: Củ nâu (Dioscorea cirrhosa), traditionally used for brown dyeing. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$extensions": {
+        "vn.name_vi": "Nâu cánh gián",
+        "vn.name_en": "Lacquer Brown",
+        "vn.origin": "Củ nâu (Dioscorea cirrhosa), traditionally used for brown dyeing"
+      }
+    },
+    "nau-dat": {
+      "$value": "#604638",
+      "$type": "color",
+      "$description": "Nâu đất / Earth Brown. Pigment or material origin: Plant-derived brown dyes, tannin-rich materials and củ nâu. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$extensions": {
+        "vn.name_vi": "Nâu đất",
+        "vn.name_en": "Earth Brown",
+        "vn.origin": "Plant-derived brown dyes, tannin-rich materials and củ nâu"
+      }
+    },
+    "den-huyen": {
+      "$value": "#242323",
+      "$type": "color",
+      "$description": "Đen huyền / Deep Black. Pigment or material origin: Traditional dark dyeing with plant materials and mud-based processes. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$extensions": {
+        "vn.name_vi": "Đen huyền",
+        "vn.name_en": "Deep Black",
+        "vn.origin": "Traditional dark dyeing with plant materials and mud-based processes"
+      }
+    }
+  }
+}

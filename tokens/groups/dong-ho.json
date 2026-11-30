@@ -1,0 +1,79 @@
+{
+  "group": {
+    "$value": "Dong Ho folk paintings",
+    "$type": "other",
+    "$description": "Full prose guide: groups/dong-ho.md"
+  },
+  "color": {
+    "do-son": {
+      "$value": "#B1272D",
+      "$type": "color",
+      "$description": "Đỏ son / Vermilion Red. Pigment or material origin: Red earth / cinnabar-based red pigment, red ochre and mineral reds. Digital approximation, as documented in groups/dong-ho.md.",
+      "$extensions": {
+        "vn.name_vi": "Đỏ son",
+        "vn.name_en": "Vermilion Red",
+        "vn.origin": "Red earth / cinnabar-based red pigment, red ochre and mineral reds"
+      }
+    },
+    "vang-nghe": {
+      "$value": "#E3A72F",
+      "$type": "color",
+      "$description": "Vàng nghệ / Turmeric Yellow. Pigment or material origin: Turmeric (củ nghệ). Digital approximation, as documented in groups/dong-ho.md.",
+      "$extensions": {
+        "vn.name_vi": "Vàng nghệ",
+        "vn.name_en": "Turmeric Yellow",
+        "vn.origin": "Turmeric (củ nghệ)"
+      }
+    },
+    "vang-dat": {
+      "$value": "#C7952B",
+      "$type": "color",
+      "$description": "Vàng đất / Earth Yellow / Ochre Yellow. Pigment or material origin: Yellow ochre / earth pigment. Digital approximation, as documented in groups/dong-ho.md.",
+      "$extensions": {
+        "vn.name_vi": "Vàng đất",
+        "vn.name_en": "Earth Yellow / Ochre Yellow",
+        "vn.origin": "Yellow ochre / earth pigment"
+      }
+    },
+    "xanh-la": {
+      "$value": "#4F7A3A",
+      "$type": "color",
+      "$description": "Xanh lá cây / Leaf Green. Pigment or material origin: Indigo mixed with yellow; green earth pigments. Digital approximation, as documented in groups/dong-ho.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh lá cây",
+        "vn.name_en": "Leaf Green",
+        "vn.origin": "Indigo mixed with yellow; green earth pigments"
+      }
+    },
+    "xanh-cham": {
+      "$value": "#2D4E6B",
+      "$type": "color",
+      "$description": "Xanh chàm / Indigo Blue. Pigment or material origin: Indigo (cây chàm). Digital approximation, as documented in groups/dong-ho.md.",
+      "$extensions": {
+        "vn.name_vi": "Xanh chàm",
+        "vn.name_en": "Indigo Blue",
+        "vn.origin": "Indigo (cây chàm)"
+      }
+    },
+    "den": {
+      "$value": "#1F1A17",
+      "$type": "color",
+      "$description": "Đen / Black. Pigment or material origin: Burned bamboo leaves / soot-based black. Digital approximation, as documented in groups/dong-ho.md.",
+      "$extensions": {
+        "vn.name_vi": "Đen",
+        "vn.name_en": "Black",
+        "vn.origin": "Burned bamboo leaves / soot-based black"
+      }
+    },
+    "trang-diep": {
+      "$value": "#F2EAD8",
+      "$type": "color",
+      "$description": "Trắng điệp / Iridescent White. Pigment or material origin: Ground oyster / scallop shell (vỏ điệp) mixed with sticky rice paste. Digital approximation, as documented in groups/dong-ho.md.",
+      "$extensions": {
+        "vn.name_vi": "Trắng điệp",
+        "vn.name_en": "Iridescent White",
+        "vn.origin": "Ground oyster / scallop shell (vỏ điệp) mixed with sticky rice paste"
+      }
+    }
+  }
+}

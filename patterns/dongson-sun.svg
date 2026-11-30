@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <title>Dong Son bronze drum sun medallion, stylized. Central 14-rayed sun with concentric bands, after the Ngoc Lu drum composition described in groups/hoa-tiet.md section 2. This is a simplified emblem, not an archaeological reproduction.</title>
+  <rect width="400" height="400" fill="#F0E9DD"/>
+  <circle cx="200" cy="200" r="192" fill="#302C28"/>
+  <circle cx="200" cy="200" r="188" fill="none" stroke="#687C68" stroke-width="12" stroke-dasharray="10 9"/>
+  <circle cx="200" cy="200" r="168" fill="none" stroke="#B28A4A" stroke-width="3"/>
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#76563A" stroke-width="10" stroke-dasharray="0.1 12.57" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="128" fill="none" stroke="#996443" stroke-width="2"/>
+  <g stroke="#B28A4A" stroke-width="7" stroke-linecap="round">
+    <line x1="200" y1="168" x2="200" y2="98"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(25.714 200 200)"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(51.429 200 200)"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(77.143 200 200)"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(102.857 200 200)"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(128.571 200 200)"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(154.286 200 200)"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(180 200 200)"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(205.714 200 200)"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(231.429 200 200)"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(257.143 200 200)"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(282.857 200 200)"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(308.571 200 200)"/>
+    <line x1="200" y1="168" x2="200" y2="98" transform="rotate(334.286 200 200)"/>
+  </g>
+  <circle cx="200" cy="200" r="27" fill="#B28A4A"/>
+  <circle cx="200" cy="200" r="12" fill="#302C28"/>
+</svg>

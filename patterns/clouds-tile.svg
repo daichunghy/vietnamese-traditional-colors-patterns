@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420">
+  <title>Stylized cloud curls seamless tile (may cuon). Palette: hoa-tiet cloud family (groups/hoa-tiet.md section 6). Spiral curls with round caps; the two curls sit on a 140px grid offset so the tile repeats.</title>
+  <defs>
+    <pattern id="clouds" width="140" height="140" patternUnits="userSpaceOnUse">
+      <rect width="140" height="140" fill="#E8E2D6"/>
+      <path d="M48,22 a27,27 0 1 1 -27,27 a19,19 0 1 0 19,-19 a12,12 0 1 1 -12,12" fill="none" stroke="#405D79" stroke-width="5" stroke-linecap="round"/>
+      <path d="M112,86 a20,20 0 1 1 -20,20 a13,13 0 1 0 13,-13 a8,8 0 1 1 -8,8" fill="none" stroke="#60877A" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="114" cy="30" r="4" fill="#B99A5A"/>
+      <circle cx="26" cy="118" r="4" fill="#B99A5A"/>
+      <path d="M84,124 a10,10 0 1 1 -10,10" fill="none" stroke="#A7A39A" stroke-width="3" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect width="420" height="420" fill="url(#clouds)"/>
+</svg>

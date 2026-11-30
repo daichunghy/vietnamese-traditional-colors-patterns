@@ -1,0 +1,73 @@
+GIMP Palette
+Name: Vietnamese Traditional Colors and Patterns
+Columns: 7
+#
+177  39  45	dong-ho-do-son Đỏ son
+227 167  47	dong-ho-vang-nghe Vàng nghệ
+199 149  43	dong-ho-vang-dat Vàng đất
+ 79 122  58	dong-ho-xanh-la Xanh lá cây
+ 45  78 107	dong-ho-xanh-cham Xanh chàm
+ 31  26  23	dong-ho-den Đen
+242 234 216	dong-ho-trang-diep Trắng điệp
+ 27  23  19	son-mai-den Đen
+166  43  36	son-mai-do-son Đỏ son
+110  42  30	son-mai-do-canh-gian Đỏ cánh gián
+201 162  39	son-mai-vang Vàng
+166 124  55	son-mai-vang-dong Vàng đồng
+192 192 192	son-mai-bac Bạc
+237 230 214	son-mai-trang-vo-trung Trắng vỏ trứng
+ 47  93  58	son-mai-xanh-la Xanh lá
+ 46  74 107	son-mai-xanh-duong Xanh dương
+ 92  58  40	son-mai-nau Nâu
+239 233 220	gom-trang-men Trắng men
+ 44  78 122	gom-xanh-lam Xanh lam
+ 46  75 104	gom-xanh-cham Xanh chàm
+111 143 123	gom-xanh-ngoc Xanh ngọc
+ 94 122  90	gom-xanh-reu Xanh rêu
+107  74  47	gom-nau Nâu
+122  90  58	gom-nau-dat Nâu đất
+138  75  47	gom-do-nau Đỏ nâu
+ 43  35  32	gom-den Đen
+216 192 138	gom-vang-nhat Vàng nhạt
+154 150 140	gom-xam-tro Xám tro
+242 232 213	lua-ao-dai-trang-nga Trắng ngà
+232 223 201	lua-ao-dai-trang-to Trắng tơ
+201 164  76	lua-ao-dai-vang-to Vàng tơ
+168  50  50	lua-ao-dai-do-son Đỏ son
+217 130 145	lua-ao-dai-do-canh-sen Đỏ cánh sen
+102  81 111	lua-ao-dai-tim-hue Tím Huế
+ 38  62  89	lua-ao-dai-xanh-cham Xanh chàm
+ 85 122  99	lua-ao-dai-xanh-luc-bao Xanh lục bảo
+112  69  47	lua-ao-dai-nau-canh-gian Nâu cánh gián
+ 96  70  56	lua-ao-dai-nau-dat Nâu đất
+ 36  35  35	lua-ao-dai-den-huyen Đen huyền
+153 100  67	hoa-tiet-dong-do Đồng đỏ
+178 138  74	hoa-tiet-dong-vang Đồng vàng
+118  86  58	hoa-tiet-dong-co Đồng cổ
+104 124 104	hoa-tiet-xanh-dong-co Xanh đồng cổ
+119 119 109	hoa-tiet-xam-dong Xám đồng
+ 89  70  55	hoa-tiet-nau-patina Nâu patina
+ 48  44  40	hoa-tiet-den-dong Đen đồng
+216 140 154	hoa-tiet-hong-sen Hồng sen
+232 185 194	hoa-tiet-hong-phan Hồng phấn
+240 233 221	hoa-tiet-trang-sen Trắng sen
+213 174  77	hoa-tiet-vang-nhuy Vàng nhụy
+ 96 126  85	hoa-tiet-xanh-la-sen Xanh lá sen
+ 83 104  75	hoa-tiet-xanh-reu-sen Xanh rêu
+121  90  67	hoa-tiet-nau-hat-sen Nâu hạt sen
+114  81  58	hoa-tiet-nau-dong-lac Nâu đồng
+ 53  45  39	hoa-tiet-den-nau-lac Đen nâu
+ 71 124 153	hoa-tiet-xanh-nuoc-bien Xanh nước biển
+169 199 211	hoa-tiet-xanh-lam-nhat Xanh lam nhạt
+ 91 154 145	hoa-tiet-xanh-ngoc-song Xanh ngọc
+101 123  96	hoa-tiet-xanh-reu-song Xanh rêu
+232 229 220	hoa-tiet-trang-bot-song Trắng bọt sóng
+135 150 154	hoa-tiet-xam-nuoc Xám nước
+ 38  63  74	hoa-tiet-xanh-den Xanh đen
+232 226 214	hoa-tiet-trang-may Trắng mây
+167 163 154	hoa-tiet-xam-may Xám mây
+185 154  90	hoa-tiet-vang-kim Vàng kim
+168  50  50	hoa-tiet-do-son-may Đỏ son
+ 96 135 122	hoa-tiet-xanh-ngoc-may Xanh ngọc
+ 64  93 121	hoa-tiet-xanh-lam-co Xanh lam cổ
+118  83  60	hoa-tiet-nau-go Nâu gỗ
