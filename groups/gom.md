@@ -16,9 +16,9 @@ Ceramic colors are approximations of fired glazes, not paint colors. The same gl
 |---|---|---|---|
 | Trắng men | Glaze White | `#EFE9DC` | Men trắng and men trắng ngà glaze families; swatch is not a measured sample |
 | Xanh lam | Blue-and-White Glaze Blue | `#2C4E7A` | Men lam / hoa lam: blue-painted decoration; exact colorant chemistry not established |
-| Xanh chàm | Blue-Black Glaze Reference | `#2E4B68` | Blue-black tone documented in 15th–16th-century Bát Tràng hoa lam wares |
+| Xanh chàm | Blue-Black Glaze Reference | `#2E4B68` | Blue-black tone documented in 15th-16th-century Bát Tràng hoa lam wares |
 | Xanh ngọc | Celadon / Jade Green | `#6F8F7B` | Men ngọc (celadon) glaze family; exact composition and firing conditions vary |
-| Xanh rêu | Moss Green | `#5E7A5A` | Men xanh rêu documented in 16th–17th-century Bát Tràng wares; exact recipe not established |
+| Xanh rêu | Moss Green | `#5E7A5A` | Men xanh rêu documented in 16th-17th-century Bát Tràng wares; exact recipe not established |
 | Nâu | Brown | `#6B4A2F` | Brown glaze family documented in Bát Tràng wares; specific recipe not established |
 | Nâu đất | Earth Brown | `#7A5A3A` | Earth/clay body and brown-glaze visual reference; not a standardized named glaze |
 | Đỏ nâu | Reddish Brown | `#8A4B2F` | Reddish-brown ceramic surface reference; specific pigment chemistry not established |
