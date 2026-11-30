@@ -32,6 +32,8 @@ def main():
             for ref in parser.refs:
                 if not (GALLERY / ref).exists():
                     errors.append(f"gallery/{name} references missing asset: {ref}")
+    if not (ROOT / "research/sources.json").exists():
+        errors.append("missing research/sources.json")
     manifest_path = ROOT / "tokens/index.json"
     if manifest_path.exists():
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
@@ -41,7 +43,7 @@ def main():
                 if not path.exists():
                     errors.append(f"{group['slug']} missing {group['files'][key]}")
     js = (GALLERY / "tradition.js").read_text(encoding="utf-8") if (GALLERY / "tradition.js").exists() else ""
-    for feature in ("vn.origin", "Agent prompt guide", "Modern design applications", "Download SVG", "contrast"):
+    for feature in ("vn.origin", "vn.origin_status", "vn.origin_source_ids", "research/sources.json", "Agent prompt guide", "Modern design applications", "Download SVG", "contrast"):
         if feature not in js:
             errors.append(f"tradition.js missing expected feature: {feature}")
     for motif in ("lotus-tile.svg", "waves-tile.svg", "clouds-tile.svg", "dongson-sun.svg", "sawtooth-border.svg", "lac-bird.svg"):
