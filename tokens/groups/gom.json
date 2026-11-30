@@ -11,16 +11,16 @@
         "hex": "#EFE9DC"
       },
       "$type": "color",
-      "$description": "Trắng men / Glaze White. Origin: Warm white/ivory glaze appearance; museum sources document warm white and ivory glaze families, not this exact HEX or a specific kaolin recipe. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Trắng men / Glaze White. Men trắng and men trắng ngà glaze families are documented in Bát Tràng and historical Vietnamese ceramics; this swatch is not a measured glaze sample. Digital HEX remains unverified.",
       "$extensions": {
         "vn.name_vi": "Trắng men",
         "vn.name_en": "Glaze White",
-        "vn.origin": "Warm white/ivory glaze appearance; museum sources document warm white and ivory glaze families, not this exact HEX or a specific kaolin recipe.",
+        "vn.origin": "Men trắng and men trắng ngà glaze families are documented in Bát Tràng and historical Vietnamese ceramics; this swatch is not a measured glaze sample.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by nvmh-bat-trang-history-2021, nvmh-bat-trang-exhibition-2023. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
-        "vn.origin_status": "partially-documented",
+        "vn.provenance_note": "The cited museum source supports this glaze family or surface description, not the exact HEX or chemical recipe. Sources: nvmh-bat-trang-history-2021, nvmh-bat-trang-exhibition-2023.",
+        "vn.origin_status": "documented",
         "vn.origin_source_ids": [
           "nvmh-bat-trang-history-2021",
           "nvmh-bat-trang-exhibition-2023"
@@ -38,15 +38,15 @@
         "hex": "#2C4E7A"
       },
       "$type": "color",
-      "$description": "Xanh lam / Blue-and-White Glaze Blue. Origin: Men lam: blue brush-painted decoration under a white glaze; exact colorant chemistry is not specified in the cited museum records. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Xanh lam / Blue-and-White Glaze Blue. Men lam / hoa lam: blue-painted decoration on Bát Tràng wares; the cited museum records do not specify the colorant chemistry. Digital HEX remains unverified.",
       "$extensions": {
         "vn.name_vi": "Xanh lam",
         "vn.name_en": "Blue-and-White Glaze Blue",
-        "vn.origin": "Men lam: blue brush-painted decoration under a white glaze; exact colorant chemistry is not specified in the cited museum records.",
+        "vn.origin": "Men lam / hoa lam: blue-painted decoration on Bát Tràng wares; the cited museum records do not specify the colorant chemistry.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by nvmh-bat-trang-exhibition-2023. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.provenance_note": "The cited museum source supports this glaze family or surface description, not the exact HEX or chemical recipe. Sources: nvmh-bat-trang-exhibition-2023.",
         "vn.origin_status": "documented",
         "vn.origin_source_ids": [
           "nvmh-bat-trang-exhibition-2023"
@@ -64,17 +64,19 @@
         "hex": "#2E4B68"
       },
       "$type": "color",
-      "$description": "Xanh chàm / Indigo Blue. Origin: Blue-black visual reference within men lam decoration; no separate historical glaze formula is documented. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Xanh chàm / Indigo Blue. Blue-black tone documented in Bát Tràng hoa lam wares of the 15th–16th centuries; no separate glaze recipe is established. Digital HEX remains unverified.",
       "$extensions": {
         "vn.name_vi": "Xanh chàm",
         "vn.name_en": "Indigo Blue",
-        "vn.origin": "Blue-black visual reference within men lam decoration; no separate historical glaze formula is documented.",
+        "vn.origin": "Blue-black tone documented in Bát Tràng hoa lam wares of the 15th–16th centuries; no separate glaze recipe is established.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by . This evidence does not validate the HEX value, which remains an unverified digital approximation.",
-        "vn.origin_status": "interpretive",
-        "vn.origin_source_ids": []
+        "vn.provenance_note": "The cited museum source supports this glaze family or surface description, not the exact HEX or chemical recipe. Sources: nvmh-bat-trang-exhibition-2023.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "nvmh-bat-trang-exhibition-2023"
+        ]
       }
     },
     "xanh-ngoc": {
@@ -88,15 +90,15 @@
         "hex": "#6F8F7B"
       },
       "$type": "color",
-      "$description": "Xanh ngọc / Celadon / Jade Green. Origin: Men ngọc (celadon) glaze family; exact glaze composition and firing conditions are not established by cited museum sources. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Xanh ngọc / Celadon / Jade Green. Men ngọc (celadon) glaze family; the museum records describe several green and yellow-green shades, but not a single fixed composition. Digital HEX remains unverified.",
       "$extensions": {
         "vn.name_vi": "Xanh ngọc",
         "vn.name_en": "Celadon / Jade Green",
-        "vn.origin": "Men ngọc (celadon) glaze family; exact glaze composition and firing conditions are not established by cited museum sources.",
+        "vn.origin": "Men ngọc (celadon) glaze family; the museum records describe several green and yellow-green shades, but not a single fixed composition.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by nvmh-bat-trang-history-2021, nvmh-bat-trang-exhibition-2023. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.provenance_note": "The cited museum source supports this glaze family or surface description, not the exact HEX or chemical recipe. Sources: nvmh-bat-trang-history-2021, nvmh-bat-trang-exhibition-2023.",
         "vn.origin_status": "documented",
         "vn.origin_source_ids": [
           "nvmh-bat-trang-history-2021",
@@ -115,17 +117,19 @@
         "hex": "#5E7A5A"
       },
       "$type": "color",
-      "$description": "Xanh rêu / Moss Green. Origin: Green-glaze visual reference; exact composition is not documented in the cited sources. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Xanh rêu / Moss Green. Men xanh rêu is documented in Bát Tràng wares from the 16th–17th centuries; exact glaze chemistry is not established. Digital HEX remains unverified.",
       "$extensions": {
         "vn.name_vi": "Xanh rêu",
         "vn.name_en": "Moss Green",
-        "vn.origin": "Green-glaze visual reference; exact composition is not documented in the cited sources.",
+        "vn.origin": "Men xanh rêu is documented in Bát Tràng wares from the 16th–17th centuries; exact glaze chemistry is not established.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by . This evidence does not validate the HEX value, which remains an unverified digital approximation.",
-        "vn.origin_status": "interpretive",
-        "vn.origin_source_ids": []
+        "vn.provenance_note": "The cited museum source supports this glaze family or surface description, not the exact HEX or chemical recipe. Sources: nvmh-bat-trang-exhibition-2023.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "nvmh-bat-trang-exhibition-2023"
+        ]
       }
     },
     "nau": {
@@ -139,15 +143,15 @@
         "hex": "#6B4A2F"
       },
       "$type": "color",
-      "$description": "Nâu / Brown. Origin: Brown glaze family appears in documented Bát Tràng wares; the specific recipe is not established. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Nâu / Brown. Men nâu (brown glaze) is documented among historical Bát Tràng and Vietnamese ceramic glaze families; specific recipe not established. Digital HEX remains unverified.",
       "$extensions": {
         "vn.name_vi": "Nâu",
         "vn.name_en": "Brown",
-        "vn.origin": "Brown glaze family appears in documented Bát Tràng wares; the specific recipe is not established.",
+        "vn.origin": "Men nâu (brown glaze) is documented among historical Bát Tràng and Vietnamese ceramic glaze families; specific recipe not established.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by nvmh-bat-trang-history-2021, nvmh-bat-trang-exhibition-2023. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.provenance_note": "The cited museum source supports this glaze family or surface description, not the exact HEX or chemical recipe. Sources: nvmh-bat-trang-history-2021, nvmh-bat-trang-exhibition-2023.",
         "vn.origin_status": "documented",
         "vn.origin_source_ids": [
           "nvmh-bat-trang-history-2021",
@@ -166,15 +170,15 @@
         "hex": "#7A5A3A"
       },
       "$type": "color",
-      "$description": "Nâu đất / Earth Brown. Origin: Earth/clay body and brown-glaze visual reference; not a standardized named glaze. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Nâu đất / Earth Brown. Earth/clay body and brown-glaze visual reference; not a standardized named Bát Tràng glaze. Digital HEX remains unverified.",
       "$extensions": {
         "vn.name_vi": "Nâu đất",
         "vn.name_en": "Earth Brown",
-        "vn.origin": "Earth/clay body and brown-glaze visual reference; not a standardized named glaze.",
+        "vn.origin": "Earth/clay body and brown-glaze visual reference; not a standardized named Bát Tràng glaze.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by . This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.provenance_note": "This is a contemporary visual reference; the cited sources do not establish it as a distinct historical glaze family. HEX remains an unverified digital approximation.",
         "vn.origin_status": "interpretive",
         "vn.origin_source_ids": []
       }
@@ -190,7 +194,7 @@
         "hex": "#8A4B2F"
       },
       "$type": "color",
-      "$description": "Đỏ nâu / Reddish Brown. Origin: Reddish-brown ceramic surface reference; specific pigment chemistry is not established. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Đỏ nâu / Reddish Brown. Reddish-brown ceramic surface reference; specific pigment chemistry is not established. Digital HEX remains unverified.",
       "$extensions": {
         "vn.name_vi": "Đỏ nâu",
         "vn.name_en": "Reddish Brown",
@@ -198,7 +202,7 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by . This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.provenance_note": "This is a contemporary visual reference; the cited sources do not establish it as a distinct historical glaze family. HEX remains an unverified digital approximation.",
         "vn.origin_status": "interpretive",
         "vn.origin_source_ids": []
       }
@@ -214,15 +218,15 @@
         "hex": "#2B2320"
       },
       "$type": "color",
-      "$description": "Đen / Black. Origin: Dark ceramic surface reference; no separate black glaze formula is established by the cited sources. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Đen / Black. Dark ceramic surface reference; no separate black-glaze formula is established by the cited sources. Digital HEX remains unverified.",
       "$extensions": {
         "vn.name_vi": "Đen",
         "vn.name_en": "Black",
-        "vn.origin": "Dark ceramic surface reference; no separate black glaze formula is established by the cited sources.",
+        "vn.origin": "Dark ceramic surface reference; no separate black-glaze formula is established by the cited sources.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by . This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.provenance_note": "This is a contemporary visual reference; the cited sources do not establish it as a distinct historical glaze family. HEX remains an unverified digital approximation.",
         "vn.origin_status": "interpretive",
         "vn.origin_source_ids": []
       }
@@ -238,18 +242,18 @@
         "hex": "#D8C08A"
       },
       "$type": "color",
-      "$description": "Vàng nhạt / Pale Yellow. Origin: Warm ivory/yellow glaze appearance documented in historical ceramics; exact recipe is not established. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Vàng nhạt / Pale Yellow. Warm ivory/yellow glaze visual reference inspired by the documented men trắng ngà family; not a distinct yellow glaze recipe. Digital HEX remains unverified.",
       "$extensions": {
         "vn.name_vi": "Vàng nhạt",
         "vn.name_en": "Pale Yellow",
-        "vn.origin": "Warm ivory/yellow glaze appearance documented in historical ceramics; exact recipe is not established.",
+        "vn.origin": "Warm ivory/yellow glaze visual reference inspired by the documented men trắng ngà family; not a distinct yellow glaze recipe.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by nvmh-bat-trang-history-2021. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.provenance_note": "The cited museum source supports this glaze family or surface description, not the exact HEX or chemical recipe. Sources: nvmh-bat-trang-exhibition-2023.",
         "vn.origin_status": "partially-documented",
         "vn.origin_source_ids": [
-          "nvmh-bat-trang-history-2021"
+          "nvmh-bat-trang-exhibition-2023"
         ]
       }
     },
@@ -264,15 +268,15 @@
         "hex": "#9A968C"
       },
       "$type": "color",
-      "$description": "Xám tro / Ash Grey. Origin: Ash-grey surface reference, not a named glaze family in the cited museum records. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Xám tro / Ash Grey. Ash-grey surface reference, not a named glaze family in the cited Bát Tràng collection records. Digital HEX remains unverified.",
       "$extensions": {
         "vn.name_vi": "Xám tro",
         "vn.name_en": "Ash Grey",
-        "vn.origin": "Ash-grey surface reference, not a named glaze family in the cited museum records.",
+        "vn.origin": "Ash-grey surface reference, not a named glaze family in the cited Bát Tràng collection records.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by . This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.provenance_note": "This is a contemporary visual reference; the cited sources do not establish it as a distinct historical glaze family. HEX remains an unverified digital approximation.",
         "vn.origin_status": "interpretive",
         "vn.origin_source_ids": []
       }

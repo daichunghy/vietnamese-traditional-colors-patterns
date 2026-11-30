@@ -14,16 +14,16 @@ Ceramic colors are approximations of fired glazes, not paint colors. The same gl
 
 | Vietnamese name | English name | Hex | Material / glaze origin |
 |---|---|---|---|
-| Trắng men | Glaze White | `#EFE9DC` | Warm white/ivory glaze appearance; exact clay and glaze recipe not established here |
-| Xanh lam | Blue-and-White Glaze Blue | `#2C4E7A` | Men lam: blue brush-painted decoration under a white glaze; exact colorant chemistry not established |
-| Xanh chàm | Blue-Black Glaze Reference | `#2E4B68` | Darker blue visual reference; no separate historical glaze formula established |
+| Trắng men | Glaze White | `#EFE9DC` | Men trắng and men trắng ngà glaze families; swatch is not a measured sample |
+| Xanh lam | Blue-and-White Glaze Blue | `#2C4E7A` | Men lam / hoa lam: blue-painted decoration; exact colorant chemistry not established |
+| Xanh chàm | Blue-Black Glaze Reference | `#2E4B68` | Blue-black tone documented in 15th–16th-century Bát Tràng hoa lam wares |
 | Xanh ngọc | Celadon / Jade Green | `#6F8F7B` | Men ngọc (celadon) glaze family; exact composition and firing conditions vary |
-| Xanh rêu | Moss Green | `#5E7A5A` | Green-glaze visual reference; exact composition not documented in the cited sources |
+| Xanh rêu | Moss Green | `#5E7A5A` | Men xanh rêu documented in 16th–17th-century Bát Tràng wares; exact recipe not established |
 | Nâu | Brown | `#6B4A2F` | Brown glaze family documented in Bát Tràng wares; specific recipe not established |
 | Nâu đất | Earth Brown | `#7A5A3A` | Earth/clay body and brown-glaze visual reference; not a standardized named glaze |
 | Đỏ nâu | Reddish Brown | `#8A4B2F` | Reddish-brown ceramic surface reference; specific pigment chemistry not established |
 | Đen | Black | `#2B2320` | Dark ceramic surface reference; no separate black-glaze formula established |
-| Vàng nhạt | Pale Yellow | `#D8C08A` | Warm ivory/yellow glaze appearance in historical ceramics; exact recipe not established |
+| Vàng nhạt | Pale Yellow | `#D8C08A` | Warm ivory glaze reference inspired by men trắng ngà; not a distinct yellow-glaze recipe |
 | Xám tro | Ash Grey | `#9A968C` | Ash-grey surface reference; not a named glaze family in the cited museum records |
 
 ![Ceramics palette](../assets/palettes/gom.png)
@@ -118,4 +118,4 @@ When generating a design in the Vietnamese ceramics tradition: start from warm g
 - [Vietnam National Museum of History: Gốm Việt Nam - Một truyền thống riêng biệt](https://baotanglichsu.vn/VI/Articles/3101/72682/gom-viet-nam-mot-truyen-thong-rieng-biet.html) documents the long history and technical variation of Vietnamese ceramics.
 - [Vietnam National Museum of History: Gốm cổ Bát Tràng exhibition](https://baotanglichsu.vn/VI/Articles/3090/73931/bao-tang-lich-su-quoc-gia-khai-mac-trung-bay-chuyen-dje-gom-co-bat-trang.html) documents men lam, men ngọc, men rạn and examples across historical periods.
 
-These sources support glaze-family names and visual/historical context, not the exact oxide chemistry of each swatch. Do not treat cobalt, iron or copper recipes as established without material-analysis evidence. The HEX values are visual approximations, not measured glaze colors.
+These sources support glaze-family names and selected historical surface descriptions. They do not establish exact oxide chemistry or workshop recipes. Do not infer cobalt, iron or copper formulations from the visual swatches. The HEX values are visual approximations, not measured glaze colors.
