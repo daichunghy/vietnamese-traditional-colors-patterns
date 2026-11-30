@@ -30,12 +30,12 @@ async function fetchText(path){const response=await fetch(asset(path));if(!respo
 function toast(message){const node=$("#toast");node.textContent=message;node.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>node.classList.remove("show"),1800);}
 async function copyText(value,message="Copied"){try{await navigator.clipboard.writeText(value);toast(message);}catch{const node=document.createElement("textarea");node.value=value;node.style.position="fixed";node.style.opacity="0";document.body.append(node);node.select();document.execCommand("copy");node.remove();toast(message);}}
 function renderMotifs(){
-  $("#motif-grid").innerHTML=motifs.map((motif)=>`<article class="motif-card"><div class="motif-preview"><img src="${escapeHTML(asset("patterns/"+motif.file))}" alt="${escapeHTML(motif.vi)} motif" loading="lazy"></div><div><h3 class="motif-title">${escapeHTML(motif.title)}</h3><p class="motif-description">${escapeHTML(motif.description)}</p><span class="motif-kind">${escapeHTML(motif.kind)}</span></div></article>`).join("");
+  $("#motif-grid").innerHTML=motifs.map((motif)=>`<article class="motif-card"><div class="motif-preview"><img src="${escapeHTML(asset("patterns/"+motif.file))}" alt="${escapeHTML(motif.vi)} motif" loading="lazy"></div><div><h3 class="motif-title">${escapeHTML(motif.title)}</h3><p class="motif-description">${escapeHTML(motif.description)}</p><span class="motif-kind">${escapeHTML(motif.kind)}</span><a class="motif-download" href="${escapeHTML(asset("patterns/"+motif.file))}" download="${escapeHTML(motif.file)}">Download SVG ↓</a></div></article>`).join("");
 }
 function renderCard(group){
   const colors=group.colorTokens.slice(0,7).map(({token})=>`<i style="background:${escapeHTML(hexOf(token))}"></i>`).join("");
   const primary=group.colorTokens[0]?.token;
-  return `<article class="group-card"><button class="card-open" type="button" data-group="${escapeHTML(group.slug)}" aria-label="Explore ${escapeHTML(group.name)}"><div class="card-image"><img src="${escapeHTML(asset(group.files.palette_card))}" alt="${escapeHTML(group.name)} palette" loading="lazy"><span class="card-number">${String(groups.indexOf(group)+1).padStart(2,"0")}</span></div><div class="card-body"><div class="card-topline"><span class="card-count">${group.colorCount} COLOUR REFERENCES</span><span class="status-pill">${escapeHTML(statusOf(primary))}</span></div><h3 class="card-name">${escapeHTML(group.name)}</h3><div class="color-strip">${colors}</div><div class="card-foot"><span>${escapeHTML(group.slug)}</span><b>Explore collection ↗</b></div></div></button></article>`;
+  return `<article class="group-card"><a class="card-open" href="tradition.html?group=${escapeHTML(group.slug)}" aria-label="Explore ${escapeHTML(group.name)}"><div class="card-image"><img src="${escapeHTML(asset(group.files.palette_card))}" alt="${escapeHTML(group.name)} palette" loading="lazy"><span class="card-number">${String(groups.indexOf(group)+1).padStart(2,"0")}</span></div><div class="card-body"><div class="card-topline"><span class="card-count">${group.colorCount} COLOUR REFERENCES</span><span class="status-pill">${escapeHTML(statusOf(primary))}</span></div><h3 class="card-name">${escapeHTML(group.name)}</h3><div class="color-strip">${colors}</div><div class="card-foot"><span>${escapeHTML(group.slug)}</span><b>Open study ↗</b></div></div></a></article>`;
 }
 function renderGroups(){
   const query=$("#search").value.trim().toLowerCase();
@@ -90,7 +90,7 @@ async function init(){
     $("#source").addEventListener("change",renderGroups);
   }catch(error){$("#group-grid").innerHTML=`<div class="loading-card">Could not load the archive: ${escapeHTML(error.message)}</div>`;}
 }
-$("#group-grid").addEventListener("click",(event)=>{const button=event.target.closest("[data-group]");if(button)openGroup(button.dataset.group);});
+
 $("#dialog-close").addEventListener("click",()=>$("#detail-dialog").close());
 $("#detail-dialog").addEventListener("click",(event)=>{if(event.target===$("#detail-dialog"))$("#detail-dialog").close();});
 $("#dialog-content").addEventListener("click",(event)=>{const copy=event.target.closest("[data-copy-value]");if(copy)copyText(copy.dataset.copyValue,"Hex copied");if(event.target.closest("[data-copy-css]"))copyText($("#group-css")?.textContent||"","CSS copied");});
