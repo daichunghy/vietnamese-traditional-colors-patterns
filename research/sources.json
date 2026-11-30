@@ -105,7 +105,7 @@
     },
     {
       "id": "vanhoanghethuat-vanphuc-2020",
-      "title": "Bảo tồn và phát huy làng nghề dệt lụa truyền thống Vạn Phúc, Hà Đông",
+      "title": "Bảo tồn và phát huy làng nghề dệt lụa truyền thống, Vạn Phúc, Hà Đông",
       "publisher": "Tạp chí Văn hóa Nghệ thuật",
       "author": "Nguyễn Thị Quỳnh Mai",
       "url": "https://vanhoanghethuat.vn/bao-ton-va-phat-huy-lang-nghe-det-lua-truyen-thong-van-phuc-ha-dong-77750148.html",
@@ -117,13 +117,13 @@
       ],
       "limitations": [
         "Does not establish repository HEX values or every dye-origin note"
-      ]
+      ],
+      "published_year": 2020
     },
     {
-      "id": "vietnam-tourism-silk-2019",
+      "id": "vietnam-tourism-silk-weaving",
       "title": "Silk weaving in Vietnamese life",
       "publisher": "Vietnam National Authority of Tourism",
-      "published_date": "2019-12-20",
       "url": "https://vietnamtourism.gov.vn/en/printer/14510?type=1",
       "source_type": "official-tourism-cultural-article",
       "language": "en",
@@ -155,7 +155,6 @@
       "id": "vietnam-tourism-ao-dai-hue-2020",
       "title": "Symposium on ‘Capital of Vietnam’s Ao Dai’",
       "publisher": "Vietnam National Authority of Tourism / Vietnam News Agency",
-      "published_date": "2020-07-10",
       "url": "https://vietnamtourism.gov.vn/en/post/15055",
       "source_type": "official-tourism-cultural-news",
       "language": "en",
@@ -164,7 +163,8 @@
       ],
       "limitations": [
         "Does not establish a single origin date for every modern áo dài feature"
-      ]
+      ],
+      "published_year": 2020
     },
     {
       "id": "nvmh-ngoc-lu-dongson-2019",
