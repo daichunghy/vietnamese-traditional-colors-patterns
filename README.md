@@ -61,6 +61,12 @@ This repo ships a `SKILL.md`. Point your agent at it and ask for a design "in
 Dong Ho colors" or "with lotus motifs and lacquer reds": the agent loads the
 matching group file, reads the per-group DTCG tokens and CSS, checks each value's provenance status, and follows the do's and don'ts for modern usage.
 
+Install directly from GitHub with the Skills CLI:
+
+```bash
+npx skills add daichunghy/vietnamese-traditional-colors-patterns
+```
+
 ## Accuracy and cultural note
 
 The guides record candidate pigment and material associations for each tradition. The current revision does not yet attach an item-level source URL to every attribution. All palette hexes are digital approximations, and the per-token status is marked `unverified` until supporting evidence is added. Do not treat a color or material attribution as a definitive historical recipe. These traditions belong to Vietnamese cultural heritage; use them with respect, credit the tradition, and avoid sacred motifs in demeaning contexts.
