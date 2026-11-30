@@ -20,6 +20,8 @@ All hex values are modern digital approximations of natural pigments, not exact 
 | Đen | Black | `#1F1A17` | Burned bamboo leaves / soot-based black |
 | Trắng điệp | Iridescent White | `#F2EAD8` | Ground oyster / scallop shell (vỏ điệp) mixed with sticky rice paste |
 
+> **Research status:** The current palette records turmeric as the working yellow-source attribution. This entry has not yet been verified against an item-level source in this repository; treat it as a research lead, not a definitive historical recipe.
+
 The most distinctive Dong Ho material is **trắng điệp**: the shell-based ground is not a flat white, but a warm, slightly pearlescent surface. Traditional paintings use a limited palette, usually 3 to 5 colors per image.
 
 ![Dong Ho palette](../assets/palettes/dong-ho.png)

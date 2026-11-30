@@ -12,9 +12,7 @@ A curated, machine-readable reference of Vietnam's traditional color palettes
 and motifs, packaged as a **skill for AI design agents**: Dong Ho folk
 paintings, lacquerware, Bat Trang and other Vietnamese ceramics, silk and the
 ao dai, and the classic motif library (bronze drum, lotus, lac bird, water
-waves, clouds). Every group documents its colors with pigment or material
-origins, its characteristic patterns, and how to use them respectfully in
-modern design.
+waves, clouds). Each group provides working color and material references, characteristic patterns, and guidance for respectful modern use. Source status is recorded per token; entries without item-level citations remain unverified.
 
 ## Groups
 
@@ -61,18 +59,15 @@ modern design.
 
 This repo ships a `SKILL.md`. Point your agent at it and ask for a design "in
 Dong Ho colors" or "with lotus motifs and lacquer reds": the agent loads the
-matching group file, takes exact values from `tokens/tokens.json` or
-`tokens/tokens.css`, and follows the do's and don'ts for modern usage.
+matching group file, reads the per-group DTCG tokens and CSS, checks each value's provenance status, and follows the do's and don'ts for modern usage.
 
 ## Accuracy and cultural note
 
-Traditional colors come from natural pigments and materials (son stone red,
-hoe flower yellow, indigo leaf blue, bamboo charcoal black, diep shell white;
-lacquer, gold and silver leaf; ceramic glazes; silk dyes). Hex values here are
-careful digital approximations of those materials, reconstructed from public
-references, and are labeled as such. These palettes belong to Vietnamese
-cultural heritage; use them with respect, credit the tradition, and avoid
-sacred motifs in demeaning contexts.
+The guides record candidate pigment and material associations for each tradition. The current revision does not yet attach an item-level source URL to every attribution. All palette hexes are digital approximations, and the per-token status is marked `unverified` until supporting evidence is added. Do not treat a color or material attribution as a definitive historical recipe. These traditions belong to Vietnamese cultural heritage; use them with respect, credit the tradition, and avoid sacred motifs in demeaning contexts.
+
+## Data provenance
+
+See [docs/PROVENANCE.md](docs/PROVENANCE.md) for confidence labels, source requirements and current research limitations.
 
 ## Validation
 

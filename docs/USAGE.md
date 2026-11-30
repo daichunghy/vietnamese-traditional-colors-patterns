@@ -1,53 +1,86 @@
-# Using the asset layer (v1.1.0)
+# Using the asset layer (DTCG 2025.10)
+
+The per-group token files provide machine-readable colors while preserving
+Vietnamese names, English names, candidate material origins and provenance
+status.
 
 ## Files
 
 | Need | File |
 |---|---|
-| Discover groups, counts, file paths | `tokens/index.json` |
-| Colors with Vietnamese and English names and pigment origins (W3C DTCG) | `tokens/groups/<group>.json` |
+| Discover groups, counts and paths | `tokens/index.json` |
+| DTCG 2025.10 color tokens | `tokens/groups/<group>.json` |
 | CSS variables for one group | `tokens/groups/<group>.css` |
 | All colors for GIMP / Inkscape / Krita | `tokens/vietnam-traditional.gpl` |
-| Labeled swatch sheet (all 69 colors) | `assets/swatches.svg` |
-| Placeable motif assets | `patterns/*.svg`, rules in `patterns/README.md` |
-| Meaning, history, do's and don'ts | `groups/<group>.md` |
-| Worked examples | `examples/patterns-gallery.html`, `examples/son-mai-lotus-page.html`, `examples/gom-waves-page.html` |
+| Labeled swatch sheet (69 colors) | `assets/swatches.svg` |
+| Placeable motif assets and rules | `patterns/*.svg`, `patterns/README.md` |
+| Cultural context and usage guidance | `groups/<group>.md` |
+| Worked examples | `examples/` |
 
-The legacy `tokens/tokens.json` and `tokens/tokens.css` keep working;
-their values are identical to this layer. What they cannot give you is
-the names, the origins, the per-group split, and the patterns.
+The legacy `tokens/tokens.json` and `tokens/tokens.css` remain for
+compatibility. The legacy JSON is a simple slug-to-hex map, not a DTCG
+token file. New integrations should use the per-group JSON or CSS.
 
 ## Token anatomy
 
-Each color in `tokens/groups/<group>.json` is a DTCG token:
+Each color is a DTCG 2025.10 sRGB color value. The components are normalized
+to the range 0–1; `hex` is a six-digit fallback. The example below shows
+the structure, not a claim that the source attribution has been verified.
 
 ```json
-"xanh-ngoc": {
-  "$value": "#6F8F7B",
-  "$type": "color",
-  "$description": "Xanh ngọc / Celadon / Jade Green. Pigment or material origin: Iron oxide in a reducing kiln atmosphere (men ngọc). Digital approximation, as documented in groups/gom.md.",
-  "$extensions": { "vn.name_vi": "Xanh ngọc", "vn.name_en": "Celadon / Jade Green", "vn.origin": "..." }
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "color": {
+    "do-son": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.6941176471, 0.1058823529, 0.1764705882],
+        "hex": "#B1272D"
+      },
+      "$extensions": {
+        "vn.name_vi": "Đỏ son",
+        "vn.name_en": "Vermilion Red",
+        "vn.origin": "Working pigment/material attribution",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation"
+      }
+    }
+  }
 }
 ```
 
-Colors in the hoa-tiet group also carry `vn.family` (Dong Son bronze
-drum, Lotus, Lac bird, Water waves, Stylized clouds), matching the five
-families in `groups/hoa-tiet.md`.
+## Provenance labels
 
-## A note on the color count
+Each color token carries `$extensions.vn.source` and
+`$extensions.vn.source_urls`.
 
-The repo's files contain 69 colors: dong-ho 7, son-mai 10, gom 11,
-lua-ao-dai 11, hoa-tiet 30. Older summaries of this repo said 67; the
-count in the files, and in `tokens/index.json`, is 69.
+| Status | Meaning |
+|---|---|
+| `official` | Supported by a primary or institutional source |
+| `observed` | Directly observed in a cited collection or artefact |
+| `approximate` | Digital reconstruction from a cited source |
+| `unverified` | No direct source URL is recorded; treat as a working reference |
+
+At this revision, the palette and material-origin entries are marked
+`unverified`. The hex values are digital approximations and the origins
+are research leads, not definitive historical recipes.
+
+## Color count
+
+The files contain 69 colors: dong-ho 7, son-mai 10, gom 11,
+lua-ao-dai 11, and hoa-tiet 30.
 
 ## Validating
 
-```
+```bash
+python3 scripts/validate.py
 python3 scripts/validate_tokens.py
 ```
 
-Checks: every group JSON parses and follows the DTCG shape; per-group
-CSS agrees with the JSON; the manifest total matches the files; the GIMP
-palette and the swatch sheet cover every color; every pattern SVG is
-well-formed XML and uses only palette hexes; examples link files that
-exist and use only their group's variables and patterns.
+The token validator checks DTCG color shapes, provenance metadata,
+per-group CSS parity, the manifest and legacy palette, GIMP and SVG
+exports, pattern colors, and example links/variables. It is a focused
+validator for the value shapes used by this repository, not a full DTCG
+processor.

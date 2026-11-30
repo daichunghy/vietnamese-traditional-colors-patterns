@@ -1,30 +1,51 @@
 #!/usr/bin/env python3
-"""Validate the asset layer (v1.1.0) of this repository.
+"""Validate the DTCG 2025.10 traditional-color token layer.
 
-Run from the repository root:  python3 scripts/validate_tokens.py
+Run from the repository root: python3 scripts/validate_tokens.py
 
-Checks:
-  1. tokens/groups/<group>.json parses; every color token has $value,
-     $type and the vn.name_vi / vn.name_en / vn.origin extensions.
-  2. tokens/groups/<group>.css declares the same hex for every color.
-  3. tokens/index.json total_colors equals the number of colors found,
-     and, when the legacy tokens/tokens.json is present, the per-group
-     hex sets agree with it exactly.
-  4. tokens/vietnam-traditional.gpl has one entry per color;
-     assets/swatches.svg contains every hex.
-  5. Every patterns/*.svg is well-formed XML and uses only hexes from
-     the palettes; patterns/README.md exists.
-  6. Every examples/*.html links files that exist (relative to the repo
-     root) and, when it uses var(--...), only variables its linked group
-     CSS declares.
-Exits 1 and prints every problem; exits 0 when clean.
+Checks DTCG sRGB values and provenance, per-group CSS parity, the legacy
+palette, GIMP and SVG exports, pattern assets, and worked examples. This is
+a focused validator for the token shapes used here, not a full DTCG engine.
 """
 import json, os, re, sys
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCHEMA = "https://www.designtokens.org/schemas/2025.10/format.json"
 HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
+VALID_SOURCES = {"official", "observed", "approximate", "unverified"}
 errors = []
+
+def color_hex(value, where):
+    if not isinstance(value, dict) or value.get("colorSpace") != "srgb":
+        errors.append(f"{where}: expected an sRGB DTCG color object")
+        return None
+    components = value.get("components")
+    if not isinstance(components, list) or len(components) != 3:
+        errors.append(f"{where}: sRGB color must have three components")
+        return None
+    if any(not isinstance(c, (int, float)) or isinstance(c, bool) or not 0 <= c <= 1 for c in components):
+        errors.append(f"{where}: sRGB components must be numbers from 0 to 1")
+        return None
+    hx = value.get("hex")
+    if not isinstance(hx, str) or not HEX.fullmatch(hx):
+        errors.append(f"{where}: expected a six-digit hex fallback")
+        return None
+    expected = [int(hx[i:i+2], 16) for i in (1, 3, 5)]
+    actual = [round(c * 255) for c in components]
+    if expected != actual:
+        errors.append(f"{where}: hex fallback does not match sRGB components")
+    return hx.upper()
+
+def validate_provenance(ext, where):
+    source = ext.get("vn.source")
+    urls = ext.get("vn.source_urls")
+    if source not in VALID_SOURCES:
+        errors.append(f"{where}: missing or invalid vn.source status")
+    if not isinstance(urls, list) or any(not isinstance(url, str) or not url.startswith(("https://", "http://")) for url in urls):
+        errors.append(f"{where}: vn.source_urls must be an array of HTTP(S) URLs")
+    elif source in {"official", "observed", "approximate"} and not urls:
+        errors.append(f"{where}: {source} status requires at least one source URL")
 
 def main():
     idx = json.load(open(os.path.join(ROOT, "tokens", "index.json"), encoding="utf-8"))
@@ -35,98 +56,119 @@ def main():
     legacy_path = os.path.join(ROOT, "tokens", "tokens.json")
     if os.path.exists(legacy_path):
         legacy = json.load(open(legacy_path, encoding="utf-8")).get("group", {})
-    for g in idx["groups"]:
-        gslug = g["slug"]
-        jp = os.path.join(ROOT, "tokens", "groups", gslug + ".json")
-        if not os.path.exists(jp):
-            errors.append(f"{gslug}: missing tokens/groups/{gslug}.json"); continue
-        data = json.load(open(jp, encoding="utf-8"))
+    for group in idx["groups"]:
+        slug = group["slug"]
+        path = os.path.join(ROOT, "tokens", "groups", slug + ".json")
+        if not os.path.exists(path):
+            errors.append(f"{slug}: missing tokens/groups/{slug}.json")
+            continue
+        try:
+            data = json.load(open(path, encoding="utf-8"))
+        except Exception as exc:
+            errors.append(f"{slug}: JSON does not parse: {exc}")
+            continue
+        if data.get("$schema") != SCHEMA:
+            errors.append(f"{slug}: missing DTCG 2025.10 $schema")
+        if data.get("$extensions", {}).get("vn.group") != group.get("name"):
+            errors.append(f"{slug}: root vn.group metadata differs from tokens/index.json")
         colors = data.get("color", {})
-        if len(colors) != g["color_count"]:
-            errors.append(f"{gslug}: manifest says {g['color_count']} colors, JSON has {len(colors)}")
+        if len(colors) != group["color_count"]:
+            errors.append(f"{slug}: manifest says {group['color_count']} colors, JSON has {len(colors)}")
         hexset = set()
-        for slug, tok in colors.items():
+        for name, token in colors.items():
             total += 1
-            v = tok.get("$value")
-            if not isinstance(v, str) or not HEX.match(v or ""):
-                errors.append(f"{gslug}/{slug}: bad color value {v!r}"); continue
-            hexset.add(v.upper()); all_hex.add(v.upper())
-            ext = tok.get("$extensions", {})
+            if token.get("$type") != "color":
+                errors.append(f"{slug}/{name}: token type must be color")
+            value = color_hex(token.get("$value"), f"{slug}/{name}")
+            ext = token.get("$extensions", {})
             for key in ("vn.name_vi", "vn.name_en", "vn.origin"):
                 if not ext.get(key):
-                    errors.append(f"{gslug}/{slug}: missing extension {key}")
-        cp = os.path.join(ROOT, "tokens", "groups", gslug + ".css")
-        if not os.path.exists(cp):
-            errors.append(f"{gslug}: missing tokens/groups/{gslug}.css")
+                    errors.append(f"{slug}/{name}: missing extension {key}")
+            validate_provenance(ext, f"{slug}/{name}")
+            if ext.get("vn.value_kind") != "digital-approximation":
+                errors.append(f"{slug}/{name}: missing digital-approximation value label")
+            if value:
+                hexset.add(value)
+                all_hex.add(value)
+        css_path = os.path.join(ROOT, "tokens", "groups", slug + ".css")
+        if not os.path.exists(css_path):
+            errors.append(f"{slug}: missing tokens/groups/{slug}.css")
         else:
-            css = open(cp, encoding="utf-8").read()
-            group_vars[gslug] = set(re.findall(r"--([\w-]+):", css))
-            css_map = dict(re.findall(r"--" + re.escape(gslug) + r"-([\w-]+):\s*(#[0-9A-Fa-f]{6});", css))
-            for slug, tok in colors.items():
-                if css_map.get(slug, "").upper() != (tok.get("$value") or "").upper():
-                    errors.append(f"{gslug}/{slug}: CSS value differs from JSON")
-        if legacy is not None and gslug in legacy:
-            legacy_hex = set(x.upper() for x in legacy[gslug].values())
+            css = open(css_path, encoding="utf-8").read()
+            group_vars[slug] = set(re.findall(r"--([\w-]+):", css))
+            css_map = dict(re.findall(r"--" + re.escape(slug) + r"-([\w-]+):\s*(#[0-9A-Fa-f]{6});", css))
+            for name, token in colors.items():
+                value = token.get("$value", {})
+                hx = value.get("hex", "") if isinstance(value, dict) else ""
+                if css_map.get(name, "").upper() != hx.upper():
+                    errors.append(f"{slug}/{name}: CSS value differs from JSON")
+        if legacy is not None and slug in legacy:
+            legacy_hex = set(value.upper() for value in legacy[slug].values())
             if legacy_hex != hexset:
-                errors.append(f"{gslug}: hex set differs from legacy tokens.json "
-                              f"({sorted(legacy_hex ^ hexset)})")
-        if not os.path.exists(os.path.join(ROOT, "groups", gslug + ".md")):
-            errors.append(f"{gslug}: missing groups/{gslug}.md")
+                errors.append(f"{slug}: hex set differs from legacy tokens.json ({sorted(legacy_hex ^ hexset)})")
+        if not os.path.exists(os.path.join(ROOT, "groups", slug + ".md")):
+            errors.append(f"{slug}: missing groups/{slug}.md")
     if total != idx.get("total_colors"):
         errors.append(f"manifest total_colors {idx.get('total_colors')} != counted {total}")
     gpl_path = os.path.join(ROOT, "tokens", "vietnam-traditional.gpl")
     if not os.path.exists(gpl_path):
         errors.append("missing tokens/vietnam-traditional.gpl")
     else:
-        lines = [l for l in open(gpl_path, encoding="utf-8").read().splitlines()
-                 if re.match(r"^\s*\d+\s+\d+\s+\d+\s", l)]
+        lines = [line for line in open(gpl_path, encoding="utf-8").read().splitlines()
+                 if re.match(r"^\s*\d+\s+\d+\s+\d+\s", line)]
         if len(lines) != total:
             errors.append(f".gpl has {len(lines)} entries, expected {total}")
     sw_path = os.path.join(ROOT, "assets", "swatches.svg")
     if not os.path.exists(sw_path):
         errors.append("missing assets/swatches.svg")
     else:
-        sw = open(sw_path, encoding="utf-8").read().upper()
-        for h in all_hex:
-            if h not in sw:
-                errors.append(f"swatches.svg is missing {h}")
-    pat_dir = os.path.join(ROOT, "patterns")
-    if not os.path.isdir(pat_dir) or not os.path.exists(os.path.join(pat_dir, "README.md")):
+        swatches = open(sw_path, encoding="utf-8").read().upper()
+        for hx in all_hex:
+            if hx not in swatches:
+                errors.append(f"swatches.svg is missing {hx}")
+    pattern_dir = os.path.join(ROOT, "patterns")
+    if not os.path.isdir(pattern_dir) or not os.path.exists(os.path.join(pattern_dir, "README.md")):
         errors.append("patterns/ or patterns/README.md missing")
     else:
-        for fn in sorted(os.listdir(pat_dir)):
-            if fn.endswith(".svg"):
-                p = os.path.join(pat_dir, fn)
-                try:
-                    ET.parse(p)
-                except Exception as e:
-                    errors.append(f"patterns/{fn}: not well-formed XML: {e}"); continue
-                for h in set(x.upper() for x in re.findall(r"#[0-9A-Fa-f]{6}\b", open(p, encoding="utf-8").read())):
-                    if h not in all_hex and h != "#CCCCCC":
-                        errors.append(f"patterns/{fn}: hex {h} is not in any palette")
-    ex_dir = os.path.join(ROOT, "examples")
-    if os.path.isdir(ex_dir):
-        for fn in sorted(os.listdir(ex_dir)):
-            if not fn.endswith(".html"): continue
-            html = open(os.path.join(ex_dir, fn), encoding="utf-8").read()
-            for ref in re.findall(r'(?:href|src)="(\.\./[^"]+)"', html) + \
-                       re.findall(r'url\("(\.\./[^"]+)"\)', html):
-                target = os.path.normpath(os.path.join(ex_dir, ref))
+        for filename in sorted(os.listdir(pattern_dir)):
+            if not filename.endswith(".svg"):
+                continue
+            path = os.path.join(pattern_dir, filename)
+            try:
+                ET.parse(path)
+            except Exception as exc:
+                errors.append(f"patterns/{filename}: not well-formed XML: {exc}")
+                continue
+            source = open(path, encoding="utf-8").read()
+            for hx in set(value.upper() for value in re.findall(r"#[0-9A-Fa-f]{6}\b", source)):
+                if hx not in all_hex and hx != "#CCCCCC":
+                    errors.append(f"patterns/{filename}: hex {hx} is not in any palette")
+    examples_dir = os.path.join(ROOT, "examples")
+    if os.path.isdir(examples_dir):
+        for filename in sorted(os.listdir(examples_dir)):
+            if not filename.endswith(".html"):
+                continue
+            html = open(os.path.join(examples_dir, filename), encoding="utf-8").read()
+            refs = re.findall(r'(?:href|src)="(\.\./[^"]+)"', html)
+            refs += re.findall(r'url\("(\.\./[^"]+)"\)', html)
+            for ref in refs:
+                target = os.path.normpath(os.path.join(examples_dir, ref))
                 if not os.path.exists(target):
-                    errors.append(f"examples/{fn}: referenced file missing: {ref}")
+                    errors.append(f"examples/{filename}: referenced file missing: {ref}")
             linked = re.findall(r'href="\.\./tokens/groups/([\w-]+)\.css"', html)
             allowed = set()
-            for gslug in linked:
-                allowed |= group_vars.get(gslug, set())
+            for group_slug in linked:
+                allowed |= group_vars.get(group_slug, set())
             for var in set(re.findall(r"var\(--([\w-]+)\)", html)):
                 if allowed and var not in allowed:
-                    errors.append(f"examples/{fn}: uses var --{var} not declared by its linked group CSS")
+                    errors.append(f"examples/{filename}: uses var --{var} not declared by its linked group CSS")
     print(f"groups checked: {len(idx['groups'])}; colors checked: {total}")
     if errors:
         print("ERRORS:")
-        for e in errors: print(" -", e)
+        for error in errors:
+            print(" -", error)
         sys.exit(1)
-    print("ASSET LAYER OK")
+    print("DTCG TOKEN LAYER OK")
 
 if __name__ == "__main__":
     main()
