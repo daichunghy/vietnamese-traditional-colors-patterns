@@ -24,3 +24,17 @@ jobs:
         run: |
           python3 gallery/validate.py
           node --check gallery/app.js
+      - name: Assemble and smoke-check Pages artifact
+        run: |
+          mkdir -p _site/assets
+          cp gallery/index.html gallery/styles.css gallery/app.js _site/
+          cp -R tokens _site/tokens
+          cp -R groups _site/groups
+          cp -R patterns _site/patterns
+          cp -R examples _site/examples
+          cp -R assets/palettes _site/assets/palettes
+          cp assets/swatches.svg _site/assets/swatches.svg
+          test -f _site/index.html
+          test -f _site/tokens/index.json
+          test -f _site/patterns/lotus-tile.svg
+          test -f _site/assets/palettes/dong-ho.png
