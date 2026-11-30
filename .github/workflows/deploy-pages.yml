@@ -1,0 +1,53 @@
+name: Deploy traditional archive
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "gallery/**"
+      - "tokens/**"
+      - "groups/**"
+      - "patterns/**"
+      - "assets/palettes/**"
+      - "assets/swatches.svg"
+      - "examples/**"
+      - ".github/workflows/deploy-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Assemble static archive
+        run: |
+          mkdir -p _site/assets
+          cp gallery/index.html gallery/styles.css gallery/app.js _site/
+          cp -R tokens _site/tokens
+          cp -R groups _site/groups
+          cp -R patterns _site/patterns
+          cp -R examples _site/examples
+          cp -R assets/palettes _site/assets/palettes
+          cp assets/swatches.svg _site/assets/swatches.svg
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

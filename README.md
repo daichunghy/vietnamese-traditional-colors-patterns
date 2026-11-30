@@ -24,6 +24,10 @@ waves, clouds). Each group provides working color and material references, chara
 | 4 | Silk and ao dai | [lua-ao-dai](groups/lua-ao-dai.md) |
 | 5 | Traditional motifs | [hoa-tiet](groups/hoa-tiet.md) |
 
+## Interactive gallery
+
+Explore the palettes and motifs in a searchable browser archive: **[Open the interactive tradition gallery](gallery/)**. Inspect all 69 color references, copy CSS, and preview the reusable SVG motifs. Preview locally with [`gallery/README.md`](gallery/README.md).
+
 ## Palette gallery
 
 | Dong Ho | Son Mai | Ceramics |
