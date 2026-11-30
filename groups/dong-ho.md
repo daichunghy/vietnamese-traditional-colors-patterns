@@ -13,11 +13,11 @@ All hex values are modern digital approximations of natural pigments, not exact 
 | Vietnamese name | English name | Hex | Natural pigment / material |
 |---|---|---|---|
 | Đỏ son | Vermilion Red | `#B1272D` | Red earth / cinnabar-based red pigment, red ochre and mineral reds |
-| Vàng nghệ | Turmeric Yellow | `#E3A72F` | Turmeric (củ nghệ) |
-| Vàng đất | Earth Yellow / Ochre Yellow | `#C7952B` | Yellow ochre / earth pigment |
-| Xanh lá cây | Leaf Green | `#4F7A3A` | Indigo mixed with yellow; green earth pigments |
+| Vàng hoa hòe | Pagoda Tree Flower Yellow | `#E3A72F` | Hoa hòe (pagoda tree flower) pigment |
+| Vàng đất | Earth Yellow / Ochre Yellow | `#C7952B` | Working visual reference; not identified among the pigment materials in the cited museum article |
+| Xanh lá cây | Leaf Green | `#4F7A3A` | Gỉ đồng (copper corrosion) and lá chàm (indigo leaves) |
 | Xanh chàm | Indigo Blue | `#2D4E6B` | Indigo (cây chàm) |
-| Đen | Black | `#1F1A17` | Burned bamboo leaves / soot-based black |
+| Đen | Black | `#1F1A17` | Charcoal from xoan wood or bamboo leaves |
 | Trắng điệp | Iridescent White | `#F2EAD8` | Ground oyster / scallop shell (vỏ điệp) mixed with sticky rice paste |
 
 > **Research status:** The current palette records turmeric as the working yellow-source attribution. This entry has not yet been verified against an item-level source in this repository; treat it as a research lead, not a definitive historical recipe.
@@ -95,3 +95,11 @@ When generating a design in the Dong Ho tradition: use the palette in this file 
   --dong-ho-trang-diep: #F2EAD8;
 }
 ```
+
+
+## 9. Research sources
+
+- [Vietnam National Museum of History: Tìm hiểu về dòng tranh dân gian Đông Hồ](https://baotanglichsu.vn/VI/Articles/3096/19432/tim-hieu-ve-dong-tranh-dan-gian-djong-ho.html) documents the museum-described pigment materials and the điệp-coated dó paper. It does not publish HEX values or complete workshop recipes.
+- [UNESCO: Craft of making Đông Hồ Folk woodblock printings](https://ich.unesco.org/en/USL/art-of-dong-ho-folk-woodblock-printing-01737) provides heritage and safeguarding context for the craft.
+
+The yellow swatch's previous turmeric attribution and the red swatch's previous cinnabar attribution have been removed because the cited museum source does not support them. The earth-yellow swatch remains an unverified design reference. All HEX values remain digital approximations, not measured pigment samples.

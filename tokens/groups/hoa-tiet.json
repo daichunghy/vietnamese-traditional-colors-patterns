@@ -11,7 +11,7 @@
         "hex": "#996443"
       },
       "$type": "color",
-      "$description": "Đồng đỏ / Reddish Bronze. Pigment or material origin: Copper-rich bronze alloy. Motif family: Dong Son bronze drum. Digital approximation; source URL not yet recorded.",
+      "$description": "Đồng đỏ / Reddish Bronze. The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
       "$extensions": {
         "vn.name_vi": "Đồng đỏ",
         "vn.name_en": "Reddish Bronze",
@@ -20,7 +20,12 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-hoang-ha-drum-2023"
+        ]
       }
     },
     "dong-vang": {
@@ -34,7 +39,7 @@
         "hex": "#B28A4A"
       },
       "$type": "color",
-      "$description": "Đồng vàng / Golden Bronze. Pigment or material origin: Bronze alloy with a warmer metallic appearance. Motif family: Dong Son bronze drum. Digital approximation; source URL not yet recorded.",
+      "$description": "Đồng vàng / Golden Bronze. The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
       "$extensions": {
         "vn.name_vi": "Đồng vàng",
         "vn.name_en": "Golden Bronze",
@@ -43,7 +48,12 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-hoang-ha-drum-2023"
+        ]
       }
     },
     "dong-co": {
@@ -57,7 +67,7 @@
         "hex": "#76563A"
       },
       "$type": "color",
-      "$description": "Đồng cổ / Antique Bronze. Pigment or material origin: Aged bronze surface. Motif family: Dong Son bronze drum. Digital approximation; source URL not yet recorded.",
+      "$description": "Đồng cổ / Antique Bronze. The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
       "$extensions": {
         "vn.name_vi": "Đồng cổ",
         "vn.name_en": "Antique Bronze",
@@ -66,7 +76,12 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-hoang-ha-drum-2023"
+        ]
       }
     },
     "xanh-dong-co": {
@@ -80,7 +95,7 @@
         "hex": "#687C68"
       },
       "$type": "color",
-      "$description": "Xanh đồng cổ / Verdigris Green. Pigment or material origin: Green oxidation products on bronze. Motif family: Dong Son bronze drum. Digital approximation; source URL not yet recorded.",
+      "$description": "Xanh đồng cổ / Verdigris Green. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xanh đồng cổ",
         "vn.name_en": "Verdigris Green",
@@ -89,7 +104,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "xam-dong": {
@@ -103,7 +120,7 @@
         "hex": "#77776D"
       },
       "$type": "color",
-      "$description": "Xám đồng / Bronze Grey. Pigment or material origin: Aged or weathered bronze surface. Motif family: Dong Son bronze drum. Digital approximation; source URL not yet recorded.",
+      "$description": "Xám đồng / Bronze Grey. The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
       "$extensions": {
         "vn.name_vi": "Xám đồng",
         "vn.name_en": "Bronze Grey",
@@ -112,7 +129,12 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-hoang-ha-drum-2023"
+        ]
       }
     },
     "nau-patina": {
@@ -126,7 +148,7 @@
         "hex": "#594637"
       },
       "$type": "color",
-      "$description": "Nâu patina / Brown Patina. Pigment or material origin: Oxidized bronze and surface deposits. Motif family: Dong Son bronze drum. Digital approximation; source URL not yet recorded.",
+      "$description": "Nâu patina / Brown Patina. The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
       "$extensions": {
         "vn.name_vi": "Nâu patina",
         "vn.name_en": "Brown Patina",
@@ -135,7 +157,12 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-hoang-ha-drum-2023"
+        ]
       }
     },
     "den-dong": {
@@ -149,7 +176,7 @@
         "hex": "#302C28"
       },
       "$type": "color",
-      "$description": "Đen đồng / Dark Bronze. Pigment or material origin: Darkened bronze surface and shadow. Motif family: Dong Son bronze drum. Digital approximation; source URL not yet recorded.",
+      "$description": "Đen đồng / Dark Bronze. The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
       "$extensions": {
         "vn.name_vi": "Đen đồng",
         "vn.name_en": "Dark Bronze",
@@ -158,7 +185,12 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-hoang-ha-drum-2023"
+        ]
       }
     },
     "hong-sen": {
@@ -172,7 +204,7 @@
         "hex": "#D88C9A"
       },
       "$type": "color",
-      "$description": "Hồng sen / Lotus Pink. Pigment or material origin: Pink lotus petals. Motif family: Lotus. Digital approximation; source URL not yet recorded.",
+      "$description": "Hồng sen / Lotus Pink. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Hồng sen",
         "vn.name_en": "Lotus Pink",
@@ -181,7 +213,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "hong-phan": {
@@ -195,7 +229,7 @@
         "hex": "#E8B9C2"
       },
       "$type": "color",
-      "$description": "Hồng phấn / Soft Petal Pink. Pigment or material origin: Pale pink lotus petals. Motif family: Lotus. Digital approximation; source URL not yet recorded.",
+      "$description": "Hồng phấn / Soft Petal Pink. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Hồng phấn",
         "vn.name_en": "Soft Petal Pink",
@@ -204,7 +238,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "trang-sen": {
@@ -218,7 +254,7 @@
         "hex": "#F0E9DD"
       },
       "$type": "color",
-      "$description": "Trắng sen / Lotus White. Pigment or material origin: White lotus petals. Motif family: Lotus. Digital approximation; source URL not yet recorded.",
+      "$description": "Trắng sen / Lotus White. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Trắng sen",
         "vn.name_en": "Lotus White",
@@ -227,7 +263,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "vang-nhuy": {
@@ -241,7 +279,7 @@
         "hex": "#D5AE4D"
       },
       "$type": "color",
-      "$description": "Vàng nhụy / Golden Yellow. Pigment or material origin: Lotus stamens and pollen. Motif family: Lotus. Digital approximation; source URL not yet recorded.",
+      "$description": "Vàng nhụy / Golden Yellow. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Vàng nhụy",
         "vn.name_en": "Golden Yellow",
@@ -250,7 +288,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "xanh-la-sen": {
@@ -264,7 +304,7 @@
         "hex": "#607E55"
       },
       "$type": "color",
-      "$description": "Xanh lá sen / Lotus Leaf Green. Pigment or material origin: Fresh lotus leaves. Motif family: Lotus. Digital approximation; source URL not yet recorded.",
+      "$description": "Xanh lá sen / Lotus Leaf Green. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xanh lá sen",
         "vn.name_en": "Lotus Leaf Green",
@@ -273,7 +313,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "xanh-reu-sen": {
@@ -287,7 +329,7 @@
         "hex": "#53684B"
       },
       "$type": "color",
-      "$description": "Xanh rêu / Moss Green. Pigment or material origin: Mature lotus foliage and aquatic vegetation. Motif family: Lotus. Digital approximation; source URL not yet recorded.",
+      "$description": "Xanh rêu / Moss Green. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xanh rêu",
         "vn.name_en": "Moss Green",
@@ -296,7 +338,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "nau-hat-sen": {
@@ -310,7 +354,7 @@
         "hex": "#795A43"
       },
       "$type": "color",
-      "$description": "Nâu hạt sen / Lotus Seed Brown. Pigment or material origin: Dried lotus seeds and seed pods. Motif family: Lotus. Digital approximation; source URL not yet recorded.",
+      "$description": "Nâu hạt sen / Lotus Seed Brown. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Nâu hạt sen",
         "vn.name_en": "Lotus Seed Brown",
@@ -319,7 +363,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "nau-dong-lac": {
@@ -333,7 +379,7 @@
         "hex": "#72513A"
       },
       "$type": "color",
-      "$description": "Nâu đồng / Bronze Brown. Pigment or material origin: Aged bronze. Motif family: Lac bird. Digital approximation; source URL not yet recorded.",
+      "$description": "Nâu đồng / Bronze Brown. The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
       "$extensions": {
         "vn.name_vi": "Nâu đồng",
         "vn.name_en": "Bronze Brown",
@@ -342,7 +388,12 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-hoang-ha-drum-2023"
+        ]
       }
     },
     "den-nau-lac": {
@@ -356,7 +407,7 @@
         "hex": "#352D27"
       },
       "$type": "color",
-      "$description": "Đen nâu / Dark Brown. Pigment or material origin: Darkened bronze and recessed surfaces. Motif family: Lac bird. Digital approximation; source URL not yet recorded.",
+      "$description": "Đen nâu / Dark Brown. The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
       "$extensions": {
         "vn.name_vi": "Đen nâu",
         "vn.name_en": "Dark Brown",
@@ -365,7 +416,12 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-hoang-ha-drum-2023"
+        ]
       }
     },
     "xanh-nuoc-bien": {
@@ -379,7 +435,7 @@
         "hex": "#477C99"
       },
       "$type": "color",
-      "$description": "Xanh nước biển / Sea Blue. Pigment or material origin: Deep and clear water. Motif family: Water waves. Digital approximation; source URL not yet recorded.",
+      "$description": "Xanh nước biển / Sea Blue. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xanh nước biển",
         "vn.name_en": "Sea Blue",
@@ -388,7 +444,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "xanh-lam-nhat": {
@@ -402,7 +460,7 @@
         "hex": "#A9C7D3"
       },
       "$type": "color",
-      "$description": "Xanh lam nhạt / Pale Water Blue. Pigment or material origin: Reflected light on water. Motif family: Water waves. Digital approximation; source URL not yet recorded.",
+      "$description": "Xanh lam nhạt / Pale Water Blue. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xanh lam nhạt",
         "vn.name_en": "Pale Water Blue",
@@ -411,7 +469,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "xanh-ngoc-song": {
@@ -425,7 +485,7 @@
         "hex": "#5B9A91"
       },
       "$type": "color",
-      "$description": "Xanh ngọc / Jade Blue-Green. Pigment or material origin: Shallow water and aquatic tones. Motif family: Water waves. Digital approximation; source URL not yet recorded.",
+      "$description": "Xanh ngọc / Jade Blue-Green. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xanh ngọc",
         "vn.name_en": "Jade Blue-Green",
@@ -434,7 +494,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "xanh-reu-song": {
@@ -448,7 +510,7 @@
         "hex": "#657B60"
       },
       "$type": "color",
-      "$description": "Xanh rêu / Water Moss Green. Pigment or material origin: Aquatic vegetation. Motif family: Water waves. Digital approximation; source URL not yet recorded.",
+      "$description": "Xanh rêu / Water Moss Green. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xanh rêu",
         "vn.name_en": "Water Moss Green",
@@ -457,7 +519,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "trang-bot-song": {
@@ -471,7 +535,7 @@
         "hex": "#E8E5DC"
       },
       "$type": "color",
-      "$description": "Trắng bọt sóng / Foam White. Pigment or material origin: White water foam. Motif family: Water waves. Digital approximation; source URL not yet recorded.",
+      "$description": "Trắng bọt sóng / Foam White. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Trắng bọt sóng",
         "vn.name_en": "Foam White",
@@ -480,7 +544,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "xam-nuoc": {
@@ -494,7 +560,7 @@
         "hex": "#87969A"
       },
       "$type": "color",
-      "$description": "Xám nước / Water Grey. Pigment or material origin: Overcast reflections on water. Motif family: Water waves. Digital approximation; source URL not yet recorded.",
+      "$description": "Xám nước / Water Grey. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xám nước",
         "vn.name_en": "Water Grey",
@@ -503,7 +569,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "xanh-den": {
@@ -517,7 +585,7 @@
         "hex": "#263F4A"
       },
       "$type": "color",
-      "$description": "Xanh đen / Deep Water Navy. Pigment or material origin: Deep or shadowed water. Motif family: Water waves. Digital approximation; source URL not yet recorded.",
+      "$description": "Xanh đen / Deep Water Navy. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xanh đen",
         "vn.name_en": "Deep Water Navy",
@@ -526,7 +594,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "trang-may": {
@@ -540,7 +610,7 @@
         "hex": "#E8E2D6"
       },
       "$type": "color",
-      "$description": "Trắng mây / Cloud White. Pigment or material origin: White clouds. Motif family: Stylized clouds. Digital approximation; source URL not yet recorded.",
+      "$description": "Trắng mây / Cloud White. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Trắng mây",
         "vn.name_en": "Cloud White",
@@ -549,7 +619,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "xam-may": {
@@ -563,7 +635,7 @@
         "hex": "#A7A39A"
       },
       "$type": "color",
-      "$description": "Xám mây / Cloud Grey. Pigment or material origin: Overcast clouds. Motif family: Stylized clouds. Digital approximation; source URL not yet recorded.",
+      "$description": "Xám mây / Cloud Grey. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xám mây",
         "vn.name_en": "Cloud Grey",
@@ -572,7 +644,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "vang-kim": {
@@ -586,7 +660,7 @@
         "hex": "#B99A5A"
       },
       "$type": "color",
-      "$description": "Vàng kim / Antique Gold. Pigment or material origin: Gold leaf and metallic decorative finishes. Motif family: Stylized clouds. Digital approximation; source URL not yet recorded.",
+      "$description": "Vàng kim / Antique Gold. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Vàng kim",
         "vn.name_en": "Antique Gold",
@@ -595,7 +669,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "do-son-may": {
@@ -609,7 +685,7 @@
         "hex": "#A83232"
       },
       "$type": "color",
-      "$description": "Đỏ son / Vermilion. Pigment or material origin: Traditional red decorative lacquer and red pigments. Motif family: Stylized clouds. Digital approximation; source URL not yet recorded.",
+      "$description": "Đỏ son / Vermilion. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Đỏ son",
         "vn.name_en": "Vermilion",
@@ -618,7 +694,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "xanh-ngoc-may": {
@@ -632,7 +710,7 @@
         "hex": "#60877A"
       },
       "$type": "color",
-      "$description": "Xanh ngọc / Jade Green. Pigment or material origin: Jade and green decorative finishes. Motif family: Stylized clouds. Digital approximation; source URL not yet recorded.",
+      "$description": "Xanh ngọc / Jade Green. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xanh ngọc",
         "vn.name_en": "Jade Green",
@@ -641,7 +719,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "xanh-lam-co": {
@@ -655,7 +735,7 @@
         "hex": "#405D79"
       },
       "$type": "color",
-      "$description": "Xanh lam cổ / Traditional Blue. Pigment or material origin: Blue ceramic and textile decoration. Motif family: Stylized clouds. Digital approximation; source URL not yet recorded.",
+      "$description": "Xanh lam cổ / Traditional Blue. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xanh lam cổ",
         "vn.name_en": "Traditional Blue",
@@ -664,7 +744,9 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     },
     "nau-go": {
@@ -678,7 +760,7 @@
         "hex": "#76533C"
       },
       "$type": "color",
-      "$description": "Nâu gỗ / Wood Brown. Pigment or material origin: Traditional carved wooden surfaces. Motif family: Stylized clouds. Digital approximation; source URL not yet recorded.",
+      "$description": "Nâu gỗ / Wood Brown. This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
       "$extensions": {
         "vn.name_vi": "Nâu gỗ",
         "vn.name_en": "Wood Brown",
@@ -687,13 +769,20 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
+        "vn.provenance_note": "This is a contemporary design palette inspired by a natural subject or decorative material, not a historical standardized pigment palette. HEX remains an unverified digital approximation.",
+        "vn.origin_status": "interpretive",
+        "vn.origin_source_ids": []
       }
     }
   },
   "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
   "$description": "Color tokens for Traditional motifs. Design Tokens Format Module 2025.10.",
   "$extensions": {
-    "vn.group": "Traditional motifs"
+    "vn.group": "Traditional motifs",
+    "vn.group_source_ids": [
+      "nvmh-ngoc-lu-dongson-2018",
+      "nvmh-hoang-ha-drum-2023",
+      "nvmh-dongson-discovery-2013"
+    ]
   }
 }
