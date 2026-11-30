@@ -36,7 +36,7 @@ def main():
     js_path = GALLERY / "app.js"
     if js_path.exists():
         js = js_path.read_text(encoding="utf-8")
-        for required in ("tokens/index.json", "tokens.groups", "patterns/", "data-copy-css"):
+        for required in ("tokens/index.json", "group.files.tokens_json", "patterns/", "data-copy-css"):
             if required not in js:
                 errors.append(f"gallery/app.js is missing expected integration: {required}")
     css_path = GALLERY / "styles.css"

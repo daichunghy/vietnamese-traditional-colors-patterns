@@ -13,7 +13,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
       - name: Validate content and tokens
         run: |
           python3 scripts/validate.py
           python3 scripts/validate_tokens.py
+      - name: Validate interactive gallery
+        run: |
+          python3 gallery/validate.py
+          node --check gallery/app.js
