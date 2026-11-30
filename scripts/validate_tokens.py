@@ -14,6 +14,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCHEMA = "https://www.designtokens.org/schemas/2025.10/format.json"
 HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
 VALID_SOURCES = {"official", "observed", "approximate", "unverified"}
+VALID_ORIGIN_STATUS = {"documented", "partially-documented", "interpretive", "unverified"}
+SOURCE_IDS = set()
 errors = []
 
 def color_hex(value, where):
@@ -46,8 +48,48 @@ def validate_provenance(ext, where):
         errors.append(f"{where}: vn.source_urls must be an array of HTTP(S) URLs")
     elif source in {"official", "observed", "approximate"} and not urls:
         errors.append(f"{where}: {source} status requires at least one source URL")
+    origin_status = ext.get("vn.origin_status")
+    if origin_status not in VALID_ORIGIN_STATUS:
+        errors.append(f"{where}: missing or invalid vn.origin_status")
+    origin_ids = ext.get("vn.origin_source_ids", [])
+    if not isinstance(origin_ids, list) or any(not isinstance(x, str) for x in origin_ids):
+        errors.append(f"{where}: vn.origin_source_ids must be an array of source IDs")
+    else:
+        for source_id in origin_ids:
+            if source_id not in SOURCE_IDS:
+                errors.append(f"{where}: unknown origin source ID {source_id!r}")
+        if origin_status in {"documented", "partially-documented"} and not origin_ids:
+            errors.append(f"{where}: {origin_status} origin status requires at least one source ID")
 
 def main():
+    global SOURCE_IDS
+    source_path = os.path.join(ROOT, "research", "sources.json")
+    if not os.path.exists(source_path):
+        errors.append("missing research/sources.json")
+        sources = []
+    else:
+        try:
+            registry = json.load(open(source_path, encoding="utf-8"))
+            sources = registry.get("sources", [])
+        except Exception as exc:
+            errors.append(f"research/sources.json does not parse: {exc}")
+            sources = []
+    for source in sources:
+        source_id = source.get("id")
+        if not isinstance(source_id, str) or not source_id:
+            errors.append("research/sources.json contains a source without an ID")
+            continue
+        if source_id in SOURCE_IDS:
+            errors.append(f"duplicate source ID {source_id}")
+        SOURCE_IDS.add(source_id)
+        if not source.get("title") or not source.get("publisher"):
+            errors.append(f"{source_id}: source title and publisher are required")
+        if not isinstance(source.get("url"), str) or not source["url"].startswith("https://"):
+            errors.append(f"{source_id}: source URL must be HTTPS")
+        if not isinstance(source.get("supports"), list) or not source["supports"]:
+            errors.append(f"{source_id}: supports must be a non-empty array")
+        if not isinstance(source.get("limitations"), list) or not source["limitations"]:
+            errors.append(f"{source_id}: limitations must be a non-empty array")
     idx = json.load(open(os.path.join(ROOT, "tokens", "index.json"), encoding="utf-8"))
     total = 0
     all_hex = set()
@@ -71,6 +113,13 @@ def main():
             errors.append(f"{slug}: missing DTCG 2025.10 $schema")
         if data.get("$extensions", {}).get("vn.group") != group.get("name"):
             errors.append(f"{slug}: root vn.group metadata differs from tokens/index.json")
+        group_source_ids = data.get("$extensions", {}).get("vn.group_source_ids", [])
+        if not isinstance(group_source_ids, list):
+            errors.append(f"{slug}: vn.group_source_ids must be an array")
+        else:
+            for source_id in group_source_ids:
+                if source_id not in SOURCE_IDS:
+                    errors.append(f"{slug}: unknown group source ID {source_id!r}")
         colors = data.get("color", {})
         if len(colors) != group["color_count"]:
             errors.append(f"{slug}: manifest says {group['color_count']} colors, JSON has {len(colors)}")
