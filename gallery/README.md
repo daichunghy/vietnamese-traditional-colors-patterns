@@ -2,10 +2,12 @@
 
 A static research archive over the repository's DTCG tokens, palette cards,
 tradition guides and SVG motif assets. The directory links to a dedicated
-study page for each tradition. Study pages expose material and surface notes,
-source status, motif downloads, application studies, contrast checking,
-copyable palette CSS and the full research guide. The interface does not
-duplicate or rewrite the underlying research data.
+study page for each tradition. Study pages expose material and surface notes, separate HEX and origin
+confidence, linked museum/heritage sources with their limitations, motif
+downloads, application studies, contrast checking, copyable palette CSS and
+the full research guide. The source registry at `research/sources.json` is
+loaded at runtime and included in the GitHub Pages artifact. The interface
+does not duplicate or rewrite the underlying research data.
 
 ## Preview locally
 

@@ -12,7 +12,7 @@ A curated, machine-readable reference of Vietnam's traditional color palettes
 and motifs, packaged as a **skill for AI design agents**: Dong Ho folk
 paintings, lacquerware, Bat Trang and other Vietnamese ceramics, silk and the
 ao dai, and the classic motif library (bronze drum, lotus, lac bird, water
-waves, clouds). Each group provides working color and material references, characteristic patterns, and guidance for respectful modern use. Source status is recorded per token; entries without item-level citations remain unverified.
+waves, clouds). Each group provides working color and material references, characteristic patterns, and guidance for respectful modern use. HEX-value confidence and material-origin evidence are tracked separately; a source for a material or motif does not automatically verify a digital color value.
 
 ## Groups
 
@@ -73,11 +73,11 @@ npx skills add daichunghy/vietnamese-traditional-colors-patterns
 
 ## Accuracy and cultural note
 
-The guides record candidate pigment and material associations for each tradition. The current revision does not yet attach an item-level source URL to every attribution. All palette hexes are digital approximations, and the per-token status is marked `unverified` until supporting evidence is added. Do not treat a color or material attribution as a definitive historical recipe. These traditions belong to Vietnamese cultural heritage; use them with respect, credit the tradition, and avoid sacred motifs in demeaning contexts.
+The repository now separates two confidence questions: whether a material or historical origin claim is supported, and whether the digital HEX value itself is verified. Museum and heritage sources support selected Dong Ho pigment materials, lacquer techniques, ceramic glaze families, textile history and Đông Sơn artefacts. They do not verify the palette's HEX values or every workshop recipe. All current HEX values remain `unverified` digital approximations; see `vn.origin_status` for documented, partially documented, interpretive and unverified material claims. Do not treat a color or material attribution as a definitive historical recipe. These traditions belong to Vietnamese cultural heritage; use them with respect, credit the tradition, and avoid sacred motifs in demeaning contexts.
 
 ## Data provenance
 
-See [docs/PROVENANCE.md](docs/PROVENANCE.md) for confidence labels, source requirements and current research limitations.
+See [docs/PROVENANCE.md](docs/PROVENANCE.md) for the evidence model and [research/sources.json](research/sources.json) for the source registry, including each source's scope and limitations.
 
 ## Validation
 
