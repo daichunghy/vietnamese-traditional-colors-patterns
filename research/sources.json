@@ -104,11 +104,10 @@
       ]
     },
     {
-      "id": "vanhoanghethuat-vanphuc-2011",
+      "id": "vanhoanghethuat-vanphuc-2020",
       "title": "Bảo tồn và phát huy làng nghề dệt lụa truyền thống Vạn Phúc, Hà Đông",
       "publisher": "Tạp chí Văn hóa Nghệ thuật",
       "author": "Nguyễn Thị Quỳnh Mai",
-      "published_year": 2011,
       "url": "https://vanhoanghethuat.vn/bao-ton-va-phat-huy-lang-nghe-det-lua-truyen-thong-van-phuc-ha-dong-77750148.html",
       "source_type": "arts-and-culture-research-article",
       "language": "vi",
@@ -168,10 +167,9 @@
       ]
     },
     {
-      "id": "nvmh-ngoc-lu-dongson-2018",
+      "id": "nvmh-ngoc-lu-dongson-2019",
       "title": "Nét đặc sắc nhóm Bảo vật Quốc gia văn hóa Đông Sơn lưu giữ tại Bảo tàng Lịch sử Quốc gia",
       "publisher": "Vietnam National Museum of History",
-      "published_year": 2018,
       "url": "https://baotanglichsu.vn/VI/Articles/3096/71184/net-djac-sac-nhom-bao-vat-quoc-gia-van-hoa-djong-son-luu-giu-tai-bao-tang-lich-su-quoc-gia.html",
       "source_type": "museum-collection-research",
       "language": "vi",
@@ -181,7 +179,8 @@
       ],
       "limitations": [
         "Drums differ in ray and band counts; no digital color values"
-      ]
+      ],
+      "published_date": "2019-11-06"
     },
     {
       "id": "nvmh-hoang-ha-drum-2023",

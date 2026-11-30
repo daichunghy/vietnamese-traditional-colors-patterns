@@ -23,7 +23,7 @@
         "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
         "vn.origin_status": "partially-documented",
         "vn.origin_source_ids": [
-          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-ngoc-lu-dongson-2019",
           "nvmh-hoang-ha-drum-2023"
         ]
       }
@@ -51,7 +51,7 @@
         "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
         "vn.origin_status": "partially-documented",
         "vn.origin_source_ids": [
-          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-ngoc-lu-dongson-2019",
           "nvmh-hoang-ha-drum-2023"
         ]
       }
@@ -79,7 +79,7 @@
         "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
         "vn.origin_status": "partially-documented",
         "vn.origin_source_ids": [
-          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-ngoc-lu-dongson-2019",
           "nvmh-hoang-ha-drum-2023"
         ]
       }
@@ -132,7 +132,7 @@
         "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
         "vn.origin_status": "partially-documented",
         "vn.origin_source_ids": [
-          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-ngoc-lu-dongson-2019",
           "nvmh-hoang-ha-drum-2023"
         ]
       }
@@ -160,7 +160,7 @@
         "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
         "vn.origin_status": "partially-documented",
         "vn.origin_source_ids": [
-          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-ngoc-lu-dongson-2019",
           "nvmh-hoang-ha-drum-2023"
         ]
       }
@@ -188,7 +188,7 @@
         "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
         "vn.origin_status": "partially-documented",
         "vn.origin_source_ids": [
-          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-ngoc-lu-dongson-2019",
           "nvmh-hoang-ha-drum-2023"
         ]
       }
@@ -391,7 +391,7 @@
         "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
         "vn.origin_status": "partially-documented",
         "vn.origin_source_ids": [
-          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-ngoc-lu-dongson-2019",
           "nvmh-hoang-ha-drum-2023"
         ]
       }
@@ -419,7 +419,7 @@
         "vn.provenance_note": "The cited museum records support bronze material and specimen-specific patina/visual context, not this exact HEX. Treat the swatch as an interpretive digital reference.",
         "vn.origin_status": "partially-documented",
         "vn.origin_source_ids": [
-          "nvmh-ngoc-lu-dongson-2018",
+          "nvmh-ngoc-lu-dongson-2019",
           "nvmh-hoang-ha-drum-2023"
         ]
       }
@@ -780,7 +780,7 @@
   "$extensions": {
     "vn.group": "Traditional motifs",
     "vn.group_source_ids": [
-      "nvmh-ngoc-lu-dongson-2018",
+      "nvmh-ngoc-lu-dongson-2019",
       "nvmh-hoang-ha-drum-2023",
       "nvmh-dongson-discovery-2013"
     ]
