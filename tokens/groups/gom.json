@@ -1,119 +1,251 @@
 {
-  "group": {
-    "$value": "Ceramics: Bat Trang and other Vietnamese lines",
-    "$type": "other",
-    "$description": "Full prose guide: groups/gom.md"
-  },
   "color": {
     "trang-men": {
-      "$value": "#EFE9DC",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9372549019607843,
+          0.9137254901960784,
+          0.8627450980392157
+        ],
+        "hex": "#EFE9DC"
+      },
       "$type": "color",
-      "$description": "Trắng men / Glaze White. Pigment or material origin: White kaolin clay and transparent glaze. Digital approximation, as documented in groups/gom.md.",
+      "$description": "Trắng men / Glaze White. Pigment or material origin: White kaolin clay and transparent glaze. Digital approximation; source URL not yet recorded.",
       "$extensions": {
         "vn.name_vi": "Trắng men",
         "vn.name_en": "Glaze White",
-        "vn.origin": "White kaolin clay and transparent glaze"
+        "vn.origin": "White kaolin clay and transparent glaze",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
       }
     },
     "xanh-lam": {
-      "$value": "#2C4E7A",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.17254901960784313,
+          0.3058823529411765,
+          0.47843137254901963
+        ],
+        "hex": "#2C4E7A"
+      },
       "$type": "color",
-      "$description": "Xanh lam / Cobalt Blue. Pigment or material origin: Cobalt oxide under a transparent glaze (men lam). Digital approximation, as documented in groups/gom.md.",
+      "$description": "Xanh lam / Cobalt Blue. Pigment or material origin: Cobalt oxide under a transparent glaze (men lam). Digital approximation; source URL not yet recorded.",
       "$extensions": {
         "vn.name_vi": "Xanh lam",
         "vn.name_en": "Cobalt Blue",
-        "vn.origin": "Cobalt oxide under a transparent glaze (men lam)"
+        "vn.origin": "Cobalt oxide under a transparent glaze (men lam)",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
       }
     },
     "xanh-cham": {
-      "$value": "#2E4B68",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1803921568627451,
+          0.29411764705882354,
+          0.40784313725490196
+        ],
+        "hex": "#2E4B68"
+      },
       "$type": "color",
-      "$description": "Xanh chàm / Indigo Blue. Pigment or material origin: Cobalt and iron-based blue pigments. Digital approximation, as documented in groups/gom.md.",
+      "$description": "Xanh chàm / Indigo Blue. Pigment or material origin: Cobalt and iron-based blue pigments. Digital approximation; source URL not yet recorded.",
       "$extensions": {
         "vn.name_vi": "Xanh chàm",
         "vn.name_en": "Indigo Blue",
-        "vn.origin": "Cobalt and iron-based blue pigments"
+        "vn.origin": "Cobalt and iron-based blue pigments",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
       }
     },
     "xanh-ngoc": {
-      "$value": "#6F8F7B",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.43529411764705883,
+          0.5607843137254902,
+          0.4823529411764706
+        ],
+        "hex": "#6F8F7B"
+      },
       "$type": "color",
-      "$description": "Xanh ngọc / Celadon / Jade Green. Pigment or material origin: Iron oxide in a reducing kiln atmosphere (men ngọc). Digital approximation, as documented in groups/gom.md.",
+      "$description": "Xanh ngọc / Celadon / Jade Green. Pigment or material origin: Iron oxide in a reducing kiln atmosphere (men ngọc). Digital approximation; source URL not yet recorded.",
       "$extensions": {
         "vn.name_vi": "Xanh ngọc",
         "vn.name_en": "Celadon / Jade Green",
-        "vn.origin": "Iron oxide in a reducing kiln atmosphere (men ngọc)"
+        "vn.origin": "Iron oxide in a reducing kiln atmosphere (men ngọc)",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
       }
     },
     "xanh-reu": {
-      "$value": "#5E7A5A",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3686274509803922,
+          0.47843137254901963,
+          0.35294117647058826
+        ],
+        "hex": "#5E7A5A"
+      },
       "$type": "color",
-      "$description": "Xanh rêu / Moss Green. Pigment or material origin: Iron and copper-based green glazes. Digital approximation, as documented in groups/gom.md.",
+      "$description": "Xanh rêu / Moss Green. Pigment or material origin: Iron and copper-based green glazes. Digital approximation; source URL not yet recorded.",
       "$extensions": {
         "vn.name_vi": "Xanh rêu",
         "vn.name_en": "Moss Green",
-        "vn.origin": "Iron and copper-based green glazes"
+        "vn.origin": "Iron and copper-based green glazes",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
       }
     },
     "nau": {
-      "$value": "#6B4A2F",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4196078431372549,
+          0.2901960784313726,
+          0.1843137254901961
+        ],
+        "hex": "#6B4A2F"
+      },
       "$type": "color",
-      "$description": "Nâu / Brown. Pigment or material origin: Iron oxide glazes and unglazed clay. Digital approximation, as documented in groups/gom.md.",
+      "$description": "Nâu / Brown. Pigment or material origin: Iron oxide glazes and unglazed clay. Digital approximation; source URL not yet recorded.",
       "$extensions": {
         "vn.name_vi": "Nâu",
         "vn.name_en": "Brown",
-        "vn.origin": "Iron oxide glazes and unglazed clay"
+        "vn.origin": "Iron oxide glazes and unglazed clay",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
       }
     },
     "nau-dat": {
-      "$value": "#7A5A3A",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.47843137254901963,
+          0.35294117647058826,
+          0.22745098039215686
+        ],
+        "hex": "#7A5A3A"
+      },
       "$type": "color",
-      "$description": "Nâu đất / Earth Brown. Pigment or material origin: Natural clay and iron-rich glazes. Digital approximation, as documented in groups/gom.md.",
+      "$description": "Nâu đất / Earth Brown. Pigment or material origin: Natural clay and iron-rich glazes. Digital approximation; source URL not yet recorded.",
       "$extensions": {
         "vn.name_vi": "Nâu đất",
         "vn.name_en": "Earth Brown",
-        "vn.origin": "Natural clay and iron-rich glazes"
+        "vn.origin": "Natural clay and iron-rich glazes",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
       }
     },
     "do-nau": {
-      "$value": "#8A4B2F",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.5411764705882353,
+          0.29411764705882354,
+          0.1843137254901961
+        ],
+        "hex": "#8A4B2F"
+      },
       "$type": "color",
-      "$description": "Đỏ nâu / Reddish Brown. Pigment or material origin: Iron oxide in an oxidizing atmosphere. Digital approximation, as documented in groups/gom.md.",
+      "$description": "Đỏ nâu / Reddish Brown. Pigment or material origin: Iron oxide in an oxidizing atmosphere. Digital approximation; source URL not yet recorded.",
       "$extensions": {
         "vn.name_vi": "Đỏ nâu",
         "vn.name_en": "Reddish Brown",
-        "vn.origin": "Iron oxide in an oxidizing atmosphere"
+        "vn.origin": "Iron oxide in an oxidizing atmosphere",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
       }
     },
     "den": {
-      "$value": "#2B2320",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.16862745098039217,
+          0.13725490196078433,
+          0.12549019607843137
+        ],
+        "hex": "#2B2320"
+      },
       "$type": "color",
-      "$description": "Đen / Black. Pigment or material origin: Iron and manganese-based dark glazes. Digital approximation, as documented in groups/gom.md.",
+      "$description": "Đen / Black. Pigment or material origin: Iron and manganese-based dark glazes. Digital approximation; source URL not yet recorded.",
       "$extensions": {
         "vn.name_vi": "Đen",
         "vn.name_en": "Black",
-        "vn.origin": "Iron and manganese-based dark glazes"
+        "vn.origin": "Iron and manganese-based dark glazes",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
       }
     },
     "vang-nhat": {
-      "$value": "#D8C08A",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8470588235294118,
+          0.7529411764705882,
+          0.5411764705882353
+        ],
+        "hex": "#D8C08A"
+      },
       "$type": "color",
-      "$description": "Vàng nhạt / Pale Yellow. Pigment or material origin: Iron oxide and wood ash in the glaze. Digital approximation, as documented in groups/gom.md.",
+      "$description": "Vàng nhạt / Pale Yellow. Pigment or material origin: Iron oxide and wood ash in the glaze. Digital approximation; source URL not yet recorded.",
       "$extensions": {
         "vn.name_vi": "Vàng nhạt",
         "vn.name_en": "Pale Yellow",
-        "vn.origin": "Iron oxide and wood ash in the glaze"
+        "vn.origin": "Iron oxide and wood ash in the glaze",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
       }
     },
     "xam-tro": {
-      "$value": "#9A968C",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6039215686274509,
+          0.5882352941176471,
+          0.5490196078431373
+        ],
+        "hex": "#9A968C"
+      },
       "$type": "color",
-      "$description": "Xám tro / Ash Grey. Pigment or material origin: Wood ash and mineral deposits in the glaze. Digital approximation, as documented in groups/gom.md.",
+      "$description": "Xám tro / Ash Grey. Pigment or material origin: Wood ash and mineral deposits in the glaze. Digital approximation; source URL not yet recorded.",
       "$extensions": {
         "vn.name_vi": "Xám tro",
         "vn.name_en": "Ash Grey",
-        "vn.origin": "Wood ash and mineral deposits in the glaze"
+        "vn.origin": "Wood ash and mineral deposits in the glaze",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "Pigment or material attribution and digital hex are working references; no direct source URL is recorded for this entry yet."
       }
     }
+  },
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Color tokens for Ceramics: Bat Trang and other Vietnamese lines. Design Tokens Format Module 2025.10.",
+  "$extensions": {
+    "vn.group": "Ceramics: Bat Trang and other Vietnamese lines"
   }
 }
