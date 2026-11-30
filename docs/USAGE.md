@@ -24,7 +24,7 @@ token file. New integrations should use the per-group JSON or CSS.
 ## Token anatomy
 
 Each color is a DTCG 2025.10 sRGB color value. The components are normalized
-to the range 0–1; `hex` is a six-digit fallback. The example below shows
+to the range 0 to 1; `hex` is a six-digit fallback. The example below shows
 the structure, not a claim that the source attribution has been verified.
 
 ```json
