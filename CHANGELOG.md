@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.0 - 2026-11-30
+
+- GitHub Actions validation: `.github/workflows/validate.yml` runs
+  `scripts/validate.py` and `scripts/validate_tokens.py` on every
+  push to main and every pull request, with a status badge in the
+  README.
+- README gains a repository layout section covering the group
+  guides, the token layer, the SVG pattern assets and the examples,
+  plus a validation section.
+
 ## 1.1.0 - 2026-11-30
 
 - Real pattern assets in `patterns/`: seamless SVG tiles for lotus,

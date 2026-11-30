@@ -6,6 +6,7 @@
 ![Groups](https://img.shields.io/badge/groups-5-blue)
 ![Format](https://img.shields.io/badge/format-Markdown%20%2B%20JSON%20%2B%20CSS-green)
 ![For](https://img.shields.io/badge/for-AI%20design%20agents-purple)
+[![Validate](https://github.com/daichunghy/vietnamese-traditional-colors-patterns/actions/workflows/validate.yml/badge.svg)](https://github.com/daichunghy/vietnamese-traditional-colors-patterns/actions/workflows/validate.yml)
 
 A curated, machine-readable reference of Vietnam's traditional color palettes
 and motifs, packaged as a **skill for AI design agents**: Dong Ho folk
@@ -36,6 +37,26 @@ modern design.
 | ![Silk and Ao Dai palette](assets/palettes/lua-ao-dai.png) | ![Traditional Motifs palette](assets/palettes/hoa-tiet.png) |
 
 
+## Repository layout
+
+- `groups/` holds one guide per tradition: cultural background, the
+  full color palette with pigment or material origins, motif library,
+  material and surface character, modern usage, pairings, colors to
+  avoid, texture guidance, do's and don'ts, and an agent prompt guide.
+- `tokens/` holds the machine-readable layer: `tokens.json` and
+  `tokens.css` with every color, per-group W3C DTCG files and CSS in
+  `tokens/groups/`, an `index.json` manifest, and a GIMP palette
+  export, `vietnam-traditional.gpl`.
+- `patterns/` holds real, reusable SVG pattern assets (lotus, water
+  waves, cloud curls, a Dong Son drum sun emblem, a sawtooth border
+  and a Lac bird), each documented in `patterns/README.md`.
+- `examples/` holds worked pages that combine palette and pattern,
+  including a gallery of every pattern asset.
+- `assets/` holds the hero banner, one palette card per group and a
+  labeled swatch sheet of all colors, `assets/swatches.svg`.
+- `docs/USAGE.md` explains the formats and the labeling rule for
+  approximate hex values.
+
 ## Use it as an AI agent skill
 
 This repo ships a `SKILL.md`. Point your agent at it and ask for a design "in
@@ -52,6 +73,22 @@ careful digital approximations of those materials, reconstructed from public
 references, and are labeled as such. These palettes belong to Vietnamese
 cultural heritage; use them with respect, credit the tradition, and avoid
 sacred motifs in demeaning contexts.
+
+## Validation
+
+Every push and pull request runs both validators in GitHub Actions
+(see `.github/workflows/validate.yml`):
+
+- `python3 scripts/validate.py` checks the group guides against the
+  shared token files: palette tables, per-group token blocks,
+  `tokens.json` and `tokens.css` must agree, every referenced image
+  and link must exist, and no Markdown file may contain em dash or
+  en dash characters.
+- `python3 scripts/validate_tokens.py` checks the asset layer,
+  including that pattern SVGs use only palette hexes and that
+  examples reference files that exist.
+
+Run both locally before opening a pull request.
 
 ## License
 
