@@ -273,6 +273,8 @@ When generating a design with Vietnamese traditional motifs: pick ONE motif fami
   --hoa-tiet-xam-dong: #77776D;
   --hoa-tiet-nau-patina: #594637;
   --hoa-tiet-den-dong: #302C28;
+  --hoa-tiet-nau-dong-lac: #72513A;
+  --hoa-tiet-den-nau-lac: #352D27;
   /* Lotus */
   --hoa-tiet-hong-sen: #D88C9A;
   --hoa-tiet-hong-phan: #E8B9C2;
