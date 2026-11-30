@@ -20,14 +20,15 @@ jobs:
         run: |
           python3 scripts/validate.py
           python3 scripts/validate_tokens.py
-      - name: Validate interactive gallery
+      - name: Validate gallery and detail pages
         run: |
           python3 gallery/validate.py
           node --check gallery/app.js
+          node --check gallery/tradition.js
       - name: Assemble and smoke-check Pages artifact
         run: |
           mkdir -p _site/assets
-          cp gallery/index.html gallery/styles.css gallery/app.js _site/
+          cp gallery/index.html gallery/styles.css gallery/app.js gallery/tradition.html gallery/tradition.css gallery/tradition.js _site/
           cp -R tokens _site/tokens
           cp -R groups _site/groups
           cp -R patterns _site/patterns
@@ -35,6 +36,7 @@ jobs:
           cp -R assets/palettes _site/assets/palettes
           cp assets/swatches.svg _site/assets/swatches.svg
           test -f _site/index.html
+          test -f _site/tradition.html
           test -f _site/tokens/index.json
           test -f _site/patterns/lotus-tile.svg
           test -f _site/assets/palettes/dong-ho.png

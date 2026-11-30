@@ -37,13 +37,17 @@ jobs:
       - name: Assemble static archive
         run: |
           mkdir -p _site/assets
-          cp gallery/index.html gallery/styles.css gallery/app.js _site/
+          cp gallery/index.html gallery/styles.css gallery/app.js gallery/tradition.html gallery/tradition.css gallery/tradition.js _site/
           cp -R tokens _site/tokens
           cp -R groups _site/groups
           cp -R patterns _site/patterns
           cp -R examples _site/examples
           cp -R assets/palettes _site/assets/palettes
           cp assets/swatches.svg _site/assets/swatches.svg
+          test -f _site/index.html
+          test -f _site/tradition.html
+          test -f _site/tokens/index.json
+          test -f _site/patterns/lotus-tile.svg
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
