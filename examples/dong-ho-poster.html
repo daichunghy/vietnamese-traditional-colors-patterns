@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Dong Ho style demo, built from tokens in this repo</title>
+<link rel="stylesheet" href="../tokens/tokens.css">
+<style>
+  body { font-family: "Be Vietnam Pro", sans-serif; margin: 0; background: var(--dong-ho-trang-diep); color: var(--dong-ho-den); }
+  .poster { max-width: 720px; margin: 32px auto; border: 6px solid var(--dong-ho-den); padding: 40px; background: var(--dong-ho-trang-diep); }
+  h1 { color: var(--dong-ho-do-son); font-size: 44px; margin: 0 0 8px; }
+  .sub { color: var(--dong-ho-xanh-cham); font-size: 20px; }
+  .row { display: flex; gap: 16px; margin-top: 28px; }
+  .chip { flex: 1; padding: 20px; color: #fff; font-weight: 700; text-align: center; }
+  .a { background: var(--dong-ho-vang-nghe); color: var(--dong-ho-den); }
+  .b { background: var(--dong-ho-xanh-la); }
+  .c { background: var(--dong-ho-do-son); }
+</style>
+</head>
+<body>
+<div class="poster">
+  <h1>Chúc Mừng Năm Mới</h1>
+  <div class="sub">Demo poster generated only from groups/dong-ho.md and tokens/tokens.css: shell-white ground, vermilion headline, flat color blocks, bold outline frame.</div>
+  <div class="row">
+    <div class="chip a">Vàng nghệ</div>
+    <div class="chip b">Xanh lá</div>
+    <div class="chip c">Đỏ son</div>
+  </div>
+</div>
+</body>
+</html>
