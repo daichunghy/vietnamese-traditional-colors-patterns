@@ -76,9 +76,10 @@ async function init(){
     const manifest=await fetchJSON("tokens/index.json");
     groups=await Promise.all(manifest.groups.map(async(group)=>{
       try{
-        const tokens=await fetchJSON(group.files.tokens_json);
+        const [tokens,guide]=await Promise.all([fetchJSON(group.files.tokens_json),fetchText(group.files.guide)]);
         const colorTokens=collectTokens(tokens.color);
-        return {...group,tokens,colorTokens,colorCount:colorTokens.length,searchText:colorTokens.map(({name,token})=>[name,token.$extensions?.["vn.name_vi"],token.$extensions?.["vn.name_en"],token.$extensions?.["vn.origin"]].join(" ")).join(" ")};
+        const searchText=guide+" "+colorTokens.map(({name,token})=>[name,token.$extensions?.["vn.name_vi"],token.$extensions?.["vn.name_en"],token.$extensions?.["vn.origin"],token.$value?.hex].join(" ")).join(" ");
+        return {...group,tokens,colorTokens,colorCount:colorTokens.length,searchText};
       }catch(error){return {...group,colorTokens:[],colorCount:0,searchText:"",loadError:error.message};}
     }));
     $("#group-total").textContent=groups.length;
