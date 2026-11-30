@@ -6,7 +6,7 @@
 
 Vietnamese lacquer (sơn mài) uses the sap of the lacquer tree (cây sơn, Rhus succedanea). It developed as both a functional craft and a fine art, particularly in the 20th century, when artists combined traditional lacquer techniques with modern painting.
 
-> **Research status:** Palette hexes and pigment or material-origin descriptions in this guide are working references. The matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+> **Research status:** Palette hexes and pigment or material-origin descriptions in this guide are working references. Material/process notes are now linked to museum and heritage sources. Exact pigment recipes and all HEX values remain unverified. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 2. Core color palette
 
@@ -15,14 +15,14 @@ Lacquer colors are especially hard to approximate in hex. The depth comes from m
 | Vietnamese name | English name | Hex | Natural pigment / material |
 |---|---|---|---|
 | Đen | Black | `#1B1713` | Natural black lacquer (sơn then) |
-| Đỏ son | Vermilion Red | `#A62B24` | Cinnabar (thần sa) and red lacquer pigments |
-| Đỏ cánh gián | Cockroach-Wing Red / Deep Reddish Brown | `#6E2A1E` | Dark red lacquer, the colour of cockroach wings |
+| Đỏ son | Vermilion Red | `#A62B24` | Natural red pigments mixed into lacquer; the cited source does not name one universal pigment |
+| Đỏ cánh gián | Cockroach-Wing Brown / Deep Reddish Brown | `#6E2A1E` | Cánh gián brown lacquer tone; a warm brown produced by working lacquer |
 | Vàng | Gold | `#C9A227` | Gold leaf and gold powder |
-| Vàng đồng | Bronze Gold | `#A67C37` | Bronze and metallic pigments |
+| Vàng đồng | Bronze Gold | `#A67C37` | Digital interpretation of metallic gold/silver effects; not a documented historical pigment recipe |
 | Bạc | Silver | `#C0C0C0` | Silver leaf and silver powder |
 | Trắng vỏ trứng | Eggshell White | `#EDE6D6` | Crushed duck eggshell inlay |
-| Xanh lá | Green | `#2F5D3A` | Green lacquer pigments and mineral greens |
-| Xanh dương | Blue | `#2E4A6B` | Blue lacquer pigments |
+| Xanh lá | Green | `#2F5D3A` | Contemporary colored lacquer pigment; exact historical recipe not established |
+| Xanh dương | Blue | `#2E4A6B` | Contemporary colored lacquer pigment; exact historical recipe not established |
 | Nâu | Brown | `#5C3A28` | Natural lacquer tones and wood |
 
 ![Son mai palette](../assets/palettes/son-mai.png)
@@ -98,3 +98,11 @@ When generating a design in the sơn mài tradition: build on deep warm black `#
   --son-mai-nau: #5C3A28;
 }
 ```
+
+
+## 9. Research sources and limitations
+
+- [National Gallery Singapore: Vietnamese Lacquer Painting - Between Materiality and History](https://www.nationalgallery.sg/sg/en/learn-about-art/magazine/vietnamese-lacquer-painting-between-materiality-and-history.html) documents sơn ta, black lacquer, cánh gián brown, natural red pigment families, shell and eggshell inlay, metal leaf, layering, sanding and polishing. It does not identify cinnabar as a universal red pigment.
+- [UNESCO ICHCAP: Traditional Lacquerware Villages of Vietnam](https://ichcourier.unesco-ichcap.org/board.es?act=view&b_list=12&bid=A102&list_no=304&mid=a10101000000) provides additional craft-material and village context.
+
+The palette is a digital design reference. Metallic leaf, shell inlay and layered lacquer cannot be represented faithfully by a single HEX value. All HEX values remain unverified approximations; green and blue swatches are not presented as fixed historical recipes.

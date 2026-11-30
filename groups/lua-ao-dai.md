@@ -6,7 +6,7 @@
 
 Vietnamese silk weaving has a long history. Important weaving centres include Vạn Phúc (Hà Nội), Nha Xá (Hà Nam), Cổ Chất (Nam Định), Bảo Lộc (Lâm Đồng) and Tân Châu (An Giang). The áo dài evolved from earlier garments, particularly the áo ngũ thân, into its modern silhouette during the 1930s to 1960s. Silk traditions differ in weave, weight, sheen, dyeing and decorative techniques.
 
-> **Research status:** Palette hexes and pigment or material-origin descriptions in this guide are working references. The matching tokens remain marked `unverified` until item-level source URLs are added. See [docs/PROVENANCE.md](../docs/PROVENANCE.md).
+> **Research status:** Palette hexes and pigment or material-origin descriptions in this guide are working references. Historical garment and textile references are linked below. The palette's HEX values and individual dye-origin attributions remain unverified; the sources do not establish a standardized áo dài color system. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 2. Core color palette
 
@@ -130,3 +130,13 @@ When generating a design in the Vietnamese silk and áo dài tradition: build on
   --lua-den-huyen: #242323;
 }
 ```
+
+
+## Research sources and limitations
+
+- [Vietnam National Museum of History: Nét đẹp văn hóa trong tà áo dài của phụ nữ Việt](https://baotanglichsu.vn/vi/Articles/2001/66839/net-djep-van-hoa-trong-ta-ao-dai-cua-phu-nu-viet.html) documents áo tứ thân, áo ngũ thân and 1930s reforms associated with Cát Tường/Le Mur and Lê Phổ.
+- [Vietnam National Authority of Tourism: Symposium on the Capital of Vietnam's Ao Dai](https://vietnamtourism.gov.vn/en/post/15055) records discussion of Nguyễn Phúc Khoát-era costume reforms and Huế's áo dài history.
+- [Vietnam National Authority of Tourism: Silk weaving in Vietnamese life](https://vietnamtourism.gov.vn/en/printer/14510?type=1) describes silk material and weaving localities.
+- [Tạp chí Văn hóa Nghệ thuật: Bảo tồn và phát huy làng nghề dệt lụa truyền thống Vạn Phúc](https://vanhoanghethuat.vn/bao-ton-va-phat-huy-lang-nghe-det-lua-truyen-thong-van-phuc-ha-dong-77750148.html) documents Vạn Phúc weave types and woven motif families.
+
+These sources support textile and garment history, not the exact HEX values or every natural-dye attribution in the palette. Keep the palette as a design reference unless a specific dye recipe is independently documented.
