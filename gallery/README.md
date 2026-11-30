@@ -1,8 +1,11 @@
 # Interactive traditional-colour and motif archive
 
-A static browser interface over the repository's DTCG tokens, palette cards,
-tradition guides and SVG motif assets. It does not duplicate or rewrite the
-underlying research data.
+A static research archive over the repository's DTCG tokens, palette cards,
+tradition guides and SVG motif assets. The directory links to a dedicated
+study page for each tradition. Study pages expose material and surface notes,
+source status, motif downloads, application studies, contrast checking,
+copyable palette CSS and the full research guide. The interface does not
+duplicate or rewrite the underlying research data.
 
 ## Preview locally
 
@@ -12,7 +15,9 @@ From the repository root:
 python3 -m http.server 8000
 ```
 
-Open <http://localhost:8000/gallery/>.
+Open <http://localhost:8000/gallery/>. For example, open
+<http://localhost:8000/gallery/tradition.html?group=dong-ho> for a tradition
+study and its application previews.
 
 ## GitHub Pages
 

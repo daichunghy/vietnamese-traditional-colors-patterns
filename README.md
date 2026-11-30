@@ -26,7 +26,7 @@ waves, clouds). Each group provides working color and material references, chara
 
 ## Interactive gallery
 
-Explore the palettes and motifs in a searchable browser archive: **[Browse the interactive gallery source](gallery/)**. Inspect all 69 color references, copy CSS, and preview the reusable SVG motifs. Local preview and GitHub Pages deployment instructions are in [`gallery/README.md`](gallery/README.md).
+Explore the palettes and motifs in a searchable research archive: **[Browse the gallery source](gallery/)**. Open dedicated tradition studies, inspect Vietnamese and English color names and material attributions, compare evidence status, use the contrast calculator, download SVG motifs, and preview applications across web/UI, print, interior and fashion. Local preview and GitHub Pages deployment instructions are in [`gallery/README.md`](gallery/README.md).
 
 ## Palette gallery
 
