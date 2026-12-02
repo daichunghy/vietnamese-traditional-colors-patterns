@@ -2,12 +2,16 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
-<title>Pattern gallery, built from this repo's pattern assets</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thư viện họa tiết truyền thống Việt Nam</title>
 <link rel="stylesheet" href="../tokens/groups/hoa-tiet.css">
 <style>
   body { font-family: "Be Vietnam Pro", sans-serif; margin: 0; background: var(--hoa-tiet-trang-sen); color: var(--hoa-tiet-den-dong); }
   main { max-width: 960px; margin: 0 auto; padding: 32px 24px; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  @media (min-width: 40rem) {
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
   figure { margin: 0; border: 1px solid var(--hoa-tiet-xam-dong); padding: 16px; background: #fff; }
   figure img { width: 100%; display: block; }
   figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; }
@@ -18,30 +22,30 @@
 <main>
   <h1>Thư viện họa tiết</h1>
   <p>Mọi họa tiết dưới đây là file SVG thật trong thư mục patterns/ của repo, không phải mô tả bằng chữ. Ý nghĩa và quy tắc dùng nằm ở patterns/README.md và groups/hoa-tiet.md.</p>
-  <div class="band" role="img" aria-label="Sawtooth border strip"></div>
+  <div class="band" aria-hidden="true"></div>
   <div class="grid">
     <figure>
-      <img src="../patterns/lotus-tile.svg" alt="Lotus seamless tile">
+      <img src="../patterns/lotus-tile.svg" alt="Cánh sen xếp lớp thành ô lặp">
       <figcaption><b>Hoa sen</b>, gạch lặp liền mạch. Sen là biểu tượng thanh khiết; giữ cấu trúc cánh xếp lớp khi dùng.</figcaption>
     </figure>
     <figure>
-      <img src="../patterns/waves-tile.svg" alt="Water waves seamless tile">
+      <img src="../patterns/waves-tile.svg" alt="Các dải sóng lam uốn đều trên nền trắng men">
       <figcaption><b>Sóng nước</b>, gạch lặp liền mạch bằng màu lam gốm trên trắng men. Nhịp lặp đều là linh hồn của họa tiết sóng.</figcaption>
     </figure>
     <figure>
-      <img src="../patterns/clouds-tile.svg" alt="Stylized cloud curls seamless tile">
+      <img src="../patterns/clouds-tile.svg" alt="Những nét mây cuộn thành vòng xoắn">
       <figcaption><b>Mây cuộn</b>, gạch lặp liền mạch. Mây nối đất với trời trong mỹ thuật truyền thống; dùng nhẹ tay, chừa khoảng trống.</figcaption>
     </figure>
     <figure>
-      <img src="../patterns/dongson-sun.svg" alt="Dong Son drum sun medallion">
+      <img src="../patterns/dongson-sun.svg" alt="Mặt trời nhiều tia nằm giữa các vòng tròn đồng tâm">
       <figcaption><b>Mặt trời trống đồng Đông Sơn</b>, 14 tia quanh tâm, các vòng đồng tâm. Họa tiết nghi lễ: chỉ dùng trong ngữ cảnh văn hóa, di sản.</figcaption>
     </figure>
     <figure>
-      <img src="../patterns/lac-bird.svg" alt="Lac bird stylized silhouette">
+      <img src="../patterns/lac-bird.svg" alt="Bóng chim Lạc thân dài, mỏ nhọn">
       <figcaption><b>Chim Lạc</b>, bóng chim cách điệu mỏ dài, thân dài. Đây là bản cách điệu đương đại, không phải phục dựng khảo cổ.</figcaption>
     </figure>
     <figure>
-      <img src="../patterns/sawtooth-border.svg" alt="Sawtooth border strip">
+      <img src="../patterns/sawtooth-border.svg" alt="Dải răng cưa xen vòng tròn tiếp tuyến">
       <figcaption><b>Răng cưa và vòng tròn tiếp tuyến</b>, dải viền hình học của trống đồng, lặp theo chiều ngang.</figcaption>
     </figure>
   </div>
