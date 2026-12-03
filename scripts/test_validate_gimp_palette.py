@@ -38,6 +38,32 @@ class PaletteParityTests(unittest.TestCase):
         result = self.run_validator()
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+    def test_magic_header_cannot_start_with_a_space(self):
+        self.check_rejected(
+            [("GIMP Palette\n", " GIMP Palette\n")],
+            "missing GIMP Palette header",
+        )
+
+    def test_columns_must_be_numeric(self):
+        self.check_rejected(
+            [("Columns: 7\n", "Columns: seven\n")],
+            "expected a Columns value between 0 and 255",
+        )
+
+    def test_columns_above_format_limit(self):
+        self.check_rejected(
+            [("Columns: 7\n", "Columns: 256\n")],
+            "expected a Columns value between 0 and 255",
+        )
+
+    def test_columns_metadata_is_optional(self):
+        result = self.run_validator([("Columns: 7\n", "")])
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_zero_columns_allow_fluid_layout(self):
+        result = self.run_validator([("Columns: 7\n", "Columns: 0\n")])
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
     def test_wrong_rgb_without_changing_row_count(self):
         self.check_rejected(
             [("177  39  45\tdong-ho-do-son", "178  39  45\tdong-ho-do-son")],

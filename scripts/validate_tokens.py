@@ -43,13 +43,28 @@ def validate_gimp_palette(path, expected):
     # GPL permits free-form color names. This repository prefixes each
     # display name with its stable group-token key so we can verify parity.
     with open(path, encoding="utf-8") as palette:
-        if palette.readline().strip() != "GIMP Palette":
+        if palette.readline().rstrip("\n") != "GIMP Palette":
             errors.append(".gpl: missing GIMP Palette header")
             return
         seen = set()
+        has_name = False
         for line_no, raw in enumerate(palette, 2):
+            # The optional column count belongs immediately after the name.
+            if line_no == 2 and raw.startswith("Name: "):
+                has_name = True
+                continue
+            if line_no == 3 and has_name and raw.startswith("Columns: "):
+                columns = raw[len("Columns: "):].strip()
+                if not re.fullmatch(r"[0-9]+", columns):
+                    errors.append(".gpl:3: expected a Columns value between 0 and 255")
+                    return
+                normalized = columns.lstrip("0") or "0"
+                if len(normalized) > 3 or int(normalized) > 255:
+                    errors.append(".gpl:3: expected a Columns value between 0 and 255")
+                    return
+                continue
             line = raw.strip()
-            if not line or line.startswith(("#", "Name:", "Columns:")):
+            if not line or line.startswith("#"):
                 continue
             parts = line.split(maxsplit=4)
             if len(parts) < 4 or any(not re.fullmatch(r"[0-9]{1,3}", x) for x in parts[:3]):
