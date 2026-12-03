@@ -39,6 +39,41 @@ def color_hex(value, where):
         errors.append(f"{where}: hex fallback does not match sRGB components")
     return hx.upper()
 
+def validate_gimp_palette(path, expected):
+    # GPL permits free-form color names. This repository prefixes each
+    # display name with its stable group-token key so we can verify parity.
+    with open(path, encoding="utf-8") as palette:
+        if palette.readline().strip() != "GIMP Palette":
+            errors.append(".gpl: missing GIMP Palette header")
+            return
+        seen = set()
+        for line_no, raw in enumerate(palette, 2):
+            line = raw.strip()
+            if not line or line.startswith(("#", "Name:", "Columns:")):
+                continue
+            parts = line.split(maxsplit=4)
+            if len(parts) < 4 or any(not re.fullmatch(r"[0-9]{1,3}", x) for x in parts[:3]):
+                errors.append(f".gpl:{line_no}: expected RGB components and a token key")
+                continue
+            key = parts[3]
+            if key in seen:
+                errors.append(f".gpl:{line_no}: duplicate entry {key}")
+                continue
+            seen.add(key)
+            rgb = tuple(map(int, parts[:3]))
+            if any(c > 255 for c in rgb):
+                errors.append(f".gpl:{line_no}: {key}: RGB components must be between 0 and 255")
+                continue
+            if key not in expected:
+                errors.append(f".gpl:{line_no}: unknown entry {key}")
+                continue
+            actual = "#{:02X}{:02X}{:02X}".format(*rgb)
+            if actual != expected[key]:
+                errors.append(f".gpl:{line_no}: {key}: RGB {actual} differs from token {expected[key]}")
+        for key in sorted(expected.keys() - seen):
+            errors.append(f".gpl: missing entry {key}")
+
+
 def validate_provenance(ext, where):
     source = ext.get("vn.source")
     urls = ext.get("vn.source_urls")
@@ -93,6 +128,7 @@ def main():
     idx = json.load(open(os.path.join(ROOT, "tokens", "index.json"), encoding="utf-8"))
     total = 0
     all_hex = set()
+    gimp_tokens = {}
     group_vars = {}
     legacy = None
     legacy_path = os.path.join(ROOT, "tokens", "tokens.json")
@@ -139,6 +175,7 @@ def main():
             if value:
                 hexset.add(value)
                 all_hex.add(value)
+                gimp_tokens[f"{slug}-{name}"] = value
         css_path = os.path.join(ROOT, "tokens", "groups", slug + ".css")
         if not os.path.exists(css_path):
             errors.append(f"{slug}: missing tokens/groups/{slug}.css")
@@ -163,10 +200,7 @@ def main():
     if not os.path.exists(gpl_path):
         errors.append("missing tokens/vietnam-traditional.gpl")
     else:
-        lines = [line for line in open(gpl_path, encoding="utf-8").read().splitlines()
-                 if re.match(r"^\s*\d+\s+\d+\s+\d+\s", line)]
-        if len(lines) != total:
-            errors.append(f".gpl has {len(lines)} entries, expected {total}")
+        validate_gimp_palette(gpl_path, gimp_tokens)
     sw_path = os.path.join(ROOT, "assets", "swatches.svg")
     if not os.path.exists(sw_path):
         errors.append("missing assets/swatches.svg")
