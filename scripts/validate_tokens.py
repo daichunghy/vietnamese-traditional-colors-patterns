@@ -63,10 +63,12 @@ def validate_gimp_palette(path, expected):
                     errors.append(".gpl:3: expected a Columns value between 0 and 255")
                     return
                 continue
-            line = raw.strip()
+            line = raw.rstrip("\n")
+            # GIMP skips only empty lines and comments starting in column one.
+            # Its RGB fields use ASCII spaces/tabs, not Unicode whitespace.
             if not line or line.startswith("#"):
                 continue
-            parts = line.split(maxsplit=4)
+            parts = re.split(r"[ \t]+", line.strip(" \t"), maxsplit=4)
             if len(parts) < 4 or any(not re.fullmatch(r"[0-9]{1,3}", x) for x in parts[:3]):
                 errors.append(f".gpl:{line_no}: expected RGB components and a token key")
                 continue

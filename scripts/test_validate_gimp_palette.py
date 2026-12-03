@@ -64,6 +64,34 @@ class PaletteParityTests(unittest.TestCase):
         result = self.run_validator([("Columns: 7\n", "Columns: 0\n")])
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+    def test_empty_separator_line_is_allowed(self):
+        result = self.run_validator([("Columns: 7\n#\n", "Columns: 7\n\n")])
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_indented_comment_would_be_loaded_as_a_swatch(self):
+        self.check_rejected(
+            [("Columns: 7\n#\n", "Columns: 7\n  #\n")],
+            ".gpl:4: expected RGB components and a token key",
+        )
+
+    def test_whitespace_only_row_would_be_loaded_as_a_swatch(self):
+        self.check_rejected(
+            [("Columns: 7\n#\n", "Columns: 7\n \t \n")],
+            ".gpl:4: expected RGB components and a token key",
+        )
+
+    def test_nonbreaking_space_does_not_separate_rgb_components(self):
+        self.check_rejected(
+            [("177  39  45\tdong-ho-do-son", "177\u00a039 45\tdong-ho-do-son")],
+            ".gpl:5: expected RGB components and a token key",
+        )
+
+    def test_nonbreaking_space_does_not_separate_rgb_from_token_key(self):
+        self.check_rejected(
+            [("45\tdong-ho-do-son", "45\u00a0dong-ho-do-son")],
+            ".gpl:5: expected RGB components and a token key",
+        )
+
     def test_wrong_rgb_without_changing_row_count(self):
         self.check_rejected(
             [("177  39  45\tdong-ho-do-son", "178  39  45\tdong-ho-do-son")],
