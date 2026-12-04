@@ -23,6 +23,7 @@ jobs:
       - name: Validate gallery and detail pages
         run: |
           python3 gallery/validate.py
+          node --test gallery/search.test.cjs
           node --check gallery/app.js
           node --check gallery/tradition.js
       - name: Assemble and smoke-check Pages artifact

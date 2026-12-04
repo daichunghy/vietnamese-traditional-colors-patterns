@@ -54,13 +54,13 @@
     <section class="traditions wrap" id="traditions">
       <div class="section-heading">
         <div><p class="eyebrow">02.01 / THE COLLECTION</p><h2>Explore by tradition.</h2><p class="section-copy">Each collection pairs a working digital palette with material notes, motif families and guidance for contemporary use.</p></div>
-        <span class="collection-count" id="result-count">Loading archive…</span>
+        <span class="collection-count" id="result-count" role="status">Loading archive…</span>
       </div>
       <div class="toolbar">
-        <label class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search tradition, material, dye, motif or application…" autocomplete="off"></label>
+        <label class="searchbox"><span aria-hidden="true">⌕</span><span class="sr-only">Search traditions</span><input id="search" type="search" placeholder="Search tradition, material, dye, motif or application…" autocomplete="off"></label>
         <label class="selectbox"><span class="sr-only">Filter by source status</span><select id="source"><option value="">All source statuses</option><option value="unverified">Unverified working references</option><option value="official">Official</option><option value="observed">Observed</option><option value="approximate">Approximate</option></select></label>
       </div>
-      <div class="group-grid" id="group-grid" aria-live="polite"><div class="loading-card">Loading the archive…</div></div>
+      <div class="group-grid" id="group-grid"><div class="loading-card">Loading the archive…</div></div>
       <p class="empty-state" id="empty-state" hidden>No traditions match this search.</p>
     </section>
 
