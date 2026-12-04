@@ -1,4 +1,4 @@
-const galleryRoot = /\/gallery\/?$/.test(location.pathname) ? "../" : "./";
+const galleryRoot = document.documentElement.dataset.assetRoot;
 const asset = (path) => galleryRoot + path;
 const $ = (selector) => document.querySelector(selector);
 const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
@@ -13,6 +13,9 @@ const collectTokens = (node, prefix = "") => {
   }
   return found;
 };
+// Fold search terms only; the collection titles keep their Vietnamese spelling.
+const normalizeSearch = (value) => value.normalize("NFD").replace(/\p{M}+/gu, "")
+  .toLowerCase().replace(/đ/g, "d").trim().replace(/\s+/gu, " ");
 const statusOf = (token) => token?.$extensions?.["vn.source"] || "unverified";
 const hexOf = (token) => token?.$value?.hex || "#777777";
 let groups = [];
@@ -38,14 +41,13 @@ function renderCard(group){
   return `<article class="group-card"><a class="card-open" href="tradition.html?group=${escapeHTML(group.slug)}" aria-label="Explore ${escapeHTML(group.name)}"><div class="card-image"><img src="${escapeHTML(asset(group.files.palette_card))}" alt="${escapeHTML(group.name)} palette" loading="lazy"><span class="card-number">${String(groups.indexOf(group)+1).padStart(2,"0")}</span></div><div class="card-body"><div class="card-topline"><span class="card-count">${group.colorCount} COLOUR REFERENCES</span><span class="status-pill">${escapeHTML(statusOf(primary))}</span></div><h3 class="card-name">${escapeHTML(group.name)}</h3><div class="color-strip">${colors}</div><div class="card-foot"><span>${escapeHTML(group.slug)}</span><b>Open study ↗</b></div></div></a></article>`;
 }
 function renderGroups(){
-  const query=$("#search").value.trim().toLowerCase();
+  const query=normalizeSearch($("#search").value);
   const source=$("#source").value;
   const filtered=groups.filter((group)=>{
-    const searchable=(group.name+" "+group.slug+" "+group.searchText).toLowerCase();
     const statuses=group.colorTokens.map(({token})=>statusOf(token));
-    return (!query||searchable.includes(query))&&(!source||statuses.includes(source));
+    return (!query||group.searchText.includes(query))&&(!source||statuses.includes(source));
   });
-  $("#group-grid").innerHTML=filtered.length?filtered.map(renderCard).join():"";
+  $("#group-grid").innerHTML=filtered.length?filtered.map(renderCard).join(""):"";
   $("#empty-state").hidden=filtered.length!==0;
   $("#result-count").textContent=filtered.length+" / "+groups.length+" COLLECTIONS";
 }
@@ -78,9 +80,9 @@ async function init(){
       try{
         const [tokens,guide]=await Promise.all([fetchJSON(group.files.tokens_json),fetchText(group.files.guide)]);
         const colorTokens=collectTokens(tokens.color);
-        const searchText=guide+" "+colorTokens.map(({name,token})=>[name,token.$extensions?.["vn.name_vi"],token.$extensions?.["vn.name_en"],token.$extensions?.["vn.origin"],token.$value?.hex].join(" ")).join(" ");
+        const searchText=normalizeSearch([group.name,group.slug,guide,...colorTokens.flatMap(({name,token})=>[name,token.$extensions?.["vn.name_vi"],token.$extensions?.["vn.name_en"],token.$extensions?.["vn.origin"],token.$value?.hex])].join(" "));
         return {...group,tokens,colorTokens,colorCount:colorTokens.length,searchText};
-      }catch(error){return {...group,colorTokens:[],colorCount:0,searchText:"",loadError:error.message};}
+      }catch(error){return {...group,colorTokens:[],colorCount:0,searchText:normalizeSearch(group.name+" "+group.slug),loadError:error.message};}
     }));
     $("#group-total").textContent=groups.length;
     $("#color-total").textContent=groups.reduce((sum,group)=>sum+group.colorCount,0).toLocaleString("en-US");

@@ -24,12 +24,16 @@ jobs:
       - name: Validate gallery and detail pages
         run: |
           python3 gallery/validate.py
+          node --test gallery/search.test.cjs
           node --check gallery/app.js
           node --check gallery/tradition.js
       - name: Assemble and smoke-check Pages artifact
         run: |
-          mkdir -p _site/assets
-          cp gallery/index.html gallery/styles.css gallery/app.js gallery/tradition.html gallery/tradition.css gallery/tradition.js _site/
+          mkdir -p _site/assets _site/docs
+          for page in index.html tradition.html; do
+            sed 's@data-asset-root="\.\./"@data-asset-root="./"@' "gallery/$page" > "_site/$page"
+          done
+          cp gallery/styles.css gallery/app.js gallery/tradition.css gallery/tradition.js _site/
           cp -R tokens _site/tokens
           cp -R research _site/research
           cp -R groups _site/groups
@@ -37,9 +41,12 @@ jobs:
           cp -R examples _site/examples
           cp -R assets/palettes _site/assets/palettes
           cp assets/swatches.svg _site/assets/swatches.svg
+          cp docs/PROVENANCE.md _site/docs/PROVENANCE.md
           test -f _site/index.html
           test -f _site/tradition.html
           test -f _site/tokens/index.json
           test -f _site/research/sources.json
+          test -f _site/docs/PROVENANCE.md
           test -f _site/patterns/lotus-tile.svg
           test -f _site/assets/palettes/dong-ho.png
+          node --test gallery/asset-root.test.cjs
