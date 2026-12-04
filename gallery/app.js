@@ -1,4 +1,4 @@
-const galleryRoot = /\/gallery\/?$/.test(location.pathname) ? "../" : "./";
+const galleryRoot = document.documentElement.dataset.assetRoot;
 const asset = (path) => galleryRoot + path;
 const $ = (selector) => document.querySelector(selector);
 const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));

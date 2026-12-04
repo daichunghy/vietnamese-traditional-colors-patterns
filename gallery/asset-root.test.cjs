@@ -1,0 +1,85 @@
+const assert = require("node:assert/strict");
+const fs = require("node:fs/promises");
+const path = require("node:path");
+const test = require("node:test");
+const vm = require("node:vm");
+
+const REPO = path.resolve(__dirname, "..");
+const ORIGIN = "https://example.test";
+const layouts = {
+  source: {urlRoot: "/", folder: REPO},
+  pages: {urlRoot: "/vietnamese-traditional-colors-patterns/", folder: path.join(REPO, "_site")},
+};
+
+async function render(layout, relative, scriptFile) {
+  const {urlRoot, folder} = layouts[layout];
+  const location = new URL(urlRoot + relative, ORIGIN);
+  const localFile = (request) => {
+    const {origin, pathname} = new URL(request, location);
+    assert.equal(origin, ORIGIN, `Asset left the site: ${request}`);
+    assert.ok(pathname.startsWith(urlRoot), `Asset left the project path: ${pathname}`);
+    return path.join(folder, pathname.slice(urlRoot.length));
+  };
+  const title = !relative || relative.endsWith("/") ? relative + "index.html" : relative;
+  const html = await fs.readFile(localFile(urlRoot + title), "utf8");
+  const assetRoot = html.match(/data-asset-root="([^"]+)"/)?.[1];
+  const elements = new Map();
+  const document = {
+    documentElement: {dataset: {assetRoot}},
+    querySelector(selector) {
+      if (!elements.has(selector)) elements.set(selector, {
+        value: "", textContent: "", innerHTML: "",
+        addEventListener() {},
+        insertAdjacentHTML(_where, markup) { this.innerHTML += markup; },
+      });
+      return elements.get(selector);
+    },
+    querySelectorAll() { return []; },
+  };
+  const fetch = async (request) => {
+    const body = await fs.readFile(localFile(request), "utf8");
+    return {ok: true, text: async () => body, json: async () => JSON.parse(body)};
+  };
+  const script = await fs.readFile(localFile(scriptFile), "utf8");
+  await vm.runInNewContext(script, {document, fetch, location, URL, URLSearchParams, window: {}});
+  return {document, localFile};
+}
+
+for (const [layout, relative, script] of [
+  ["source", "gallery/", "app.js"],
+  ["source", "gallery/index.html", "app.js"],
+  ["pages", "", "app.js"],
+]) {
+  test(`${layout} directory route ${relative || "project root"} lists all five studies`, async () => {
+    const {document} = await render(layout, relative, script);
+    assert.equal(document.querySelector("#result-count").textContent, "5 / 5 COLLECTIONS",
+      document.querySelector("#group-grid").innerHTML);
+  });
+}
+
+for (const layout of ["source", "pages"]) {
+  test(`all five study pages and main assets load from the ${layout} mount`, async () => {
+    const manifest = JSON.parse(await fs.readFile(path.join(REPO, "tokens/index.json"), "utf8"));
+    assert.equal(manifest.groups.length, 5);
+    const provenance = await fs.readFile(path.join(REPO, "docs/PROVENANCE.md"));
+    let linkedGuides = 0;
+    for (const group of manifest.groups) {
+      const base = layout === "source" ? "gallery/" : "";
+      const href = base + "tradition.html?group=" + encodeURIComponent(group.slug);
+      const {document, localFile} = await render(layout, href, "tradition.js");
+      assert.equal(document.querySelector(".tradition-main").innerHTML, "", group.slug);
+      assert.equal(document.querySelector("#tradition-name").textContent, group.name);
+      assert.equal(document.querySelector("#palette-count").textContent, group.color_count + " COLOUR REFERENCES");
+      assert.ok(document.querySelector("#full-guide").innerHTML);
+      assert.match(document.querySelector("#source-summary").innerHTML, /linked sources/);
+      await fs.access(localFile(document.querySelector("#tradition-palette-card").src));
+      await fs.access(localFile(document.querySelector("#guide-source").href));
+      const guide = document.querySelector("#full-guide").innerHTML;
+      for (const [, href] of guide.matchAll(/href='([^']*\/docs\/PROVENANCE\.md)'/g)) {
+        assert.deepEqual(await fs.readFile(localFile(href)), provenance);
+        linkedGuides++;
+      }
+    }
+    assert.ok(linkedGuides > 0, "Verify the provenance links rendered by the actual guides");
+  });
+}

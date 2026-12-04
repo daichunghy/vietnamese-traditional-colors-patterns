@@ -8,7 +8,10 @@ const ROOT = path.resolve(__dirname, "..");
 
 async function loadArchive() {
   const elements = new Map();
+  const html = await fs.readFile(path.join(__dirname, "index.html"), "utf8");
+  const assetRoot = html.match(/data-asset-root="([^"]+)"/)?.[1];
   const document = {
+    documentElement: {dataset: {assetRoot}},
     querySelector(selector) {
       if (!elements.has(selector)) elements.set(selector, {
         value: "", textContent: "", innerHTML: "", listeners: new Map(),
