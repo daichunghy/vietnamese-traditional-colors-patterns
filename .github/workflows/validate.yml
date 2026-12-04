@@ -20,6 +20,7 @@ jobs:
         run: |
           python3 scripts/validate.py
           python3 scripts/validate_tokens.py
+          python3 -m unittest discover -s scripts -p test_validate_gimp_palette.py
       - name: Validate gallery and detail pages
         run: |
           python3 gallery/validate.py

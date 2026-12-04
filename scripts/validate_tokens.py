@@ -8,6 +8,7 @@ palette, GIMP and SVG exports, pattern assets, and worked examples. This is
 a focused validator for the token shapes used here, not a full DTCG engine.
 """
 import json, os, re, sys
+import unicodedata
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -38,6 +39,65 @@ def color_hex(value, where):
     if expected != actual:
         errors.append(f"{where}: hex fallback does not match sRGB components")
     return hx.upper()
+
+def validate_gimp_palette(path, expected):
+    # GPL permits free-form color names. This repository prefixes each
+    # display name with its stable group-token key so we can verify both RGB
+    # and the Vietnamese label that people see in GIMP.
+    with open(path, encoding="utf-8") as palette:
+        if palette.readline().rstrip("\n") != "GIMP Palette":
+            errors.append(".gpl: missing GIMP Palette header")
+            return
+        seen = set()
+        has_name = False
+        for line_no, raw in enumerate(palette, 2):
+            # The optional column count belongs immediately after the name.
+            if line_no == 2 and raw.startswith("Name: "):
+                has_name = True
+                continue
+            if line_no == 3 and has_name and raw.startswith("Columns: "):
+                columns = raw[len("Columns: "):].strip()
+                if not re.fullmatch(r"[0-9]+", columns):
+                    errors.append(".gpl:3: expected a Columns value between 0 and 255")
+                    return
+                normalized = columns.lstrip("0") or "0"
+                if len(normalized) > 3 or int(normalized) > 255:
+                    errors.append(".gpl:3: expected a Columns value between 0 and 255")
+                    return
+                continue
+            line = raw.rstrip("\n")
+            # GIMP skips only empty lines and comments starting in column one.
+            # Its RGB fields use ASCII spaces/tabs, not Unicode whitespace.
+            if not line or line.startswith("#"):
+                continue
+            parts = re.split(r"[ \t]+", line.strip(" \t"), maxsplit=4)
+            if len(parts) < 4 or any(not re.fullmatch(r"[0-9]{1,3}", x) for x in parts[:3]):
+                errors.append(f".gpl:{line_no}: expected RGB components and a token key")
+                continue
+            key = parts[3]
+            if key in seen:
+                errors.append(f".gpl:{line_no}: duplicate entry {key}")
+                continue
+            seen.add(key)
+            rgb = tuple(map(int, parts[:3]))
+            if any(c > 255 for c in rgb):
+                errors.append(f".gpl:{line_no}: {key}: RGB components must be between 0 and 255")
+                continue
+            if key not in expected:
+                errors.append(f".gpl:{line_no}: unknown entry {key}")
+                continue
+            expected_hex, expected_label = expected[key]
+            actual = "#{:02X}{:02X}{:02X}".format(*rgb)
+            if actual != expected_hex:
+                errors.append(f".gpl:{line_no}: {key}: RGB {actual} differs from token {expected_hex}")
+            label = parts[4] if len(parts) == 5 else ""
+            if isinstance(expected_label, str):
+                expected_label = unicodedata.normalize("NFC", expected_label)
+            if unicodedata.normalize("NFC", label) != expected_label:
+                errors.append(f".gpl:{line_no}: {key}: Vietnamese label {label!r} differs from token {expected_label!r}")
+        for key in sorted(expected.keys() - seen):
+            errors.append(f".gpl: missing entry {key}")
+
 
 def validate_provenance(ext, where):
     source = ext.get("vn.source")
@@ -93,6 +153,7 @@ def main():
     idx = json.load(open(os.path.join(ROOT, "tokens", "index.json"), encoding="utf-8"))
     total = 0
     all_hex = set()
+    gimp_tokens = {}
     group_vars = {}
     legacy = None
     legacy_path = os.path.join(ROOT, "tokens", "tokens.json")
@@ -139,6 +200,7 @@ def main():
             if value:
                 hexset.add(value)
                 all_hex.add(value)
+                gimp_tokens[f"{slug}-{name}"] = (value, ext.get("vn.name_vi"))
         css_path = os.path.join(ROOT, "tokens", "groups", slug + ".css")
         if not os.path.exists(css_path):
             errors.append(f"{slug}: missing tokens/groups/{slug}.css")
@@ -163,10 +225,7 @@ def main():
     if not os.path.exists(gpl_path):
         errors.append("missing tokens/vietnam-traditional.gpl")
     else:
-        lines = [line for line in open(gpl_path, encoding="utf-8").read().splitlines()
-                 if re.match(r"^\s*\d+\s+\d+\s+\d+\s", line)]
-        if len(lines) != total:
-            errors.append(f".gpl has {len(lines)} entries, expected {total}")
+        validate_gimp_palette(gpl_path, gimp_tokens)
     sw_path = os.path.join(ROOT, "assets", "swatches.svg")
     if not os.path.exists(sw_path):
         errors.append("missing assets/swatches.svg")
