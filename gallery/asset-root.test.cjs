@@ -11,7 +11,7 @@ const layouts = {
   pages: {urlRoot: "/vietnamese-traditional-colors-patterns/", folder: path.join(REPO, "_site")},
 };
 
-async function render(layout, relative, scriptFile) {
+async function render(layout, relative, scriptFile, hooks = {}) {
   const {urlRoot, folder} = layouts[layout];
   const location = new URL(urlRoot + relative, ORIGIN);
   const localFile = (request) => {
@@ -29,19 +29,21 @@ async function render(layout, relative, scriptFile) {
     querySelector(selector) {
       if (!elements.has(selector)) elements.set(selector, {
         value: "", textContent: "", innerHTML: "",
-        addEventListener() {},
+        classList: {add() {}, remove() {}}, style: {},
+        addEventListener(event, listener) { this[event] = listener; },
         insertAdjacentHTML(_where, markup) { this.innerHTML += markup; },
       });
       return elements.get(selector);
     },
     querySelectorAll() { return []; },
   };
+  Object.assign(document, hooks.document);
   const fetch = async (request) => {
     const body = await fs.readFile(localFile(request), "utf8");
     return {ok: true, text: async () => body, json: async () => JSON.parse(body)};
   };
   const script = await fs.readFile(localFile(scriptFile), "utf8");
-  await vm.runInNewContext(script, {document, fetch, location, URL, URLSearchParams, window: {}});
+  await vm.runInNewContext(script, {document, fetch, location, URL, URLSearchParams, window: {}, ...hooks.globals});
   return {document, localFile};
 }
 
@@ -93,4 +95,46 @@ for (const layout of ["source", "pages"]) {
     const exports = palette.match(/<div class="mobile-exports"[^>]*>([\s\S]*?)<\/div>/)?.[1] ?? "";
     assert.deepEqual([...exports.matchAll(/data-export="([^"]+)"/g)].map(([, id]) => id), ["css", "json", "gpl"]);
   });
+}
+
+for (const layout of ["source", "pages"]) {
+  for (const [mode, expected] of [
+    ["modern", "HEX copied"],
+    ["fallback", "HEX copied"],
+    ["denied", "Couldn't copy. Select the text and copy it manually."],
+    ["unavailable", "Couldn't copy. Select the text and copy it manually."],
+    ["throws", "Couldn't copy. Select the text and copy it manually."],
+  ]) {
+    test(`${layout} palette reports the actual clipboard outcome: ${mode}`, async () => {
+      const focused = { restored: 0, focus() { this.restored++; } };
+      const scratch = { selected: 0, removed: 0, style: {},
+        select() { this.selected++; }, remove() { this.removed++; } };
+      let modern = "", legacy = 0;
+      const hooks = {
+        document: { activeElement: focused, createElement: () => scratch,
+          body: {append() {}},
+          ...(mode === "unavailable" ? {} : {execCommand(command) {
+            assert.equal(command, "copy");
+            legacy++;
+            if (mode === "throws") throw new Error("Not supported");
+            return mode === "fallback";
+          }}),
+        },
+        globals: {navigator: {clipboard: {async writeText(value) {
+          modern = value;
+          if (mode !== "modern") throw new Error("Permission denied");
+        }}}, clearTimeout() {}, setTimeout() {}},
+      };
+      const base = layout === "source" ? "gallery/" : "";
+      const {document} = await render(layout, base + "tradition.html?group=dong-ho", "tradition.js", hooks);
+      const target = {closest: () => ({dataset: {copy: "#A12A26"}})};
+      document.querySelector("#tradition-palette").click({target});
+      await new Promise(resolve => setImmediate(resolve));
+      assert.equal(modern, "#A12A26");
+      assert.equal(document.querySelector("#toast").textContent, expected);
+      assert.equal(legacy, ["fallback", "denied", "throws"].includes(mode) ? 1 : 0);
+      assert.equal(scratch.removed, ["modern", "unavailable"].includes(mode) ? 0 : 1);
+      assert.equal(focused.restored, scratch.removed);
+    });
+  }
 }
