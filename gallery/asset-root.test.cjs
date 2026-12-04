@@ -83,3 +83,14 @@ for (const layout of ["source", "pages"]) {
     assert.ok(linkedGuides > 0, "Verify the provenance links rendered by the actual guides");
   });
 }
+
+for (const layout of ["source", "pages"]) {
+  test(`study templates expose all three downloads outside the hidden mobile sidebar (${layout})`, async () => {
+    const {folder} = layouts[layout];
+    const file = path.join(folder, layout === "source" ? "gallery/tradition.html" : "tradition.html");
+    const html = await fs.readFile(file, "utf8");
+    const palette = html.match(/<section[^>]*id="palette"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? "";
+    const exports = palette.match(/<div class="mobile-exports"[^>]*>([\s\S]*?)<\/div>/)?.[1] ?? "";
+    assert.deepEqual([...exports.matchAll(/data-export="([^"]+)"/g)].map(([, id]) => id), ["css", "json", "gpl"]);
+  });
+}
