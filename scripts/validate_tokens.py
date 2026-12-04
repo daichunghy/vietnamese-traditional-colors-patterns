@@ -8,6 +8,7 @@ palette, GIMP and SVG exports, pattern assets, and worked examples. This is
 a focused validator for the token shapes used here, not a full DTCG engine.
 """
 import json, os, re, sys
+import unicodedata
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -41,7 +42,8 @@ def color_hex(value, where):
 
 def validate_gimp_palette(path, expected):
     # GPL permits free-form color names. This repository prefixes each
-    # display name with its stable group-token key so we can verify parity.
+    # display name with its stable group-token key so we can verify both RGB
+    # and the Vietnamese label that people see in GIMP.
     with open(path, encoding="utf-8") as palette:
         if palette.readline().rstrip("\n") != "GIMP Palette":
             errors.append(".gpl: missing GIMP Palette header")
@@ -84,9 +86,15 @@ def validate_gimp_palette(path, expected):
             if key not in expected:
                 errors.append(f".gpl:{line_no}: unknown entry {key}")
                 continue
+            expected_hex, expected_label = expected[key]
             actual = "#{:02X}{:02X}{:02X}".format(*rgb)
-            if actual != expected[key]:
-                errors.append(f".gpl:{line_no}: {key}: RGB {actual} differs from token {expected[key]}")
+            if actual != expected_hex:
+                errors.append(f".gpl:{line_no}: {key}: RGB {actual} differs from token {expected_hex}")
+            label = parts[4] if len(parts) == 5 else ""
+            if isinstance(expected_label, str):
+                expected_label = unicodedata.normalize("NFC", expected_label)
+            if unicodedata.normalize("NFC", label) != expected_label:
+                errors.append(f".gpl:{line_no}: {key}: Vietnamese label {label!r} differs from token {expected_label!r}")
         for key in sorted(expected.keys() - seen):
             errors.append(f".gpl: missing entry {key}")
 
@@ -192,7 +200,7 @@ def main():
             if value:
                 hexset.add(value)
                 all_hex.add(value)
-                gimp_tokens[f"{slug}-{name}"] = value
+                gimp_tokens[f"{slug}-{name}"] = (value, ext.get("vn.name_vi"))
         css_path = os.path.join(ROOT, "tokens", "groups", slug + ".css")
         if not os.path.exists(css_path):
             errors.append(f"{slug}: missing tokens/groups/{slug}.css")

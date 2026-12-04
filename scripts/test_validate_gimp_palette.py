@@ -92,6 +92,22 @@ class PaletteParityTests(unittest.TestCase):
             ".gpl:5: expected RGB components and a token key",
         )
 
+    def test_wrong_vietnamese_label_with_correct_rgb_and_id(self):
+        self.check_rejected(
+            [("dong-ho-do-son Đỏ son", "dong-ho-do-son Đỏ gạch")],
+            "dong-ho-do-son: Vietnamese label 'Đỏ gạch' differs from token 'Đỏ son'",
+        )
+
+    def test_missing_vietnamese_label_with_correct_rgb_and_id(self):
+        self.check_rejected(
+            [("dong-ho-do-son Đỏ son", "dong-ho-do-son")],
+            "dong-ho-do-son: Vietnamese label '' differs from token 'Đỏ son'",
+        )
+
+    def test_canonically_equivalent_vietnamese_accents_are_allowed(self):
+        result = self.run_validator([("dong-ho-do-son Đỏ son", "dong-ho-do-son Đo\u0309 son")])
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
     def test_wrong_rgb_without_changing_row_count(self):
         self.check_rejected(
             [("177  39  45\tdong-ho-do-son", "178  39  45\tdong-ho-do-son")],
