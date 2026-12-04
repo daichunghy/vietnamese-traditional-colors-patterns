@@ -56,6 +56,9 @@ for (const [layout, relative, script] of [
     const {document} = await render(layout, relative, script);
     assert.equal(document.querySelector("#result-count").textContent, "5 / 5 COLLECTIONS",
       document.querySelector("#group-grid").innerHTML);
+    const grid = document.querySelector("#group-grid").innerHTML;
+    assert.equal((grid.match(/<article class="group-card">/g) || []).length, 5);
+    assert.doesNotMatch(grid, /<\/article>\s*,/);
   });
 }
 

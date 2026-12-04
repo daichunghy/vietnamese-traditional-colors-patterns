@@ -47,7 +47,7 @@ function renderGroups(){
     const statuses=group.colorTokens.map(({token})=>statusOf(token));
     return (!query||group.searchText.includes(query))&&(!source||statuses.includes(source));
   });
-  $("#group-grid").innerHTML=filtered.length?filtered.map(renderCard).join():"";
+  $("#group-grid").innerHTML=filtered.length?filtered.map(renderCard).join(""):"";
   $("#empty-state").hidden=filtered.length!==0;
   $("#result-count").textContent=filtered.length+" / "+groups.length+" COLLECTIONS";
 }
