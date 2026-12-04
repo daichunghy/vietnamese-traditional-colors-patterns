@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0.0",
+  "checked_on": "2026-12-01",
+  "methodology": "A source supports only the claims listed below. Limitations are binding. Evidence for a material or motif does not validate a digital HEX value.",
+  "sources": [
+    {
+      "id": "nvmh-dong-ho-materials-2016",
+      "title": "Tìm hiểu về dòng tranh dân gian Đông Hồ",
+      "publisher": "Vietnam National Museum of History",
+      "published_date": "2016-08-12",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/19432/tim-hieu-ve-dong-tranh-dan-gian-djong-ho.html",
+      "source_type": "museum-research-article",
+      "language": "vi",
+      "supports": [
+        "Dó paper and shell-powder coating",
+        "Dong Ho pigment materials: black from xoan wood or bamboo charcoal; green from copper corrosion and indigo leaves; yellow from hoa hòe; red from sỏi son and gỗ vang"
+      ],
+      "limitations": [
+        "No sRGB/HEX values or complete workshop recipes",
+        "Does not support turmeric or cinnabar as the named base pigments"
+      ]
+    },
+    {
+      "id": "unesco-dong-ho-urgent-safeguarding-2025",
+      "title": "Craft of making Đông Hồ Folk woodblock printings",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "published_year": 2025,
+      "url": "https://ich.unesco.org/en/USL/art-of-dong-ho-folk-woodblock-printing-01737",
+      "source_type": "intergovernmental-heritage-record",
+      "language": "en",
+      "supports": [
+        "Handmade woodblock process, natural pigments, scallop-powder-coated paper and safeguarding context"
+      ],
+      "limitations": [
+        "No HEX values or exact pigment recipes"
+      ]
+    },
+    {
+      "id": "nvmh-bat-trang-history-2021",
+      "title": "Gốm Việt Nam - Một truyền thống riêng biệt",
+      "publisher": "Vietnam National Museum of History",
+      "published_date": "2021-11-18",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/72682/gom-viet-nam-mot-truyen-thong-rieng-biet.html",
+      "source_type": "museum-research-article",
+      "language": "vi",
+      "supports": [
+        "Historical Vietnamese ceramic techniques and surface decoration",
+        "Glaze and clay-body variation"
+      ],
+      "limitations": [
+        "No exact glaze recipes or oxide chemistry for repository swatches"
+      ]
+    },
+    {
+      "id": "nvmh-bat-trang-exhibition-2023",
+      "title": "Bảo tàng Lịch sử quốc gia khai mạc trưng bày chuyên đề Gốm cổ Bát Tràng",
+      "publisher": "Vietnam National Museum of History",
+      "published_date": "2023-05-18",
+      "url": "https://baotanglichsu.vn/VI/Articles/3090/73931/bao-tang-lich-su-quoc-gia-khai-mac-trung-bay-chuyen-dje-gom-co-bat-trang.html",
+      "source_type": "museum-collection-exhibition",
+      "language": "vi",
+      "supports": [
+        "Bát Tràng men lam, men ngọc and men rạn",
+        "Documented blue decoration, glaze crackle and historical examples"
+      ],
+      "limitations": [
+        "Does not identify cobalt or iron oxide formulas or validate HEX values"
+      ]
+    },
+    {
+      "id": "national-gallery-singapore-lacquer-2019",
+      "title": "Vietnamese Lacquer Painting: Between Materiality and History",
+      "publisher": "National Gallery Singapore",
+      "author": "Phoebe Scott",
+      "published_date": "2019-03-11",
+      "url": "https://www.nationalgallery.sg/sg/en/learn-about-art/magazine/vietnamese-lacquer-painting-between-materiality-and-history.html",
+      "source_type": "museum-curatorial-essay",
+      "language": "en",
+      "supports": [
+        "Sơn ta and Vietnamese lacquer history",
+        "Cánh gián brown, black lacquer, natural red pigment families",
+        "Layering, inlaying, sanding and polishing; eggshell, shell, gold and silver materials",
+        "Modern chemical pigments can extend the palette"
+      ],
+      "limitations": [
+        "Does not establish cinnabar as a universal red pigment or publish HEX values"
+      ]
+    },
+    {
+      "id": "ichcap-vietnam-lacquer-villages-2017",
+      "title": "Traditional Lacquerware Villages of Vietnam",
+      "publisher": "UNESCO ICHCAP",
+      "author": "Pham Cao Quy",
+      "published_year": 2017,
+      "url": "https://ichcourier.unesco-ichcap.org/board.es?act=view&b_list=12&bid=A102&list_no=304&mid=a10101000000",
+      "source_type": "heritage-craft-article",
+      "language": "en",
+      "supports": [
+        "Vietnamese lacquer craft materials and village practices",
+        "Gold/silver leaf and shell/eggshell inlay"
+      ],
+      "limitations": [
+        "Does not validate HEX values or every pigment attribution"
+      ]
+    },
+    {
+      "id": "vanhoanghethuat-vanphuc-2020",
+      "title": "Bảo tồn và phát huy làng nghề dệt lụa truyền thống, Vạn Phúc, Hà Đông",
+      "publisher": "Tạp chí Văn hóa Nghệ thuật",
+      "author": "Nguyễn Thị Quỳnh Mai",
+      "url": "https://vanhoanghethuat.vn/bao-ton-va-phat-huy-lang-nghe-det-lua-truyen-thong-van-phuc-ha-dong-77750148.html",
+      "source_type": "arts-and-culture-research-article",
+      "language": "vi",
+      "supports": [
+        "Vạn Phúc silk and brocade weave types",
+        "Woven motif families and craft context"
+      ],
+      "limitations": [
+        "Does not establish repository HEX values or every dye-origin note"
+      ],
+      "published_year": 2020
+    },
+    {
+      "id": "vietnam-tourism-silk-weaving",
+      "title": "Silk weaving in Vietnamese life",
+      "publisher": "Vietnam National Authority of Tourism",
+      "url": "https://vietnamtourism.gov.vn/en/printer/14510?type=1",
+      "source_type": "official-tourism-cultural-article",
+      "language": "en",
+      "supports": [
+        "Silk characteristics and Vietnamese silk-weaving localities",
+        "Silk production and weaving context"
+      ],
+      "limitations": [
+        "No exact natural-dye recipes or HEX values"
+      ]
+    },
+    {
+      "id": "nvmh-ao-dai-history-2015",
+      "title": "Nét đẹp văn hóa trong tà áo dài của phụ nữ Việt",
+      "publisher": "Vietnam National Museum of History",
+      "published_date": "2015-07-29",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66839/net-djep-van-hoa-trong-ta-ao-dai-cua-phu-nu-viet.html",
+      "source_type": "museum-history-article",
+      "language": "vi",
+      "supports": [
+        "Áo tứ thân and áo ngũ thân historical context",
+        "1930s áo dài reform, Cát Tường/Le Mur and Lê Phổ contributions"
+      ],
+      "limitations": [
+        "Does not establish every regional color convention or dye recipe"
+      ]
+    },
+    {
+      "id": "vietnam-tourism-ao-dai-hue-2020",
+      "title": "Symposium on ‘Capital of Vietnam’s Ao Dai’",
+      "publisher": "Vietnam National Authority of Tourism / Vietnam News Agency",
+      "url": "https://vietnamtourism.gov.vn/en/post/15055",
+      "source_type": "official-tourism-cultural-news",
+      "language": "en",
+      "supports": [
+        "Nguyễn Phúc Khoát-era áo dài reform and Huế context"
+      ],
+      "limitations": [
+        "Does not establish a single origin date for every modern áo dài feature"
+      ],
+      "published_year": 2020
+    },
+    {
+      "id": "nvmh-ngoc-lu-dongson-2019",
+      "title": "Nét đặc sắc nhóm Bảo vật Quốc gia văn hóa Đông Sơn lưu giữ tại Bảo tàng Lịch sử Quốc gia",
+      "publisher": "Vietnam National Museum of History",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/71184/net-djac-sac-nhom-bao-vat-quoc-gia-van-hoa-djong-son-luu-giu-tai-bao-tang-lich-su-quoc-gia.html",
+      "source_type": "museum-collection-research",
+      "language": "vi",
+      "supports": [
+        "Ngọc Lũ drum central sun and decorative bands",
+        "Bird, animal and daily-life registers"
+      ],
+      "limitations": [
+        "Drums differ in ray and band counts; no digital color values"
+      ],
+      "published_date": "2019-11-06"
+    },
+    {
+      "id": "nvmh-hoang-ha-drum-2023",
+      "title": "Bảo vật quốc gia: Trống Hoàng Hạ",
+      "publisher": "Vietnam National Museum of History",
+      "published_date": "2023-02-20",
+      "url": "https://baotanglichsu.vn/vi/Articles/1001/73731/bao-vat-quoc-gia-trong-hoang-ha.html",
+      "source_type": "museum-collection-record",
+      "language": "vi",
+      "supports": [
+        "Hoàng Hạ drum material, 16-ray sun and 15 decorative bands",
+        "Bird, boat, human and geometric motifs"
+      ],
+      "limitations": [
+        "Different specimen from Ngọc Lũ; do not substitute its ray/band counts"
+      ]
+    },
+    {
+      "id": "nvmh-dongson-discovery-2013",
+      "title": "Phát hiện mặt trống đồng Đông Sơn 2.000 năm tuổi",
+      "publisher": "Vietnam National Museum of History",
+      "published_date": "2013-02-03",
+      "url": "https://baotanglichsu.vn/vi/Articles/1508/51802/phat-hien-mat-trong-djong-djong-son-2-000-nam-tuoi.html",
+      "source_type": "museum-archaeological-news",
+      "language": "vi",
+      "supports": [
+        "A documented Đông Sơn drum specimen with concentric bands, sun, birds and geometric borders"
+      ],
+      "limitations": [
+        "Single specimen, not a universal template"
+      ]
+    }
+  ]
+}

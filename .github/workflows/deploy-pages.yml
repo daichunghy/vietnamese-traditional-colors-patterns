@@ -1,0 +1,66 @@
+name: Deploy traditional archive
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "gallery/**"
+      - "tokens/**"
+      - "research/**"
+      - "groups/**"
+      - "docs/PROVENANCE.md"
+      - "patterns/**"
+      - "assets/palettes/**"
+      - "assets/swatches.svg"
+      - "examples/**"
+      - ".github/workflows/deploy-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Assemble static archive
+        run: |
+          mkdir -p _site/assets _site/docs
+          for page in index.html tradition.html; do
+            sed 's@data-asset-root="\.\./"@data-asset-root="./"@' "gallery/$page" > "_site/$page"
+          done
+          cp gallery/styles.css gallery/app.js gallery/tradition.css gallery/tradition.js _site/
+          cp -R tokens _site/tokens
+          cp -R research _site/research
+          cp -R groups _site/groups
+          cp -R patterns _site/patterns
+          cp -R examples _site/examples
+          cp -R assets/palettes _site/assets/palettes
+          cp assets/swatches.svg _site/assets/swatches.svg
+          cp docs/PROVENANCE.md _site/docs/PROVENANCE.md
+          test -f _site/index.html
+          test -f _site/tradition.html
+          test -f _site/tokens/index.json
+          test -f _site/research/sources.json
+          test -f _site/docs/PROVENANCE.md
+          test -f _site/patterns/lotus-tile.svg
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

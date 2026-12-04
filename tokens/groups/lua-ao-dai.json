@@ -1,119 +1,279 @@
 {
-  "group": {
-    "$value": "Silk and ao dai",
-    "$type": "other",
-    "$description": "Full prose guide: groups/lua-ao-dai.md"
-  },
   "color": {
     "trang-nga": {
-      "$value": "#F2E8D5",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9490196078431372,
+          0.9098039215686274,
+          0.8352941176470589
+        ],
+        "hex": "#F2E8D5"
+      },
       "$type": "color",
-      "$description": "Trắng ngà / Ivory White. Pigment or material origin: Natural undyed silk; the warm ivory tone of silk fibres. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$description": "Trắng ngà / Ivory White. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
       "$extensions": {
         "vn.name_vi": "Trắng ngà",
         "vn.name_en": "Ivory White",
-        "vn.origin": "Natural undyed silk; the warm ivory tone of silk fibres"
+        "vn.origin": "Natural undyed silk; the warm ivory tone of silk fibres",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "unverified",
+        "vn.origin_source_ids": []
       }
     },
     "trang-to": {
-      "$value": "#E8DFC9",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9098039215686274,
+          0.8745098039215686,
+          0.788235294117647
+        ],
+        "hex": "#E8DFC9"
+      },
       "$type": "color",
-      "$description": "Trắng tơ / Natural Silk White. Pigment or material origin: Undyed silk yarn and woven silk. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$description": "Trắng tơ / Natural Silk White. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
       "$extensions": {
         "vn.name_vi": "Trắng tơ",
         "vn.name_en": "Natural Silk White",
-        "vn.origin": "Undyed silk yarn and woven silk"
+        "vn.origin": "Undyed silk yarn and woven silk",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "unverified",
+        "vn.origin_source_ids": []
       }
     },
     "vang-to": {
-      "$value": "#C9A44C",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.788235294117647,
+          0.6431372549019608,
+          0.2980392156862745
+        ],
+        "hex": "#C9A44C"
+      },
       "$type": "color",
-      "$description": "Vàng tơ / Silk Gold. Pigment or material origin: Natural silk yellow; yellow plant dyes, including pagoda tree flowers. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$description": "Vàng tơ / Silk Gold. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
       "$extensions": {
         "vn.name_vi": "Vàng tơ",
         "vn.name_en": "Silk Gold",
-        "vn.origin": "Natural silk yellow; yellow plant dyes, including pagoda tree flowers"
+        "vn.origin": "Natural silk yellow; yellow plant dyes, including pagoda tree flowers",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "unverified",
+        "vn.origin_source_ids": []
       }
     },
     "do-son": {
-      "$value": "#A83232",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6588235294117647,
+          0.19607843137254902,
+          0.19607843137254902
+        ],
+        "hex": "#A83232"
+      },
       "$type": "color",
-      "$description": "Đỏ son / Vermilion Red. Pigment or material origin: Sappanwood (gỗ vang) and other traditional red plant dyes. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$description": "Đỏ son / Vermilion Red. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
       "$extensions": {
         "vn.name_vi": "Đỏ son",
         "vn.name_en": "Vermilion Red",
-        "vn.origin": "Sappanwood (gỗ vang) and other traditional red plant dyes"
+        "vn.origin": "Sappanwood (gỗ vang) and other traditional red plant dyes",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "unverified",
+        "vn.origin_source_ids": []
       }
     },
     "do-canh-sen": {
-      "$value": "#D98291",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8509803921568627,
+          0.5098039215686274,
+          0.5686274509803921
+        ],
+        "hex": "#D98291"
+      },
       "$type": "color",
-      "$description": "Đỏ cánh sen / Lotus Pink. Pigment or material origin: Sappanwood-based red dye, modified through dyeing conditions (aesthetic approximation). Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$description": "Đỏ cánh sen / Lotus Pink. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
       "$extensions": {
         "vn.name_vi": "Đỏ cánh sen",
         "vn.name_en": "Lotus Pink",
-        "vn.origin": "Sappanwood-based red dye, modified through dyeing conditions (aesthetic approximation)"
+        "vn.origin": "Sappanwood-based red dye, modified through dyeing conditions (aesthetic approximation)",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "unverified",
+        "vn.origin_source_ids": []
       }
     },
     "tim-hue": {
-      "$value": "#66516F",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4,
+          0.3176470588235294,
+          0.43529411764705883
+        ],
+        "hex": "#66516F"
+      },
       "$type": "color",
-      "$description": "Tím Huế / Hue Imperial Purple. Pigment or material origin: Historically associated with purple textile dyeing; exact sources varied. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$description": "Tím Huế / Hue Imperial Purple. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
       "$extensions": {
         "vn.name_vi": "Tím Huế",
         "vn.name_en": "Hue Imperial Purple",
-        "vn.origin": "Historically associated with purple textile dyeing; exact sources varied"
+        "vn.origin": "Historically associated with purple textile dyeing; exact sources varied",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "unverified",
+        "vn.origin_source_ids": []
       }
     },
     "xanh-cham": {
-      "$value": "#263E59",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.14901960784313725,
+          0.24313725490196078,
+          0.34901960784313724
+        ],
+        "hex": "#263E59"
+      },
       "$type": "color",
-      "$description": "Xanh chàm / Indigo Blue. Pigment or material origin: Indigo plants (cây chàm, Indigofera species). Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$description": "Xanh chàm / Indigo Blue. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xanh chàm",
         "vn.name_en": "Indigo Blue",
-        "vn.origin": "Indigo plants (cây chàm, Indigofera species)"
+        "vn.origin": "Indigo plants (cây chàm, Indigofera species)",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "unverified",
+        "vn.origin_source_ids": []
       }
     },
     "xanh-luc-bao": {
-      "$value": "#557A63",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3333333333333333,
+          0.47843137254901963,
+          0.38823529411764707
+        ],
+        "hex": "#557A63"
+      },
       "$type": "color",
-      "$description": "Xanh lục bảo / Jade Green. Pigment or material origin: Plant-based yellow and indigo dye combinations. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$description": "Xanh lục bảo / Jade Green. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
       "$extensions": {
         "vn.name_vi": "Xanh lục bảo",
         "vn.name_en": "Jade Green",
-        "vn.origin": "Plant-based yellow and indigo dye combinations"
+        "vn.origin": "Plant-based yellow and indigo dye combinations",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "unverified",
+        "vn.origin_source_ids": []
       }
     },
     "nau-canh-gian": {
-      "$value": "#70452F",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.4392156862745098,
+          0.27058823529411763,
+          0.1843137254901961
+        ],
+        "hex": "#70452F"
+      },
       "$type": "color",
-      "$description": "Nâu cánh gián / Lacquer Brown. Pigment or material origin: Củ nâu (Dioscorea cirrhosa), traditionally used for brown dyeing. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$description": "Nâu cánh gián / Lacquer Brown. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
       "$extensions": {
         "vn.name_vi": "Nâu cánh gián",
         "vn.name_en": "Lacquer Brown",
-        "vn.origin": "Củ nâu (Dioscorea cirrhosa), traditionally used for brown dyeing"
+        "vn.origin": "Củ nâu (Dioscorea cirrhosa), traditionally used for brown dyeing",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "unverified",
+        "vn.origin_source_ids": []
       }
     },
     "nau-dat": {
-      "$value": "#604638",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3764705882352941,
+          0.27450980392156865,
+          0.2196078431372549
+        ],
+        "hex": "#604638"
+      },
       "$type": "color",
-      "$description": "Nâu đất / Earth Brown. Pigment or material origin: Plant-derived brown dyes, tannin-rich materials and củ nâu. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$description": "Nâu đất / Earth Brown. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
       "$extensions": {
         "vn.name_vi": "Nâu đất",
         "vn.name_en": "Earth Brown",
-        "vn.origin": "Plant-derived brown dyes, tannin-rich materials and củ nâu"
+        "vn.origin": "Plant-derived brown dyes, tannin-rich materials and củ nâu",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "unverified",
+        "vn.origin_source_ids": []
       }
     },
     "den-huyen": {
-      "$value": "#242323",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1411764705882353,
+          0.13725490196078433,
+          0.13725490196078433
+        ],
+        "hex": "#242323"
+      },
       "$type": "color",
-      "$description": "Đen huyền / Deep Black. Pigment or material origin: Traditional dark dyeing with plant materials and mud-based processes. Digital approximation, as documented in groups/lua-ao-dai.md.",
+      "$description": "Đen huyền / Deep Black. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
       "$extensions": {
         "vn.name_vi": "Đen huyền",
         "vn.name_en": "Deep Black",
-        "vn.origin": "Traditional dark dyeing with plant materials and mud-based processes"
+        "vn.origin": "Traditional dark dyeing with plant materials and mud-based processes",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "unverified",
+        "vn.origin_source_ids": []
       }
     }
+  },
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Color tokens for Silk and ao dai. Design Tokens Format Module 2025.10.",
+  "$extensions": {
+    "vn.group": "Silk and ao dai",
+    "vn.group_source_ids": [
+      "vietnam-tourism-silk-weaving",
+      "vanhoanghethuat-vanphuc-2020",
+      "nvmh-ao-dai-history-2015",
+      "vietnam-tourism-ao-dai-hue-2020"
+    ]
   }
 }

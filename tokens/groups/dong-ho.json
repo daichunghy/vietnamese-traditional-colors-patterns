@@ -1,79 +1,193 @@
 {
-  "group": {
-    "$value": "Dong Ho folk paintings",
-    "$type": "other",
-    "$description": "Full prose guide: groups/dong-ho.md"
-  },
   "color": {
     "do-son": {
-      "$value": "#B1272D",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6941176470588235,
+          0.15294117647058825,
+          0.17647058823529413
+        ],
+        "hex": "#B1272D"
+      },
       "$type": "color",
-      "$description": "Đỏ son / Vermilion Red. Pigment or material origin: Red earth / cinnabar-based red pigment, red ochre and mineral reds. Digital approximation, as documented in groups/dong-ho.md.",
+      "$description": "Đỏ son / Vermilion Red. Origin: Sỏi son (red mineral pigment) and gỗ vang (sappanwood). Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Đỏ son",
         "vn.name_en": "Vermilion Red",
-        "vn.origin": "Red earth / cinnabar-based red pigment, red ochre and mineral reds"
+        "vn.origin": "Sỏi son (red mineral pigment) and gỗ vang (sappanwood).",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by nvmh-dong-ho-materials-2016. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "nvmh-dong-ho-materials-2016"
+        ]
       }
     },
     "vang-nghe": {
-      "$value": "#E3A72F",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.8901960784313725,
+          0.6549019607843137,
+          0.1843137254901961
+        ],
+        "hex": "#E3A72F"
+      },
       "$type": "color",
-      "$description": "Vàng nghệ / Turmeric Yellow. Pigment or material origin: Turmeric (củ nghệ). Digital approximation, as documented in groups/dong-ho.md.",
+      "$description": "Vàng hoa hòe / Pagoda Tree Flower Yellow. Origin: Hoa hòe (pagoda tree flower) pigment. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
-        "vn.name_vi": "Vàng nghệ",
-        "vn.name_en": "Turmeric Yellow",
-        "vn.origin": "Turmeric (củ nghệ)"
+        "vn.name_vi": "Vàng hoa hòe",
+        "vn.name_en": "Pagoda Tree Flower Yellow",
+        "vn.origin": "Hoa hòe (pagoda tree flower) pigment.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by nvmh-dong-ho-materials-2016. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "nvmh-dong-ho-materials-2016"
+        ]
       }
     },
     "vang-dat": {
-      "$value": "#C7952B",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7803921568627451,
+          0.5843137254901961,
+          0.16862745098039217
+        ],
+        "hex": "#C7952B"
+      },
       "$type": "color",
-      "$description": "Vàng đất / Earth Yellow / Ochre Yellow. Pigment or material origin: Yellow ochre / earth pigment. Digital approximation, as documented in groups/dong-ho.md.",
+      "$description": "Vàng đất / Earth Yellow / Ochre Yellow. Origin: Earth-yellow visual reference; not identified as one of the pigment materials in the cited museum article. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Vàng đất",
         "vn.name_en": "Earth Yellow / Ochre Yellow",
-        "vn.origin": "Yellow ochre / earth pigment"
+        "vn.origin": "Earth-yellow visual reference; not identified as one of the pigment materials in the cited museum article.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "This material/color attribution is not supported by the sources currently in the registry. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "unverified",
+        "vn.origin_source_ids": []
       }
     },
     "xanh-la": {
-      "$value": "#4F7A3A",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.30980392156862746,
+          0.47843137254901963,
+          0.22745098039215686
+        ],
+        "hex": "#4F7A3A"
+      },
       "$type": "color",
-      "$description": "Xanh lá cây / Leaf Green. Pigment or material origin: Indigo mixed with yellow; green earth pigments. Digital approximation, as documented in groups/dong-ho.md.",
+      "$description": "Xanh lá cây / Leaf Green. Origin: Gỉ đồng (copper corrosion) and lá chàm (indigo leaves). Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Xanh lá cây",
         "vn.name_en": "Leaf Green",
-        "vn.origin": "Indigo mixed with yellow; green earth pigments"
+        "vn.origin": "Gỉ đồng (copper corrosion) and lá chàm (indigo leaves).",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by nvmh-dong-ho-materials-2016. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "nvmh-dong-ho-materials-2016"
+        ]
       }
     },
     "xanh-cham": {
-      "$value": "#2D4E6B",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.17647058823529413,
+          0.3058823529411765,
+          0.4196078431372549
+        ],
+        "hex": "#2D4E6B"
+      },
       "$type": "color",
-      "$description": "Xanh chàm / Indigo Blue. Pigment or material origin: Indigo (cây chàm). Digital approximation, as documented in groups/dong-ho.md.",
+      "$description": "Xanh chàm / Indigo Blue. Origin: Indigo leaves (lá chàm). Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Xanh chàm",
         "vn.name_en": "Indigo Blue",
-        "vn.origin": "Indigo (cây chàm)"
+        "vn.origin": "Indigo leaves (lá chàm).",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by nvmh-dong-ho-materials-2016. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "nvmh-dong-ho-materials-2016"
+        ]
       }
     },
     "den": {
-      "$value": "#1F1A17",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.12156862745098039,
+          0.10196078431372549,
+          0.09019607843137255
+        ],
+        "hex": "#1F1A17"
+      },
       "$type": "color",
-      "$description": "Đen / Black. Pigment or material origin: Burned bamboo leaves / soot-based black. Digital approximation, as documented in groups/dong-ho.md.",
+      "$description": "Đen / Black. Origin: Charcoal from xoan wood or bamboo leaves. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Đen",
         "vn.name_en": "Black",
-        "vn.origin": "Burned bamboo leaves / soot-based black"
+        "vn.origin": "Charcoal from xoan wood or bamboo leaves.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by nvmh-dong-ho-materials-2016. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "nvmh-dong-ho-materials-2016"
+        ]
       }
     },
     "trang-diep": {
-      "$value": "#F2EAD8",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9490196078431372,
+          0.9176470588235294,
+          0.8470588235294118
+        ],
+        "hex": "#F2EAD8"
+      },
       "$type": "color",
-      "$description": "Trắng điệp / Iridescent White. Pigment or material origin: Ground oyster / scallop shell (vỏ điệp) mixed with sticky rice paste. Digital approximation, as documented in groups/dong-ho.md.",
+      "$description": "Trắng điệp / Iridescent White. Origin: Crushed vỏ điệp (shell) powder mixed with rice-based paste and brushed onto dó paper. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Trắng điệp",
         "vn.name_en": "Iridescent White",
-        "vn.origin": "Ground oyster / scallop shell (vỏ điệp) mixed with sticky rice paste"
+        "vn.origin": "Crushed vỏ điệp (shell) powder mixed with rice-based paste and brushed onto dó paper.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by nvmh-dong-ho-materials-2016. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "nvmh-dong-ho-materials-2016"
+        ]
       }
     }
+  },
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Color tokens for Dong Ho folk paintings. Design Tokens Format Module 2025.10.",
+  "$extensions": {
+    "vn.group": "Dong Ho folk paintings",
+    "vn.group_source_ids": [
+      "nvmh-dong-ho-materials-2016",
+      "unesco-dong-ho-urgent-safeguarding-2025"
+    ]
   }
 }

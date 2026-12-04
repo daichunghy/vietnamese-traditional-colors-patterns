@@ -1,12 +1,14 @@
 # Traditional Vietnamese Motifs (Hoa Văn Truyền Thống Việt Nam)
 
-> Ancient, symbolic, and diverse. These motifs come from different historical periods and traditions. They are not one unified visual system, and they must not be merged into a single generic "Vietnamese traditional ornament".
+> Ancient, symbolic, and diverse. These motifs come from different historical periods and traditions. They are not one unified visual system, and they must not be merged into a single generic "Vietnamese traditional ornament". The 30 HEX swatches in this file are contemporary design references inspired by bronze surfaces, botanical subjects, water and decorative materials; they are not measured archaeological colors or a single historical Vietnamese palette.
 
 ## 1. Cultural background
 
 Vietnamese traditional decorative language draws from multiple historical periods: Đông Sơn bronze culture, Buddhist art, royal architecture, folk paintings, ceramics, wood carving and textile weaving. Each motif family below has its own historical context, symbolism and regional variations. Distinguish archaeological motifs from later decorative conventions and modern interpretations.
 
 ![Motifs palette](../assets/palettes/hoa-tiet.png)
+
+> **Research status:** Palette hexes and pigment or material-origin descriptions in this guide are working references. The historical motif references are linked below. The palette HEX values remain unverified digital interpretations, not measured colors from archaeological objects. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 2. Dong Son bronze drum patterns (Hoa văn trống đồng Đông Sơn)
 
@@ -304,10 +306,7 @@ When generating a design with Vietnamese traditional motifs: pick ONE motif fami
 
 ## 9. References
 
-1. Vietnam National Museum of History, The Ngọc Lũ Drum: primary reference for Đông Sơn drum composition, materials and decorative bands.
-2. Vietnam National Museum of History, Collection of Đông Sơn Bronze Drums: archaeological and cultural background.
-3. Vietnam National Museum of History, Newly Discovered Đông Sơn Bronze Drum: bird, boat and geometric motifs.
-4. Vietnam Tourism, Vạn Phúc Silk Village: silk characteristics and traditional woven patterns.
-5. Vietnam Tourism, All About Áo Dài: historical development of the áo dài.
-6. Natural Dyes in Eastern Asia: academic research on traditional dye materials in Vietnam and neighbouring countries.
-7. The Attire of Hanoians Across Different Periods: historical textile types, clothing and color conventions.
+1. [Vietnam National Museum of History: Đông Sơn national treasures](https://baotanglichsu.vn/VI/Articles/3096/71184/net-djac-sac-nhom-bao-vat-quoc-gia-van-hoa-djong-son-luu-giu-tai-bao-tang-lich-su-quoc-gia.html) documents Ngọc Lũ and other Đông Sơn specimens.
+2. [Vietnam National Museum of History: Hoàng Hạ Drum](https://baotanglichsu.vn/vi/Articles/1001/73731/bao-vat-quoc-gia-trong-hoang-ha.html) documents a separate drum with a 16-ray sun and 15 decorative bands; do not substitute these counts for Ngọc Lũ.
+3. [Vietnam National Museum of History: Newly discovered Đông Sơn drum face](https://baotanglichsu.vn/vi/Articles/1508/51802/phat-hien-mat-trong-djong-djong-son-2-000-nam-tuoi.html) documents a specimen with concentric bands, birds and geometric motifs.
+4. The sources above document artefacts and motif structures, not the repository's bronze HEX swatches. Lotus, water and cloud palettes are contemporary visual interpretations, not historical pigment standards.

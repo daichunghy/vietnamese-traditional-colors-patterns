@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-asset-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3eee3">
+  <meta name="description" content="An interactive archive of Vietnamese traditional colors, materials and motifs.">
+  <title>Vietnamese Traditions — Color & Motif Archive</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%239a302b'/%3E%3Cpath d='M20 7c8 6 12 11 0 26C8 18 12 13 20 7zm0 7v14' fill='none' stroke='%23f5eddb' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brandmark" href="./" aria-label="Vietnamese traditions archive home">
+      <span class="seal" aria-hidden="true">V</span>
+      <span>VIETNAM / <b>FORM & COLOUR</b><small>A LIVING REFERENCE ARCHIVE</small></span>
+    </a>
+    <nav class="topnav" aria-label="Main navigation">
+      <a href="#traditions">Traditions</a>
+      <a href="#motifs">Motif library</a>
+      <a href="https://github.com/daichunghy/vietnam-brand-design-systems/tree/main/gallery">Brand systems ↗</a>
+      <a class="nav-github" href="https://github.com/daichunghy/vietnamese-traditional-colors-patterns">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> 02 / MATERIAL CULTURE — VIETNAM</p>
+        <h1>Colour, shaped<br>by <em>craft.</em></h1>
+        <p class="hero-lede">A visual archive of Vietnamese palettes, materials and motifs. Move from folk woodblock prints to lacquer, ceramics and silk, and explore the details that give each tradition its own visual grammar.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#traditions">Explore the traditions <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="https://github.com/daichunghy/vietnamese-traditional-colors-patterns">Read the research repository ↗</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="paper-grain"></div>
+        <img class="hero-motif" id="hero-motif" alt="" aria-hidden="true">
+        <div class="hero-stamp"><span>VIỆT NAM</span><b>05</b><small>TRADITIONS</small></div>
+        <div class="hero-caption">PIGMENT / SURFACE / SYMBOL</div>
+        <div class="hero-colors"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="metrics wrap" aria-label="Archive statistics">
+      <div><strong id="group-total">05</strong><span>TRADITIONS</span></div>
+      <div><strong id="color-total">69</strong><span>COLOR REFERENCES</span></div>
+      <div><strong>06</strong><span>SVG MOTIF ASSETS</span></div>
+      <div><strong>2025.10</strong><span>DTCG TOKEN FORMAT</span></div>
+    </section>
+
+    <section class="traditions wrap" id="traditions">
+      <div class="section-heading">
+        <div><p class="eyebrow">02.01 / THE COLLECTION</p><h2>Explore by tradition.</h2><p class="section-copy">Each collection pairs a working digital palette with material notes, motif families and guidance for contemporary use.</p></div>
+        <span class="collection-count" id="result-count" role="status">Loading archive…</span>
+      </div>
+      <div class="toolbar">
+        <label class="searchbox"><span aria-hidden="true">⌕</span><span class="sr-only">Search traditions</span><input id="search" type="search" placeholder="Search tradition, material, dye, motif or application…" autocomplete="off"></label>
+        <label class="selectbox"><span class="sr-only">Filter by source status</span><select id="source"><option value="">All source statuses</option><option value="unverified">Unverified working references</option><option value="official">Official</option><option value="observed">Observed</option><option value="approximate">Approximate</option></select></label>
+      </div>
+      <div class="group-grid" id="group-grid"><div class="loading-card">Loading the archive…</div></div>
+      <p class="empty-state" id="empty-state" hidden>No traditions match this search.</p>
+    </section>
+
+    <section class="motifs wrap" id="motifs">
+      <div class="motif-heading">
+        <div><p class="eyebrow">02.02 / REUSABLE SVG ASSETS</p><h2>Motifs with a lineage.</h2></div>
+        <p>Contemporary vector interpretations, built for careful reuse. Follow the cultural notes before placing ceremonial or archaeological motifs.</p>
+      </div>
+      <div class="motif-grid" id="motif-grid"></div>
+      <a class="motif-guide" href="https://github.com/daichunghy/vietnamese-traditional-colors-patterns/blob/main/patterns/README.md">Read motif usage and cultural rules ↗</a>
+    </section>
+
+    <section class="cultural-note wrap">
+      <div class="note-index">NOTE<br>02 / 03</div>
+      <div><p class="eyebrow">A NOTE ON ACCURACY</p><h2>Digital colour is an interpretation.</h2><p>The hex values are digital approximations, not measurements of historical pigments. Current pigment and material-origin entries remain marked <b>unverified</b> until direct item-level sources are attached. Regional, workshop and period variations matter. Use these assets as research-led starting points, not as definitive historical recipes or authentic reproductions.</p></div>
+      <a href="https://github.com/daichunghy/vietnamese-traditional-colors-patterns/blob/main/docs/PROVENANCE.md">Provenance guide ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>VIETNAM / FORM & COLOUR — AN OPEN RESEARCH COLLECTION</span>
+    <span><a href="https://github.com/daichunghy/vietnamese-traditional-colors-patterns">Source on GitHub ↗</a> <b>·</b> <a href="https://github.com/daichunghy/vietnam-brand-design-systems">Brand systems ↗</a></span>
+  </footer>
+
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title">
+    <div class="dialog-shell"><button class="dialog-close" id="dialog-close" type="button" aria-label="Close details">×</button><div id="dialog-content"></div></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

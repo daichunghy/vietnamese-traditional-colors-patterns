@@ -1,109 +1,276 @@
 {
-  "group": {
-    "$value": "Lacquerware (son mai)",
-    "$type": "other",
-    "$description": "Full prose guide: groups/son-mai.md"
-  },
   "color": {
     "den": {
-      "$value": "#1B1713",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.10588235294117647,
+          0.09019607843137255,
+          0.07450980392156863
+        ],
+        "hex": "#1B1713"
+      },
       "$type": "color",
-      "$description": "Đen / Black. Pigment or material origin: Natural black lacquer (sơn then). Digital approximation, as documented in groups/son-mai.md.",
+      "$description": "Đen / Black. Origin: Black lacquer (sơn then), one of the traditional lacquer tones documented by National Gallery Singapore. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Đen",
         "vn.name_en": "Black",
-        "vn.origin": "Natural black lacquer (sơn then)"
+        "vn.origin": "Black lacquer (sơn then), one of the traditional lacquer tones documented by National Gallery Singapore.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by national-gallery-singapore-lacquer-2019. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "national-gallery-singapore-lacquer-2019"
+        ]
       }
     },
     "do-son": {
-      "$value": "#A62B24",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6509803921568628,
+          0.16862745098039217,
+          0.1411764705882353
+        ],
+        "hex": "#A62B24"
+      },
       "$type": "color",
-      "$description": "Đỏ son / Vermilion Red. Pigment or material origin: Cinnabar (thần sa) and red lacquer pigments. Digital approximation, as documented in groups/son-mai.md.",
+      "$description": "Đỏ son / Vermilion Red. Origin: Natural red pigment mixed into lacquer; the cited source does not identify a single pigment such as cinnabar. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Đỏ son",
         "vn.name_en": "Vermilion Red",
-        "vn.origin": "Cinnabar (thần sa) and red lacquer pigments"
+        "vn.origin": "Natural red pigment mixed into lacquer; the cited source does not identify a single pigment such as cinnabar.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by national-gallery-singapore-lacquer-2019. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "national-gallery-singapore-lacquer-2019"
+        ]
       }
     },
     "do-canh-gian": {
-      "$value": "#6E2A1E",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.43137254901960786,
+          0.16470588235294117,
+          0.11764705882352941
+        ],
+        "hex": "#6E2A1E"
+      },
       "$type": "color",
-      "$description": "Đỏ cánh gián / Cockroach-Wing Red / Deep Reddish Brown. Pigment or material origin: Dark red lacquer, the colour of cockroach wings. Digital approximation, as documented in groups/son-mai.md.",
+      "$description": "Đỏ cánh gián / Cockroach-Wing Brown / Deep Reddish Brown. Origin: Cánh gián brown lacquer; the cited study describes this brown tone as produced by working lacquer with a wooden paddle. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Đỏ cánh gián",
-        "vn.name_en": "Cockroach-Wing Red / Deep Reddish Brown",
-        "vn.origin": "Dark red lacquer, the colour of cockroach wings"
+        "vn.name_en": "Cockroach-Wing Brown / Deep Reddish Brown",
+        "vn.origin": "Cánh gián brown lacquer; the cited study describes this brown tone as produced by working lacquer with a wooden paddle.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by national-gallery-singapore-lacquer-2019. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "national-gallery-singapore-lacquer-2019"
+        ]
       }
     },
     "vang": {
-      "$value": "#C9A227",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.788235294117647,
+          0.6352941176470588,
+          0.15294117647058825
+        ],
+        "hex": "#C9A227"
+      },
       "$type": "color",
-      "$description": "Vàng / Gold. Pigment or material origin: Gold leaf and gold powder. Digital approximation, as documented in groups/son-mai.md.",
+      "$description": "Vàng / Gold. Origin: Gold leaf and gold powder used as lacquer inlay/decorative materials. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Vàng",
         "vn.name_en": "Gold",
-        "vn.origin": "Gold leaf and gold powder"
+        "vn.origin": "Gold leaf and gold powder used as lacquer inlay/decorative materials.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by national-gallery-singapore-lacquer-2019, ichcap-vietnam-lacquer-villages-2017. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "national-gallery-singapore-lacquer-2019",
+          "ichcap-vietnam-lacquer-villages-2017"
+        ]
       }
     },
     "vang-dong": {
-      "$value": "#A67C37",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.6509803921568628,
+          0.48627450980392156,
+          0.21568627450980393
+        ],
+        "hex": "#A67C37"
+      },
       "$type": "color",
-      "$description": "Vàng đồng / Bronze Gold. Pigment or material origin: Bronze and metallic pigments. Digital approximation, as documented in groups/son-mai.md.",
+      "$description": "Vàng đồng / Bronze Gold. Origin: Metallic gold/silver materials can create reflective effects; this bronze-gold swatch is a design interpretation, not a documented historic pigment recipe. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Vàng đồng",
         "vn.name_en": "Bronze Gold",
-        "vn.origin": "Bronze and metallic pigments"
+        "vn.origin": "Metallic gold/silver materials can create reflective effects; this bronze-gold swatch is a design interpretation, not a documented historic pigment recipe.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by national-gallery-singapore-lacquer-2019. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "national-gallery-singapore-lacquer-2019"
+        ]
       }
     },
     "bac": {
-      "$value": "#C0C0C0",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.7529411764705882,
+          0.7529411764705882,
+          0.7529411764705882
+        ],
+        "hex": "#C0C0C0"
+      },
       "$type": "color",
-      "$description": "Bạc / Silver. Pigment or material origin: Silver leaf and silver powder. Digital approximation, as documented in groups/son-mai.md.",
+      "$description": "Bạc / Silver. Origin: Silver leaf and silver powder used as lacquer decorative materials. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Bạc",
         "vn.name_en": "Silver",
-        "vn.origin": "Silver leaf and silver powder"
+        "vn.origin": "Silver leaf and silver powder used as lacquer decorative materials.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by national-gallery-singapore-lacquer-2019, ichcap-vietnam-lacquer-villages-2017. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "national-gallery-singapore-lacquer-2019",
+          "ichcap-vietnam-lacquer-villages-2017"
+        ]
       }
     },
     "trang-vo-trung": {
-      "$value": "#EDE6D6",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.9294117647058824,
+          0.9019607843137255,
+          0.8392156862745098
+        ],
+        "hex": "#EDE6D6"
+      },
       "$type": "color",
-      "$description": "Trắng vỏ trứng / Eggshell White. Pigment or material origin: Crushed duck eggshell inlay. Digital approximation, as documented in groups/son-mai.md.",
+      "$description": "Trắng vỏ trứng / Eggshell White. Origin: Crushed eggshell inlay; shell materials are layered into lacquer. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Trắng vỏ trứng",
         "vn.name_en": "Eggshell White",
-        "vn.origin": "Crushed duck eggshell inlay"
+        "vn.origin": "Crushed eggshell inlay; shell materials are layered into lacquer.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by national-gallery-singapore-lacquer-2019, ichcap-vietnam-lacquer-villages-2017. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "national-gallery-singapore-lacquer-2019",
+          "ichcap-vietnam-lacquer-villages-2017"
+        ]
       }
     },
     "xanh-la": {
-      "$value": "#2F5D3A",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1843137254901961,
+          0.36470588235294116,
+          0.22745098039215686
+        ],
+        "hex": "#2F5D3A"
+      },
       "$type": "color",
-      "$description": "Xanh lá / Green. Pigment or material origin: Green lacquer pigments and mineral greens. Digital approximation, as documented in groups/son-mai.md.",
+      "$description": "Xanh lá / Green. Origin: Contemporary green lacquer pigment; modern chemical pigments can extend the palette, but this exact green is not a historical recipe. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Xanh lá",
         "vn.name_en": "Green",
-        "vn.origin": "Green lacquer pigments and mineral greens"
+        "vn.origin": "Contemporary green lacquer pigment; modern chemical pigments can extend the palette, but this exact green is not a historical recipe.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by national-gallery-singapore-lacquer-2019. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "national-gallery-singapore-lacquer-2019"
+        ]
       }
     },
     "xanh-duong": {
-      "$value": "#2E4A6B",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.1803921568627451,
+          0.2901960784313726,
+          0.4196078431372549
+        ],
+        "hex": "#2E4A6B"
+      },
       "$type": "color",
-      "$description": "Xanh dương / Blue. Pigment or material origin: Blue lacquer pigments. Digital approximation, as documented in groups/son-mai.md.",
+      "$description": "Xanh dương / Blue. Origin: Contemporary blue lacquer pigment; modern chemical pigments can extend the palette, but this exact blue is not a historical recipe. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Xanh dương",
         "vn.name_en": "Blue",
-        "vn.origin": "Blue lacquer pigments"
+        "vn.origin": "Contemporary blue lacquer pigment; modern chemical pigments can extend the palette, but this exact blue is not a historical recipe.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by national-gallery-singapore-lacquer-2019. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "national-gallery-singapore-lacquer-2019"
+        ]
       }
     },
     "nau": {
-      "$value": "#5C3A28",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          0.3607843137254902,
+          0.22745098039215686,
+          0.1568627450980392
+        ],
+        "hex": "#5C3A28"
+      },
       "$type": "color",
-      "$description": "Nâu / Brown. Pigment or material origin: Natural lacquer tones and wood. Digital approximation, as documented in groups/son-mai.md.",
+      "$description": "Nâu / Brown. Origin: Natural cánh gián brown lacquer tone and lacquered wood. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Nâu",
         "vn.name_en": "Brown",
-        "vn.origin": "Natural lacquer tones and wood"
+        "vn.origin": "Natural cánh gián brown lacquer tone and lacquered wood.",
+        "vn.source": "unverified",
+        "vn.source_urls": [],
+        "vn.value_kind": "digital-approximation",
+        "vn.provenance_note": "The origin claim is supported by national-gallery-singapore-lacquer-2019. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "national-gallery-singapore-lacquer-2019"
+        ]
       }
     }
+  },
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Color tokens for Lacquerware (son mai). Design Tokens Format Module 2025.10.",
+  "$extensions": {
+    "vn.group": "Lacquerware (son mai)",
+    "vn.group_source_ids": [
+      "national-gallery-singapore-lacquer-2019",
+      "ichcap-vietnam-lacquer-villages-2017"
+    ]
   }
 }

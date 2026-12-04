@@ -12,9 +12,7 @@ A curated, machine-readable reference of Vietnam's traditional color palettes
 and motifs, packaged as a **skill for AI design agents**: Dong Ho folk
 paintings, lacquerware, Bat Trang and other Vietnamese ceramics, silk and the
 ao dai, and the classic motif library (bronze drum, lotus, lac bird, water
-waves, clouds). Every group documents its colors with pigment or material
-origins, its characteristic patterns, and how to use them respectfully in
-modern design.
+waves, clouds). Each group provides working color and material references, characteristic patterns, and guidance for respectful modern use. HEX-value confidence and material-origin evidence are tracked separately; a source for a material or motif does not automatically verify a digital color value.
 
 ## Groups
 
@@ -26,11 +24,15 @@ modern design.
 | 4 | Silk and ao dai | [lua-ao-dai](groups/lua-ao-dai.md) |
 | 5 | Traditional motifs | [hoa-tiet](groups/hoa-tiet.md) |
 
+## Interactive gallery
+
+Explore the palettes and motifs in a searchable research archive: **[Browse the gallery source](gallery/)**. Open dedicated tradition studies, inspect Vietnamese and English color names and material attributions, compare evidence status, use the contrast calculator, download SVG motifs, and preview applications across web/UI, print, interior and fashion. Local preview and GitHub Pages deployment instructions are in [`gallery/README.md`](gallery/README.md).
+
 ## Palette gallery
 
 | Dong Ho | Son Mai | Ceramics |
 |---|---|---|
-| ![Dong Ho palette](assets/palettes/dong-ho.png) | ![Son Mai palette](assets/palettes/son-mai.png) | ![Ceramics palette](assets/palettes/gom.png) |
+| ![Dong Ho palette](assets/palettes/dong-ho.svg) | ![Son Mai palette](assets/palettes/son-mai.png) | ![Ceramics palette](assets/palettes/gom.png) |
 
 | Silk and Ao Dai | Traditional Motifs |
 |---|---|
@@ -61,18 +63,21 @@ modern design.
 
 This repo ships a `SKILL.md`. Point your agent at it and ask for a design "in
 Dong Ho colors" or "with lotus motifs and lacquer reds": the agent loads the
-matching group file, takes exact values from `tokens/tokens.json` or
-`tokens/tokens.css`, and follows the do's and don'ts for modern usage.
+matching group file, reads the per-group DTCG tokens and CSS, checks each value's provenance status, and follows the do's and don'ts for modern usage.
+
+Install directly from GitHub with the Skills CLI:
+
+```bash
+npx skills add daichunghy/vietnamese-traditional-colors-patterns
+```
 
 ## Accuracy and cultural note
 
-Traditional colors come from natural pigments and materials (son stone red,
-hoe flower yellow, indigo leaf blue, bamboo charcoal black, diep shell white;
-lacquer, gold and silver leaf; ceramic glazes; silk dyes). Hex values here are
-careful digital approximations of those materials, reconstructed from public
-references, and are labeled as such. These palettes belong to Vietnamese
-cultural heritage; use them with respect, credit the tradition, and avoid
-sacred motifs in demeaning contexts.
+The repository now separates two confidence questions: whether a material or historical origin claim is supported, and whether the digital HEX value itself is verified. Museum and heritage sources support selected Dong Ho pigment materials, lacquer techniques, ceramic glaze families, textile history and Đông Sơn artefacts. They do not verify the palette's HEX values or every workshop recipe. All current HEX values remain `unverified` digital approximations; see `vn.origin_status` for documented, partially documented, interpretive and unverified material claims. Do not treat a color or material attribution as a definitive historical recipe. These traditions belong to Vietnamese cultural heritage; use them with respect, credit the tradition, and avoid sacred motifs in demeaning contexts.
+
+## Data provenance
+
+See [docs/PROVENANCE.md](docs/PROVENANCE.md) for the evidence model and [research/sources.json](research/sources.json) for the source registry, including each source's scope and limitations.
 
 ## Validation
 

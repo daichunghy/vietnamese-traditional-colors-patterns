@@ -1,25 +1,42 @@
 # Contributing
 
-Thanks for helping document Vietnamese traditional colors and patterns accurately.
+Contributions that improve source quality, historical accuracy and practical
+reuse are welcome.
 
 ## Ground rules
 
-1. **Cite a source for every value.** A hex code, font name or rule needs a
-   link to an official guideline, brand page or press asset. Unsourced values
-   are marked "approximate" or rejected.
-2. **One tradition group per pull request**, following the structure of an existing
-   file in `groups/` (9 sections: overview, colors and roles, typography,
-   imagery, components, layout, do's and don'ts, agent prompt guide, sources).
-3. **Regenerate tokens** after changing colors: `tokens/tokens.json` and
-   `tokens/tokens.css` must match the group files, and a palette card must
-   exist at `assets/palettes/<slug>.png`.
-4. **No official logos.** Never commit logo files or traced artwork. Leave a
-   labeled placeholder where a logo belongs.
-5. Keep Vietnamese names fully diacritized.
+1. **Cite each changed attribution.** Add a direct URL to a museum,
+   heritage institution, academic publication, craft organization, or
+   other credible source. Include page numbers or section names when useful.
+2. **Separate evidence from interpretation.** Use `official` only for
+   primary or institutional documentation, `observed` for a directly
+   observed artefact or collection item, and `approximate` for a digital
+   value reconstructed from a cited source. Existing entries without
+   adequate evidence remain `unverified`.
+3. **Record material uncertainty.** Pigments, glazes, dyes and techniques
+   can vary by workshop, region and period. Document variants instead of
+   forcing one recipe into a universal claim.
+4. **One tradition group per pull request.** Work within one file under
+   `groups/` and update its matching per-group token JSON and CSS.
+5. **Preserve cultural context.** Do not relabel motifs from other traditions
+   as Vietnamese, and do not present contemporary stylizations as authentic
+   historical artefacts.
+6. Keep Vietnamese names fully diacritized.
 
-## Adding a new brand
+## Adding or correcting a group
 
-- Create `groups/<slug>.md` from the template in an existing file.
-- Add the palette card image, the tokens entries and a row in the README
-  brand index and palette gallery.
-- Note in the PR where each value came from.
+- Follow the structure of an existing file in `groups/`.
+- Add source URLs and the confidence status to each affected token's
+  `$extensions.vn.source` and `$extensions.vn.source_urls`.
+- Keep `vn.name_vi`, `vn.name_en`, `vn.origin`, and `vn.family`
+  where applicable.
+- Update the matching CSS file, palette card, `tokens/index.json`,
+  swatch sheet, GIMP palette and relevant examples when colors change.
+- Run both validators before opening a pull request.
+
+## Review expectations
+
+A reviewer must be able to open the cited source and understand which
+claim it supports. A source for a broad topic is not enough to verify a
+specific pigment, recipe, motif date or hex value. Unsupported claims
+must remain marked `unverified`.
