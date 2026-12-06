@@ -8,11 +8,23 @@
 ![For](https://img.shields.io/badge/for-AI%20design%20agents-purple)
 [![Validate](https://github.com/daichunghy/vietnamese-traditional-colors-patterns/actions/workflows/validate.yml/badge.svg)](https://github.com/daichunghy/vietnamese-traditional-colors-patterns/actions/workflows/validate.yml)
 
-A curated, machine-readable reference of Vietnam's traditional color palettes
-and motifs, packaged as a **skill for AI design agents**: Dong Ho folk
-paintings, lacquerware, Bat Trang and other Vietnamese ceramics, silk and the
-ao dai, and the classic motif library (bronze drum, lotus, lac bird, water
-waves, clouds). Each group provides working color and material references, characteristic patterns, and guidance for respectful modern use. HEX-value confidence and material-origin evidence are tracked separately; a source for a material or motif does not automatically verify a digital color value.
+A reference for designers, researchers and design agents working with
+Vietnamese traditional palettes and motifs. Browse the studies for material
+context, or reuse the CSS, DTCG tokens and SVG assets in a project.
+
+The HEX values are unverified digital approximations. Evidence for a named
+material or motif does not verify its exact HEX value. See
+[Data provenance](docs/PROVENANCE.md) before citing a color.
+
+## Start here
+
+| To | Start with |
+| --- | --- |
+| Explore without installing anything | [Five tradition guides](#groups) and the [labeled swatch sheet](assets/swatches.svg) |
+| Inspect a palette and try the contrast checker | [Run the interactive gallery locally](#interactive-gallery) |
+| Use colors in a site or design tool | Đông Hồ [CSS variables](tokens/groups/dong-ho.css), [DTCG JSON](tokens/groups/dong-ho.json), or the [full GIMP palette](tokens/vietnam-traditional.gpl) |
+| Reuse a motif | [SVG example source](examples/patterns-gallery.html) and [motif usage notes](patterns/README.md) |
+| Give a design agent the research context | [Use it as an AI agent skill](#use-it-as-an-ai-agent-skill) |
 
 ## Groups
 
@@ -26,7 +38,20 @@ waves, clouds). Each group provides working color and material references, chara
 
 ## Interactive gallery
 
-Explore the palettes and motifs in a searchable research archive: **[Browse the gallery source](gallery/)**. Open dedicated tradition studies, inspect Vietnamese and English color names and material attributions, compare evidence status, use the contrast calculator, download SVG motifs, and preview applications across web/UI, print, interior and fashion. Local preview and GitHub Pages deployment instructions are in [`gallery/README.md`](gallery/README.md).
+From a checkout of this repository, run this command at its root:
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open <http://127.0.0.1:8000/gallery/>. Try the
+[Đông Hồ study](http://127.0.0.1:8000/gallery/tradition.html?group=dong-ho#palette):
+choose two colors to check their contrast, then use **CSS variables** or
+**DTCG JSON** to download that tradition's palette. **Full GIMP palette**
+downloads the combined collection, not just Đông Hồ.
+
+See [gallery setup](gallery/README.md) for details and [the asset guide](docs/USAGE.md)
+for the other formats.
 
 ## Palette gallery
 
