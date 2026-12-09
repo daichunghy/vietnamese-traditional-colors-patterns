@@ -20,6 +20,7 @@ material or motif does not verify its exact HEX value. See
 
 | To | Start with |
 | --- | --- |
+| Contribute a sourced palette without coding | [10-minute CSV guide / Hướng dẫn đóng góp](contributions/README.md) |
 | Explore without installing anything | [Five tradition guides](#groups) and the [labeled swatch sheet](assets/swatches.svg) |
 | Inspect a palette and try the contrast checker | [Run the interactive gallery locally](#interactive-gallery) |
 | Use colors in a site or design tool | Đông Hồ [CSS variables](tokens/groups/dong-ho.css), [DTCG JSON](tokens/groups/dong-ho.json), or the [full GIMP palette](tokens/vietnam-traditional.gpl) |
