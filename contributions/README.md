@@ -59,6 +59,17 @@ cung cấp giá trị HEX. Không có ảnh, đoạn trích hoặc họa tiết 
 ba. Chỉ nội dung mới do dự án tạo được cung cấp theo [MIT](../LICENSE);
 nguồn bảo tàng vẫn thuộc quyền của chủ sở hữu.
 
+**Mã kỹ thuật không phải tên vật liệu.** Dòng `vang-am` trong CSV là màu
+minh họa mới; mã CSS xem trước của nó là `--dong-ho-material-study-vang-am`.
+Trong bảng màu đã duyệt, [CSS Đông Hồ](../tokens/groups/dong-ho.css) giữ mã cũ
+`--dong-ho-vang-nghe` vì [ví dụ poster](../examples/dong-ho-poster.html) đang
+dùng mã này. Nhãn của màu đó là **Vàng hoa hòe**. Đừng dựa vào tên mã để ghi
+nguồn là nghệ hoặc để khẳng định giá trị HEX; hãy ghi đúng điều tài liệu nêu.
+
+**IDs are not material names.** The legacy CSS identifier is kept for
+compatibility. Use the cited material name in attribution, and keep the
+proposal key and its unverified HEX separate from the curated token.
+
 ## Preview and review
 
 The checker validates the CSV, then can produce three independent preview
