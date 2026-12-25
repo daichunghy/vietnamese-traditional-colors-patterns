@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Đóng góp bảng màu không cần code / Submit a palette CSV
+    url: https://github.com/daichunghy/vietnamese-traditional-colors-patterns/blob/main/contributions/README.md
+    about: Hướng dẫn song ngữ để nộp tệp CSV kèm nguồn tham khảo (không cần sửa JSON/CSS).

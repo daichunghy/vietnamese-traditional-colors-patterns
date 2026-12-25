@@ -1,0 +1,21 @@
+name: Báo lỗi hoặc liên kết hỏng / Bug report
+description: Báo thông tin sai, liên kết nguồn hỏng hoặc lỗi công cụ kiểm tra / Report inaccurate data, broken links, or validator issues.
+title: "[Bug] "
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Mô tả vấn đề / What happened
+      placeholder: Tệp, màu, trang gallery hoặc lệnh bị lỗi.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Bằng chứng / cách tái hiện / Evidence or steps to reproduce
+      placeholder: Đường dẫn, thông báo lỗi hoặc ảnh chụp màn hình.
+  - type: input
+    id: env
+    attributes:
+      label: Môi trường (nếu chạy script) / Environment (optional)
+      placeholder: Ví dụ: Python 3.12, Node 20, Ubuntu/macOS/Windows
