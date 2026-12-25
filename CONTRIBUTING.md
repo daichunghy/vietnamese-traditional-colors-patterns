@@ -3,6 +3,15 @@
 Contributions that improve source quality, historical accuracy and practical
 reuse are welcome.
 
+## Submit a palette without coding
+
+Designers and researchers can submit one UTF-8 CSV with a source,
+credit, color values and rights statement. Follow the bilingual
+[palette contribution guide](contributions/README.md). You do not need
+to edit token files or generate assets. The checker creates independent
+previews and CI checks proposed CSV files. Maintainers review and integrate
+the proposal into the curated archive separately.
+
 ## Ground rules
 
 1. **Cite each changed attribution.** Add a direct URL to a museum,
