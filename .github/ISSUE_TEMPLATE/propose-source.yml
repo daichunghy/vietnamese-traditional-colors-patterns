@@ -1,0 +1,65 @@
+name: Đề xuất nguồn màu / Propose a color source
+description: Chia sẻ nguồn uy tín cho màu truyền thống (bảo tàng, sách, bài nghiên cứu) / Share a credible source for a traditional color.
+title: "[Nguồn] "
+labels: ["good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Không cần biết lập trình. Chỉ ghi mã màu HEX nếu nguồn nêu rõ hoặc ghi chú rõ là giá trị minh họa/quan sát.
+        No coding required. Only list a HEX value if the source states it, or clearly note how it was observed/approximated.
+  - type: dropdown
+    id: group
+    attributes:
+      label: Nhóm truyền thống / Tradition group
+      options:
+        - dong-ho
+        - son-mai
+        - gom
+        - lua-ao-dai
+        - hoa-tiet
+        - Khác / Other
+    validations:
+      required: true
+  - type: input
+    id: color_name
+    attributes:
+      label: Tên màu (hoặc issue liên quan) / Color name (or related issue)
+      placeholder: Ví dụ: Tím Huế (#9)
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Đường dẫn HTTPS nguồn / Direct HTTPS source URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: source_credit
+    attributes:
+      label: Cơ quan / tác giả, năm, trang / Credit, year, page
+      placeholder: Bảo tàng..., tên tài liệu, năm, trang...
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Nguồn xác nhận điều gì? / What does this source support?
+      placeholder: Tóm tắt ngắn bằng lời của bạn (chất liệu, quy trình, mô tả sắc độ hoặc mã màu nếu có).
+    validations:
+      required: true
+  - type: input
+    id: hex
+    attributes:
+      label: Mã HEX (không bắt buộc) / HEX value (optional)
+      placeholder: "#RRGGBB — để trống nếu nguồn không có"
+  - type: dropdown
+    id: confidence
+    attributes:
+      label: Mức độ bằng chứng / Evidence level
+      options:
+        - official (tài liệu gốc / tổ chức chính thức)
+        - observed (quan sát hiện vật / bộ sưu tập trực tiếp)
+        - approximate (tái dựng số từ nguồn đã dẫn)
+        - Chưa chắc / Not sure
