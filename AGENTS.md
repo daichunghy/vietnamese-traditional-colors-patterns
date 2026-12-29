@@ -11,7 +11,7 @@ Reference library for Vietnamese traditional palettes and motifs (Markdown guide
 - HEX values are unverified digital approximations unless backed by cited primary evidence; see `docs/PROVENANCE.md`.
 - Evidence for a named material or motif does not verify an exact HEX value. Never fabricate sources or citations.
 
-## Checks (Python 3.12 + Node 20)
+## Setup, build and tests (Python 3.12 + Node 20)
 
 ```bash
 python3 scripts/validate.py
@@ -22,5 +22,7 @@ python3 gallery/validate.py
 node --test gallery/search.test.cjs gallery/tradition.test.cjs
 node --check gallery/app.js && node --check gallery/tradition.js
 ```
+
+## Conventions
 
 See `.github/workflows/validate.yml` for the full CI validation and Pages smoke checks.
