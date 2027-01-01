@@ -80,7 +80,9 @@ python3 scripts/validate_tokens.py
 ```
 
 The token validator checks DTCG color shapes, provenance metadata,
-per-group CSS parity, the manifest and legacy palette, GIMP and SVG
+per-group CSS parity, the manifest and keyed legacy JSON/CSS parity
+(including the historical `lua-` prefix), GIMP and SVG
 exports, pattern colors, and example links/variables. It is a focused
 validator for the value shapes used by this repository, not a full DTCG
-processor.
+processor. The CSS, legacy palette and other exports represent opaque colors;
+non-opaque DTCG alpha values are rejected rather than silently discarded.

@@ -30,6 +30,10 @@ def color_hex(value, where):
     if any(not isinstance(c, (int, float)) or isinstance(c, bool) or not 0 <= c <= 1 for c in components):
         errors.append(f"{where}: sRGB components must be numbers from 0 to 1")
         return None
+    alpha = value.get("alpha", 1)
+    if isinstance(alpha, bool) or not isinstance(alpha, (int, float)) or alpha != 1:
+        errors.append(f"{where}: opaque exports require alpha 1")
+        return None
     hx = value.get("hex")
     if not isinstance(hx, str) or not HEX.fullmatch(hx):
         errors.append(f"{where}: expected a six-digit hex fallback")
@@ -39,6 +43,31 @@ def color_hex(value, where):
     if expected != actual:
         errors.append(f"{where}: hex fallback does not match sRGB components")
     return hx.upper()
+
+def compare_color_map(actual, expected, where):
+    if not isinstance(actual, dict):
+        errors.append(f"{where}: expected a color map")
+        return
+    for key in sorted(expected.keys() - actual.keys()):
+        errors.append(f"{where}: missing key {key}")
+    for key in sorted(actual.keys() - expected.keys()):
+        errors.append(f"{where}: unexpected key {key}")
+    for key in sorted(expected.keys() & actual.keys()):
+        value = actual[key]
+        if not isinstance(value, str) or value.upper() != expected[key]:
+            errors.append(f"{where}: {key}: {value!r} differs from token {expected[key]}")
+
+
+def read_css_colors(path, where):
+    with open(path, encoding="utf-8") as stream:
+        css = re.sub(r"/\*[\s\S]*?\*/", "", stream.read())
+    colors = {}
+    for key, value in re.findall(r"--([\w-]+)\s*:\s*([^;]+);", css):
+        if key in colors:
+            errors.append(f"{where}: duplicate CSS variable --{key}")
+        colors[key] = value.strip()
+    return colors
+
 
 def validate_gimp_palette(path, expected):
     # GPL permits free-form color names. This repository prefixes each
@@ -155,10 +184,7 @@ def main():
     all_hex = set()
     gimp_tokens = {}
     group_vars = {}
-    legacy = None
-    legacy_path = os.path.join(ROOT, "tokens", "tokens.json")
-    if os.path.exists(legacy_path):
-        legacy = json.load(open(legacy_path, encoding="utf-8")).get("group", {})
+    legacy_expected = {}
     for group in idx["groups"]:
         slug = group["slug"]
         path = os.path.join(ROOT, "tokens", "groups", slug + ".json")
@@ -184,7 +210,10 @@ def main():
         colors = data.get("color", {})
         if len(colors) != group["color_count"]:
             errors.append(f"{slug}: manifest says {group['color_count']} colors, JSON has {len(colors)}")
-        hexset = set()
+        expected_colors = {}
+        # The original public CSS/JSON used "lua-" before per-group files.
+        legacy_prefix = "lua" if slug == "lua-ao-dai" else slug
+        legacy_expected[slug] = {}
         for name, token in colors.items():
             total += 1
             if token.get("$type") != "color":
@@ -198,29 +227,44 @@ def main():
             if ext.get("vn.value_kind") != "digital-approximation":
                 errors.append(f"{slug}/{name}: missing digital-approximation value label")
             if value:
-                hexset.add(value)
+                expected_colors[f"{slug}-{name}"] = value
+                legacy_expected[slug][f"{legacy_prefix}-{name}"] = value
                 all_hex.add(value)
                 gimp_tokens[f"{slug}-{name}"] = (value, ext.get("vn.name_vi"))
         css_path = os.path.join(ROOT, "tokens", "groups", slug + ".css")
         if not os.path.exists(css_path):
             errors.append(f"{slug}: missing tokens/groups/{slug}.css")
         else:
-            css = open(css_path, encoding="utf-8").read()
-            group_vars[slug] = set(re.findall(r"--([\w-]+):", css))
-            css_map = dict(re.findall(r"--" + re.escape(slug) + r"-([\w-]+):\s*(#[0-9A-Fa-f]{6});", css))
-            for name, token in colors.items():
-                value = token.get("$value", {})
-                hx = value.get("hex", "") if isinstance(value, dict) else ""
-                if css_map.get(name, "").upper() != hx.upper():
-                    errors.append(f"{slug}/{name}: CSS value differs from JSON")
-        if legacy is not None and slug in legacy:
-            legacy_hex = set(value.upper() for value in legacy[slug].values())
-            if legacy_hex != hexset:
-                errors.append(f"{slug}: hex set differs from legacy tokens.json ({sorted(legacy_hex ^ hexset)})")
+            css_map = read_css_colors(css_path, f"{slug} CSS")
+            group_vars[slug] = set(css_map)
+            compare_color_map(css_map, expected_colors, f"{slug} CSS")
         if not os.path.exists(os.path.join(ROOT, "groups", slug + ".md")):
             errors.append(f"{slug}: missing groups/{slug}.md")
     if total != idx.get("total_colors"):
         errors.append(f"manifest total_colors {idx.get('total_colors')} != counted {total}")
+    legacy_path = os.path.join(ROOT, "tokens", "tokens.json")
+    if not os.path.exists(legacy_path):
+        errors.append("missing tokens/tokens.json")
+    else:
+        try:
+            with open(legacy_path, encoding="utf-8") as stream:
+                legacy = json.load(stream)["group"]
+            if not isinstance(legacy, dict):
+                raise ValueError("expected a group color map")
+            for slug in sorted(legacy_expected.keys() - legacy.keys()):
+                errors.append(f"legacy JSON: missing group {slug}")
+            for slug in sorted(legacy.keys() - legacy_expected.keys()):
+                errors.append(f"legacy JSON: unexpected group {slug}")
+            for slug in sorted(legacy.keys() & legacy_expected.keys()):
+                compare_color_map(legacy[slug], legacy_expected[slug], f"legacy JSON {slug}")
+        except (ValueError, KeyError, TypeError) as exc:
+            errors.append(f"tokens/tokens.json: invalid legacy palette: {exc}")
+    legacy_css = os.path.join(ROOT, "tokens", "tokens.css")
+    if not os.path.exists(legacy_css):
+        errors.append("missing tokens/tokens.css")
+    else:
+        expected = {key: value for colors in legacy_expected.values() for key, value in colors.items()}
+        compare_color_map(read_css_colors(legacy_css, "legacy CSS"), expected, "legacy CSS")
     gpl_path = os.path.join(ROOT, "tokens", "vietnam-traditional.gpl")
     if not os.path.exists(gpl_path):
         errors.append("missing tokens/vietnam-traditional.gpl")
