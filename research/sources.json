@@ -167,6 +167,109 @@
       "published_year": 2020
     },
     {
+      "id": "jssm-vietnam-cocoon-colors-2024",
+      "title": "Self-dyed silk by feeding silkworms with coloured mulberry leaves: approaching sustainable silk treatment technology",
+      "publisher": "Journal of Sustainability Science and Management (UMT Press)",
+      "published_date": "2024-01-15",
+      "doi": "10.46754/jssm.2024.01.006",
+      "url": "https://jssm.umt.edu.my/wp-content/uploads/2024/05/6-JSSM-Volume-19-Number-1-January-2024-FINAL.pdf",
+      "source_type": "peer-reviewed-materials-research",
+      "language": "en",
+      "pages": "63-65, Introduction and Materials",
+      "checked_on": "2027-01-02",
+      "supports": [
+        "Natural silk color variation and Vietnamese white/yellow cocoon breeds",
+        "White cocoons from Bảo Lộc and yellow cocoons supplied by the Central Mulberry Silkworm Research Center"
+      ],
+      "limitations": [
+        "The experiment tests added synthetic dye; the cited sections concern original cocoon material, not traditional dye recipes",
+        "Does not identify the exact ivory/white/gold swatch or pagoda-tree dye on Vietnamese historical silk"
+      ]
+    },
+    {
+      "id": "iuh-mac-nua-silk-2021",
+      "title": "Extraction of natural dye from Diospyros mollis (Griff.) fruits by many different solvents and application of dyed on silk fabric",
+      "publisher": "Journal of Science and Technology - Industrial University of Ho Chi Minh City",
+      "published_date": "2021-08-25",
+      "doi": "10.46242/jst-iuh.v44i02.1025",
+      "url": "https://jst.iuh.edu.vn/index.php/jst-iuh/article/view/1025",
+      "source_type": "peer-reviewed-textile-research",
+      "language": "en",
+      "section": "Abstract; volume 44B (2020), article posted 2021",
+      "checked_on": "2027-01-02",
+      "supports": [
+        "Mặc nưa (Diospyros mollis) fruit as the black dye material for Tân Châu lãnh Mỹ A",
+        "Researchers tested fruit extracts on silk fabric"
+      ],
+      "limitations": [
+        "Modern laboratory extraction is not the complete traditional workshop method",
+        "No validation of repository HEX or all black silk recipes"
+      ]
+    },
+    {
+      "id": "jstage-tan-chau-silk-2019",
+      "title": "Characterization of Vietnamese Silk Fabrics Dyed with Ebony Fruits in Traditional Way",
+      "publisher": "Journal of the Japan Research Association for Textile End-Uses",
+      "authors": [
+        "Natsuko Kohara",
+        "Miho Hosoya",
+        "Kumiko Shimomura"
+      ],
+      "published_date": "2019-09-25",
+      "doi": "10.11419/senshoshi.60.9_711",
+      "url": "https://www.jstage.jst.go.jp/article/senshoshi/60/9/60_711/_article/-char/en",
+      "source_type": "peer-reviewed-textile-research",
+      "language": "en",
+      "pages": "711-721; abstract",
+      "checked_on": "2027-01-02",
+      "supports": [
+        "Repeated fruit dyeing of silk at the Tân Châu workshop studied, and smooth glossy finish"
+      ],
+      "limitations": [
+        "Study of one workshop at the time of research, not an inventory of current producers",
+        "Not a source for the repository's exact digital black"
+      ]
+    },
+    {
+      "id": "nha-xa-artisan-dyes-2025",
+      "title": "Sản phẩm lụa Nha Xá thu hút giới trẻ trở về phát triển nghề truyền thống",
+      "publisher": "Thương hiệu và Pháp luật",
+      "author": "Thu Thủy",
+      "published_date": "2025-03-22",
+      "url": "https://thuonghieuvaphapluat.vn/lua-nha-xa-ngay-cang-thu-hut-gioi-tre-d72498.html",
+      "source_type": "published-practitioner-interview",
+      "language": "vi",
+      "section": "Nét đặc trưng của lụa Nha Xá",
+      "checked_on": "2027-01-02",
+      "supports": [
+        "Artisan Nguyễn Tiến Quảng names củ nâu among natural materials used for silk dyeing at Nha Xá"
+      ],
+      "limitations": [
+        "Does not establish which exact brown shade or recipe results from củ nâu",
+        "Does not verify specific historical textile specimens, botanical identification or HEX"
+      ]
+    },
+    {
+      "id": "hue-tourism-purple-ao-dai",
+      "title": "Có một sắc màu mang riêng tên của Huế",
+      "publisher": "Huế tourism portal, Sở Văn hóa, Thể thao và Du lịch",
+      "authors": [
+        "Trần Phương Nhung",
+        "Huỳnh Thị Đào"
+      ],
+      "url": "https://huetourism.gov.vn/Co_mot_sac_mau_mang_rieng_ten_cua_Hue/?pid=MjA0Njh8Y3NkbGRs0",
+      "source_type": "official-cultural-article",
+      "language": "vi",
+      "section": "Discussion of purple áo dài, Đồng Khánh school and Festival 2018",
+      "checked_on": "2027-01-02",
+      "supports": [
+        "Cultural association of purple with Huế garments and school traditions; photographs of purple áo dài at public events"
+      ],
+      "limitations": [
+        "No single origin date, dye recipe, court-exclusive status or measured color value"
+      ]
+    },
+    {
       "id": "nvmh-ngoc-lu-dongson-2019",
       "title": "Nét đặc sắc nhóm Bảo vật Quốc gia văn hóa Đông Sơn lưu giữ tại Bảo tàng Lịch sử Quốc gia",
       "publisher": "Vietnam National Museum of History",

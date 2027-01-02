@@ -6,25 +6,27 @@
 
 Vietnamese silk weaving has a long history. Important weaving centres include Vạn Phúc (Hà Nội), Nha Xá (Hà Nam), Cổ Chất (Nam Định), Bảo Lộc (Lâm Đồng) and Tân Châu (An Giang). The áo dài evolved from earlier garments, particularly the áo ngũ thân, into its modern silhouette during the 1930s to 1960s. Silk traditions differ in weave, weight, sheen, dyeing and decorative techniques.
 
-> **Research status:** Palette hexes and pigment or material-origin descriptions in this guide are working references. Historical garment and textile references are linked below. The palette's HEX values and individual dye-origin attributions remain unverified; the sources do not establish a standardized áo dài color system. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
+> **Research status:** Palette hexes and pigment or material-origin descriptions in this guide are working references. Historical garment and textile references are linked below. The sources now document specific silk materials and cultural associations below; other dye-origin claims remain research leads. All HEX values remain unverified, and there is no established standardized áo dài color system. See [docs/PROVENANCE.md](../docs/PROVENANCE.md) and [the source registry](../research/sources.json).
 
 ## 2. Core color palette
 
-All hex values are digital approximations for design use: visual interpretations of historical textile colors, not laboratory measurements. Natural dyes vary with water chemistry, mordants, concentration, fibre preparation and light. Relevant dye materials include indigo, sappanwood, turmeric, annatto, mackloeur and củ nâu.
+All hex values are digital approximations for design use: visual interpretations of historical textile colors, not laboratory measurements. Natural dyes vary with water chemistry, mordants, concentration, fibre preparation and light. Treat dye associations not linked to a token-level source as research leads rather than recipes.
 
 | Vietnamese name | English name | Hex | Traditional material / dye association |
 |---|---|---|---|
-| Trắng ngà | Ivory White | `#F2E8D5` | Natural undyed silk; the warm ivory tone of silk fibres |
-| Trắng tơ | Natural Silk White | `#E8DFC9` | Undyed silk yarn and woven silk |
-| Vàng tơ | Silk Gold | `#C9A44C` | Natural silk yellow; yellow plant dyes, including pagoda tree flowers |
+| Trắng ngà | Ivory White | `#F2E8D5` | Natural ivory variation in undyed silk; the 2024 study describes ivory-white silk, but does not identify this exact shade. |
+| Trắng tơ | Natural Silk White | `#E8DFC9` | Undyed white cocoon silk; the 2024 study uses white cocoons from Bảo Lộc. |
+| Vàng tơ | Silk Gold | `#C9A44C` | Naturally yellow cocoon silk, including Vietnamese yellow breeds studied in 2024; no plant-dye recipe is established for this swatch. |
 | Đỏ son | Vermilion Red | `#A83232` | Sappanwood (gỗ vang) and other traditional red plant dyes |
 | Đỏ cánh sen | Lotus Pink | `#D98291` | Sappanwood-based red dye, modified through dyeing conditions (aesthetic approximation) |
-| Tím Huế | Hue Imperial Purple | `#66516F` | Historically associated with purple textile dyeing; exact sources varied |
+| Tím Huế | Hue Imperial Purple | `#66516F` | Cultural association with purple áo dài in Huế, including school and festival traditions; no established dye recipe or court-exclusive color. |
 | Xanh chàm | Indigo Blue | `#263E59` | Indigo plants (cây chàm, Indigofera species) |
 | Xanh lục bảo | Jade Green | `#557A63` | Plant-based yellow and indigo dye combinations; modern silk also uses synthetics |
-| Nâu cánh gián | Lacquer Brown | `#70452F` | Củ nâu (Dioscorea cirrhosa), traditionally used for brown dyeing |
+| Nâu cánh gián | Lacquer Brown | `#70452F` | Củ nâu is reported among natural silk-dye materials used at Nha Xá; this specific lacquer-brown shade is not established. |
 | Nâu đất | Earth Brown | `#604638` | Plant-derived brown dyes, tannin-rich materials and củ nâu |
-| Đen huyền | Deep Black | `#242323` | Traditional dark dyeing with plant materials and mud-based processes |
+| Đen huyền | Deep Black | `#242323` | Mặc nưa (Diospyros mollis) fruit dye in Tân Châu lãnh Mỹ A silk; not a universal black silk recipe. |
+
+**Evidence boundaries:** The white and yellow silk associations refer to cocoon material, not a measured swatch of a historical garment. Hue Imperial Purple is a design label, not a documented court-exclusive color. The regional cultural use of purple does not establish its dye chemistry. Củ nâu in Nha Xá documents a material, not this exact shade. Tân Châu's documented black silk uses mặc nưa, without implying that all black silk uses the same recipe.
 
 ![Silk and ao dai palette](../assets/palettes/lua-ao-dai.png)
 
@@ -78,7 +80,7 @@ The modern áo dài is not an unchanged survival of one ancient garment; it is t
 - Brocade: raised woven motifs, dense structure, dimensional texture.
 - Patterned silk: subtle depth from weave structure rather than printed graphics.
 - Embroidered silk: tactile decorative details, often floral and auspicious imagery.
-- Traditional dyed silk: slightly irregular tonal variation, natural color depth, a less synthetic appearance.
+- Traditional dyed silk: tonal variation depends on the dye and processing. In Tân Châu, researchers who examined the repeated fruit dyeing of lãnh Mỹ A observed a particularly smooth, glossy surface.
 
 ## 7. Modern design applications
 
@@ -139,4 +141,11 @@ When generating a design in the Vietnamese silk and áo dài tradition: build on
 - [Vietnam National Authority of Tourism: Silk weaving in Vietnamese life](https://vietnamtourism.gov.vn/en/printer/14510?type=1) describes silk material and weaving localities.
 - [Tạp chí Văn hóa Nghệ thuật: Bảo tồn và phát huy làng nghề dệt lụa truyền thống Vạn Phúc](https://vanhoanghethuat.vn/bao-ton-va-phat-huy-lang-nghe-det-lua-truyen-thong-van-phuc-ha-dong-77750148.html) documents Vạn Phúc weave types and woven motif families.
 
-These sources support textile and garment history, not the exact HEX values or every natural-dye attribution in the palette. Keep the palette as a design reference unless a specific dye recipe is independently documented.
+### Token-level sources
+
+- [Journal of Sustainability Science and Management, 2024, pp. 63-65](https://jssm.umt.edu.my/wp-content/uploads/2024/05/6-JSSM-Volume-19-Number-1-January-2024-FINAL.pdf): introduction and materials describe natural color variation and sampled Vietnamese white and yellow cocoon breeds. The experiment concerns modern dyeing, not historical garment color standards. Supports Trắng ngà (partially), Trắng tơ and Vàng tơ.
+- [Journal of Science and Technology, IUH, 2021 (DOI 10.46242/jst-iuh.v44i02.1025)](https://jst.iuh.edu.vn/index.php/jst-iuh/article/view/1025): identifies the mặc nưa fruit material used for black lãnh Mỹ A at Tân Châu and studies its use on silk. [Kohara et al., 2019, pp. 711-721](https://www.jstage.jst.go.jp/article/senshoshi/60/9/60_711/_article/-char/en) documents the repeated dyeing and finish of silk at a Tân Châu workshop. Supports Đen huyền as a regional material association.
+- [Thương hiệu và Pháp luật, 22 Mar 2025, Nét đặc trưng của lụa Nha Xá](https://thuonghieuvaphapluat.vn/lua-nha-xa-ngay-cang-thu-hut-gioi-tre-d72498.html): records artisan Nguyễn Tiến Quảng's description of củ nâu among materials used to dye silk. Partially supports Nâu cánh gián; does not identify the exact shade or recipe.
+- [Huế tourism portal, Có một sắc màu mang riêng tên của Huế](https://huetourism.gov.vn/Co_mot_sac_mau_mang_rieng_ten_cua_Hue/?pid=MjA0Njh8Y3NkbGRs0): describes purple garments and their cultural associations, including Đồng Khánh recollections and Festival 2018. Partially supports Tím Huế as a cultural association, not a dye recipe or uniform color standard.
+
+The findings address the source searches in [#9](https://github.com/daichunghy/vietnamese-traditional-colors-patterns/issues/9), [#10](https://github.com/daichunghy/vietnamese-traditional-colors-patterns/issues/10) and [#12](https://github.com/daichunghy/vietnamese-traditional-colors-patterns/issues/12). None of these sources verifies the repository HEX values or a complete historical dye recipe. Unexamined material claims remain unverified.

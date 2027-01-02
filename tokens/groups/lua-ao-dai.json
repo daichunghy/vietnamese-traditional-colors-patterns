@@ -11,17 +11,19 @@
         "hex": "#F2E8D5"
       },
       "$type": "color",
-      "$description": "Trắng ngà / Ivory White. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
+      "$description": "Trắng ngà / Ivory White. Origin: Natural ivory variation in undyed silk; the 2024 study describes ivory-white silk, but does not identify this exact shade. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Trắng ngà",
         "vn.name_en": "Ivory White",
-        "vn.origin": "Natural undyed silk; the warm ivory tone of silk fibres",
+        "vn.origin": "Natural ivory variation in undyed silk; the 2024 study describes ivory-white silk, but does not identify this exact shade.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
-        "vn.origin_status": "unverified",
-        "vn.origin_source_ids": []
+        "vn.provenance_note": "The linked sources support the explicitly scoped material or cultural association, not the exact swatch, universal recipe or historical specification. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "jssm-vietnam-cocoon-colors-2024"
+        ]
       }
     },
     "trang-to": {
@@ -35,17 +37,19 @@
         "hex": "#E8DFC9"
       },
       "$type": "color",
-      "$description": "Trắng tơ / Natural Silk White. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
+      "$description": "Trắng tơ / Natural Silk White. Origin: Undyed white cocoon silk; the 2024 study uses white cocoons from Bảo Lộc. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Trắng tơ",
         "vn.name_en": "Natural Silk White",
-        "vn.origin": "Undyed silk yarn and woven silk",
+        "vn.origin": "Undyed white cocoon silk; the 2024 study uses white cocoons from Bảo Lộc.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
-        "vn.origin_status": "unverified",
-        "vn.origin_source_ids": []
+        "vn.provenance_note": "The linked sources support the explicitly scoped material or cultural association, not the exact swatch, universal recipe or historical specification. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "jssm-vietnam-cocoon-colors-2024"
+        ]
       }
     },
     "vang-to": {
@@ -59,17 +63,19 @@
         "hex": "#C9A44C"
       },
       "$type": "color",
-      "$description": "Vàng tơ / Silk Gold. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
+      "$description": "Vàng tơ / Silk Gold. Origin: Naturally yellow cocoon silk, including Vietnamese yellow breeds studied in 2024; no plant-dye recipe is established for this swatch. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Vàng tơ",
         "vn.name_en": "Silk Gold",
-        "vn.origin": "Natural silk yellow; yellow plant dyes, including pagoda tree flowers",
+        "vn.origin": "Naturally yellow cocoon silk, including Vietnamese yellow breeds studied in 2024; no plant-dye recipe is established for this swatch.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
-        "vn.origin_status": "unverified",
-        "vn.origin_source_ids": []
+        "vn.provenance_note": "The linked sources support the explicitly scoped material or cultural association, not the exact swatch, universal recipe or historical specification. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "jssm-vietnam-cocoon-colors-2024"
+        ]
       }
     },
     "do-son": {
@@ -131,17 +137,19 @@
         "hex": "#66516F"
       },
       "$type": "color",
-      "$description": "Tím Huế / Hue Imperial Purple. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
+      "$description": "Tím Huế / Hue Imperial Purple. Origin: Cultural association with purple áo dài in Huế, including school and festival traditions; no established dye recipe or court-exclusive color. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Tím Huế",
         "vn.name_en": "Hue Imperial Purple",
-        "vn.origin": "Historically associated with purple textile dyeing; exact sources varied",
+        "vn.origin": "Cultural association with purple áo dài in Huế, including school and festival traditions; no established dye recipe or court-exclusive color.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
-        "vn.origin_status": "unverified",
-        "vn.origin_source_ids": []
+        "vn.provenance_note": "The linked sources support the explicitly scoped material or cultural association, not the exact swatch, universal recipe or historical specification. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "hue-tourism-purple-ao-dai"
+        ]
       }
     },
     "xanh-cham": {
@@ -203,17 +211,19 @@
         "hex": "#70452F"
       },
       "$type": "color",
-      "$description": "Nâu cánh gián / Lacquer Brown. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
+      "$description": "Nâu cánh gián / Lacquer Brown. Origin: Củ nâu is reported among natural silk-dye materials used at Nha Xá; this specific lacquer-brown shade is not established. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Nâu cánh gián",
         "vn.name_en": "Lacquer Brown",
-        "vn.origin": "Củ nâu (Dioscorea cirrhosa), traditionally used for brown dyeing",
+        "vn.origin": "Củ nâu is reported among natural silk-dye materials used at Nha Xá; this specific lacquer-brown shade is not established.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
-        "vn.origin_status": "unverified",
-        "vn.origin_source_ids": []
+        "vn.provenance_note": "The linked sources support the explicitly scoped material or cultural association, not the exact swatch, universal recipe or historical specification. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "partially-documented",
+        "vn.origin_source_ids": [
+          "nha-xa-artisan-dyes-2025"
+        ]
       }
     },
     "nau-dat": {
@@ -251,17 +261,20 @@
         "hex": "#242323"
       },
       "$type": "color",
-      "$description": "Đen huyền / Deep Black. The material/dye association is not yet verified for this textile context; HEX is a digital approximation.",
+      "$description": "Đen huyền / Deep Black. Origin: Mặc nưa (Diospyros mollis) fruit dye in Tân Châu lãnh Mỹ A silk; not a universal black silk recipe. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Đen huyền",
         "vn.name_en": "Deep Black",
-        "vn.origin": "Traditional dark dyeing with plant materials and mud-based processes",
+        "vn.origin": "Mặc nưa (Diospyros mollis) fruit dye in Tân Châu lãnh Mỹ A silk; not a universal black silk recipe.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The listed color/dye association is a working design reference, not a source-verified historical dye recipe. The HEX remains an unverified digital approximation.",
-        "vn.origin_status": "unverified",
-        "vn.origin_source_ids": []
+        "vn.provenance_note": "The linked sources support the explicitly scoped material or cultural association, not the exact swatch, universal recipe or historical specification. The HEX remains an unverified digital approximation.",
+        "vn.origin_status": "documented",
+        "vn.origin_source_ids": [
+          "iuh-mac-nua-silk-2021",
+          "jstage-tan-chau-silk-2019"
+        ]
       }
     }
   },
@@ -273,7 +286,12 @@
       "vietnam-tourism-silk-weaving",
       "vanhoanghethuat-vanphuc-2020",
       "nvmh-ao-dai-history-2015",
-      "vietnam-tourism-ao-dai-hue-2020"
+      "vietnam-tourism-ao-dai-hue-2020",
+      "jssm-vietnam-cocoon-colors-2024",
+      "iuh-mac-nua-silk-2021",
+      "jstage-tan-chau-silk-2019",
+      "nha-xa-artisan-dyes-2025",
+      "hue-tourism-purple-ao-dai"
     ]
   }
 }
