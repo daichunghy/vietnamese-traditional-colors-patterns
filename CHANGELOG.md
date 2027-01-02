@@ -5,7 +5,7 @@
 - Converted all 69 per-group color tokens to DTCG Format Module 2025.10 sRGB value objects and added per-token provenance status and source URL fields.
 - Strengthened token validation for DTCG color values, provenance, CSS parity, legacy palette parity, SVG patterns and examples.
 - Corrected the contributor guide and documented that current pigment/material attributions remain unverified until item-level sources are attached.
-- Labeled the current Dong Ho turmeric entry as a working attribution rather than a definitive historical recipe.
+- Aligned the Dong Ho guide and example with the documented hoa hòe and red pigment materials; clarified the unverified earth-yellow reference and printing order without changing palette values or token IDs.
 
 
 ## 1.2.0 - 2026-11-30

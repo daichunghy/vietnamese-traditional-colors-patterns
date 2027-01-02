@@ -12,15 +12,15 @@ All hex values are modern digital approximations of natural pigments, not exact 
 
 | Vietnamese name | English name | Hex | Natural pigment / material |
 |---|---|---|---|
-| Đỏ son | Vermilion Red | `#B1272D` | Red earth / cinnabar-based red pigment, red ochre and mineral reds |
+| Đỏ son | Vermilion Red | `#B1272D` | Sỏi son (red mineral pigment) and gỗ vang (sappanwood) |
 | Vàng hoa hòe | Pagoda Tree Flower Yellow | `#E3A72F` | Hoa hòe (pagoda tree flower) pigment |
-| Vàng đất | Earth Yellow / Ochre Yellow | `#C7952B` | Working visual reference; not identified among the pigment materials in the cited museum article |
+| Vàng đất | Earth Yellow / Ochre Yellow | `#C7952B` | Unverified design reference; the consulted institutional and practitioner sources do not establish an earth-yellow pigment |
 | Xanh lá cây | Leaf Green | `#4F7A3A` | Gỉ đồng (copper corrosion) and lá chàm (indigo leaves) |
 | Xanh chàm | Indigo Blue | `#2D4E6B` | Indigo (cây chàm) |
 | Đen | Black | `#1F1A17` | Charcoal from xoan wood or bamboo leaves |
-| Trắng điệp | Iridescent White | `#F2EAD8` | Ground oyster / scallop shell (vỏ điệp) mixed with sticky rice paste |
+| Trắng điệp | Iridescent White | `#F2EAD8` | Crushed shell (vỏ điệp) mixed with rice- or cassava-based paste |
 
-> **Research status:** The current palette records turmeric as the working yellow-source attribution. This entry has not yet been verified against an item-level source in this repository; treat it as a research lead, not a definitive historical recipe.
+> **Research status:** The museum article and the 2025 heritage record from the Ministry of Culture, Sports and Tourism identify hoa hòe as a yellow pigment source. The earth-yellow swatch is a contemporary visual reference, not a documented mineral pigment. The English name Vermilion Red describes the visual color, not a verified chemical composition. None of these sources verifies a HEX value.
 
 The most distinctive Dong Ho material is **trắng điệp**: the shell-based ground is not a flat white, but a warm, slightly pearlescent surface. Traditional paintings use a limited palette, usually 3 to 5 colors per image.
 
@@ -43,9 +43,9 @@ The most distinctive Dong Ho material is **trắng điệp**: the shell-based gr
 
 ## 4. Material and surface character
 
-- **Paper:** Dó paper (giấy dó), made from the bark of the dó tree. Thick, fibrous, absorbent, slightly rough.
-- **Ground:** Ground shell powder mixed with sticky rice paste: a warm, subtly shimmering, matte surface.
-- **Printing:** Woodblock printing with strong black outlines, then hand-applied color. Each color is printed from a separate block or brushed in.
+- **Paper:** Dó paper (giấy dó), made from the bark of the dó tree. Thin, fibrous, absorbent and durable.
+- **Ground:** Ground shell powder mixed with paste (rice or, in some cases, cassava): a surface with a subtle shell sheen.
+- **Printing:** Separate carved blocks are printed by hand in layers; the final black-outline block completes the image, as described in the ministry's 2025 heritage account. A drawn design precedes carving.
 - **Surface feel:** Matte, slightly textured, visible paper fibres, uneven color edges. Black outlines are bold and slightly irregular.
 - **Color behaviour:** Flat and opaque, little blending or gradient. Graphic, direct, folk-like.
 
@@ -58,7 +58,7 @@ The most distinctive Dong Ho material is **trắng điệp**: the shell-based gr
 | Interior | Art prints, wall panels, textile patterns | Frame prints simply. Palette in cushions, ceramics, decorative screens. Keep motifs large and readable |
 | Fashion | Simplified animal and floral motifs on T-shirts, scarves, accessories | Bold outlines, flat colors. One or two motifs per garment, not an all-over print |
 
-**Harmonious pairings:** Vermilion Red + Iridescent White (festive posters, Tết packaging); Turmeric Yellow + Leaf Green (rural and food branding); Indigo Blue + Earth Yellow (heritage publications); Vermilion Red + Turmeric Yellow + Black (bold graphic identities); Leaf Green + Iridescent White (natural products, craft packaging).
+**Harmonious pairings:** Vermilion Red + Iridescent White (festive posters, Tết packaging); Pagoda Tree Flower Yellow + Leaf Green (rural and food branding); Indigo Blue + Earth Yellow (heritage publications); Vermilion Red + Pagoda Tree Flower Yellow + Black (bold graphic identities); Leaf Green + Iridescent White (natural products, craft packaging).
 
 **Colors to avoid:** neon reds, electric greens, fluorescent yellows (they destroy the earthy character); pure white `#FFFFFF` as the main background (use warm ivory or shell white); Dong Ho red with bright pink or purple; too many colors at once.
 
@@ -101,5 +101,7 @@ When generating a design in the Dong Ho tradition: use the palette in this file 
 
 - [Vietnam National Museum of History: Tìm hiểu về dòng tranh dân gian Đông Hồ](https://baotanglichsu.vn/VI/Articles/3096/19432/tim-hieu-ve-dong-tranh-dan-gian-djong-ho.html) documents the museum-described pigment materials and the điệp-coated dó paper. It does not publish HEX values or complete workshop recipes.
 - [UNESCO: Craft of making Đông Hồ Folk woodblock printings](https://ich.unesco.org/en/USL/art-of-dong-ho-folk-woodblock-printing-01737) provides heritage and safeguarding context for the craft.
+- [Ministry of Culture, Sports and Tourism: UNESCO ghi danh Nghề làm tranh dân gian Đông Hồ vào danh sách Di sản cần bảo vệ khẩn cấp (9 Dec 2025)](https://bvhttdl.gov.vn/unesco-ghi-danh-nghe-lam-tranh-dan-gian-dong-ho-vao-danh-sach-di-san-can-bao-ve-khan-cap-20251209182556295.htm) describes natural materials, separate color blocks and the last black outline.
+- [State Committee for Overseas Vietnamese / Vietnam News Agency: Hành trình đưa tranh dân gian Đông Hồ vươn ra thế giới (2 Jun 2025)](https://scov.gov.vn/cong-tac-doi-ngoai/ngoai-giao-van-hoa/hanh-trinh-dua-tranh-dan-gian-dong-ho-vuon-ra-the-gioi.html), section *Vẻ đẹp tự nhiên mang chiều sâu văn hóa*, records artisan Nguyễn Thị Oanh's account of natural materials, including hoa hòe for yellow.
 
-The yellow swatch's previous turmeric attribution and the red swatch's previous cinnabar attribution have been removed because the cited museum source does not support them. The earth-yellow swatch remains an unverified design reference. All HEX values remain digital approximations, not measured pigment samples.
+The earlier turmeric and cinnabar attributions are not established by these sources. The legacy key `--dong-ho-vang-nghe` is retained for compatibility, but its display name is Vàng hoa hòe. The earth-yellow swatch remains an unverified design reference (see [issue #11](https://github.com/daichunghy/vietnamese-traditional-colors-patterns/issues/11)). All HEX values remain digital approximations, not measured pigment samples.

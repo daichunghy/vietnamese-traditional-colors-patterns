@@ -36,6 +36,43 @@
       ]
     },
     {
+      "id": "mocst-dong-ho-inscription-2025",
+      "title": "UNESCO ghi danh Nghề làm tranh dân gian Đông Hồ vào danh sách Di sản cần bảo vệ khẩn cấp",
+      "publisher": "Ministry of Culture, Sports and Tourism (Vietnam)",
+      "published_date": "2025-12-09",
+      "checked_on": "2027-01-02",
+      "url": "https://bvhttdl.gov.vn/unesco-ghi-danh-nghe-lam-tranh-dan-gian-dong-ho-vao-danh-sach-di-san-can-bao-ve-khan-cap-20251209182556295.htm",
+      "source_type": "official-heritage-inscription-account",
+      "language": "vi",
+      "supports": [
+        "Natural pigment materials including hoa hòe for yellow and sỏi son for red",
+        "Separate color blocks and final black outline in the hand-printing process"
+      ],
+      "limitations": [
+        "No chemical analysis, full workshop recipe or measured HEX values",
+        "Does not establish earth-yellow mineral pigment in Dong Ho"
+      ]
+    },
+    {
+      "id": "scov-dong-ho-artisan-interview-2025",
+      "title": "Hành trình đưa tranh dân gian Đông Hồ vươn ra thế giới",
+      "publisher": "State Committee for Overseas Vietnamese / Vietnam News Agency",
+      "published_date": "2025-06-02",
+      "checked_on": "2027-01-02",
+      "url": "https://scov.gov.vn/cong-tac-doi-ngoai/ngoai-giao-van-hoa/hanh-trinh-dua-tranh-dan-gian-dong-ho-vuon-ra-the-gioi.html",
+      "source_type": "officially-republished-practitioner-interview",
+      "language": "vi",
+      "section": "Vẻ đẹp tự nhiên mang chiều sâu văn hóa",
+      "supports": [
+        "Artisan Nguyễn Thị Oanh's description of hoa hòe yellow, sỏi son red, indigo blue and charcoal black",
+        "Layered hand-printing practice"
+      ],
+      "limitations": [
+        "Practitioner account, not a universal historical recipe or chemical analysis",
+        "No measured HEX values; does not establish an earth-yellow mineral pigment"
+      ]
+    },
+    {
       "id": "nvmh-bat-trang-history-2021",
       "title": "Gốm Việt Nam - Một truyền thống riêng biệt",
       "publisher": "Vietnam National Museum of History",
