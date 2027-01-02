@@ -19,7 +19,7 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by nvmh-dong-ho-materials-2016. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.provenance_note": "The museum documents the sỏi son and gỗ vang associations. Vermilion Red is a visual name, not an identification of cinnabar. The HEX remains unverified.",
         "vn.origin_status": "documented",
         "vn.origin_source_ids": [
           "nvmh-dong-ho-materials-2016"
@@ -45,10 +45,12 @@
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
-        "vn.provenance_note": "The origin claim is supported by nvmh-dong-ho-materials-2016. This evidence does not validate the HEX value, which remains an unverified digital approximation.",
+        "vn.provenance_note": "The museum, ministry and artisan accounts document the hoa hòe association. The legacy token key is retained for compatibility; no source validates the HEX.",
         "vn.origin_status": "documented",
         "vn.origin_source_ids": [
-          "nvmh-dong-ho-materials-2016"
+          "nvmh-dong-ho-materials-2016",
+          "mocst-dong-ho-inscription-2025",
+          "scov-dong-ho-artisan-interview-2025"
         ]
       }
     },
@@ -63,11 +65,11 @@
         "hex": "#C7952B"
       },
       "$type": "color",
-      "$description": "Vàng đất / Earth Yellow / Ochre Yellow. Origin: Earth-yellow visual reference; not identified as one of the pigment materials in the cited museum article. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Vàng đất / Earth Yellow / Ochre Yellow. Origin: Earth-yellow visual reference; the consulted institutional and practitioner sources do not establish it as a Dong Ho pigment material. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Vàng đất",
         "vn.name_en": "Earth Yellow / Ochre Yellow",
-        "vn.origin": "Earth-yellow visual reference; not identified as one of the pigment materials in the cited museum article.",
+        "vn.origin": "Earth-yellow visual reference; the consulted institutional and practitioner sources do not establish it as a Dong Ho pigment material.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
@@ -165,11 +167,11 @@
         "hex": "#F2EAD8"
       },
       "$type": "color",
-      "$description": "Trắng điệp / Iridescent White. Origin: Crushed vỏ điệp (shell) powder mixed with rice-based paste and brushed onto dó paper. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
+      "$description": "Trắng điệp / Iridescent White. Origin: Crushed vỏ điệp (shell) powder mixed with rice- or cassava-based paste and brushed onto dó paper. Digital HEX is an unverified approximation; see docs/PROVENANCE.md.",
       "$extensions": {
         "vn.name_vi": "Trắng điệp",
         "vn.name_en": "Iridescent White",
-        "vn.origin": "Crushed vỏ điệp (shell) powder mixed with rice-based paste and brushed onto dó paper.",
+        "vn.origin": "Crushed vỏ điệp (shell) powder mixed with rice- or cassava-based paste and brushed onto dó paper.",
         "vn.source": "unverified",
         "vn.source_urls": [],
         "vn.value_kind": "digital-approximation",
@@ -187,7 +189,9 @@
     "vn.group": "Dong Ho folk paintings",
     "vn.group_source_ids": [
       "nvmh-dong-ho-materials-2016",
-      "unesco-dong-ho-urgent-safeguarding-2025"
+      "unesco-dong-ho-urgent-safeguarding-2025",
+      "mocst-dong-ho-inscription-2025",
+      "scov-dong-ho-artisan-interview-2025"
     ]
   }
 }
